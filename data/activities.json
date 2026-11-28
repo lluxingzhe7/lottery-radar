@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T18:23:40.170Z",
+  "updatedAt": "2026-11-28T23:51:45.497Z",
   "seq": {
     "xhs": 1,
-    "bili": 61
+    "bili": 65
   },
   "activities": [
     {
@@ -4068,6 +4068,322 @@
       "events": [
         {
           "at": "2026-11-28T18:23:40.170Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261128-62",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av115506082225429",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "营业厅免费送手机 几大套路坑到你哭",
+      "author": "全国特价宽带办理",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（手机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "营业厅免费送手机 几大套路坑到你哭\n营业厅免费送手机的套路，4大坑你踩过吗？套路一、超长合约，3年起步；套路二，预存话费，分期返还，合约不到期，预存话费不返还；套路三，悄悄给你搞个信用贷款分期，一不小心还会影响征信；套路四，同时绑定手机套餐、宽带、副卡等各项增值服务，还不得取消。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-28T23:51:45.357Z",
+      "updatedAt": "2026-11-28T23:51:45.364Z",
+      "events": [
+        {
+          "at": "2026-11-28T23:51:45.357Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261128-63",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av516003754",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【微信抽奖活动】人人可薅，0元拿下iphone14手机",
+      "author": "永雏塔菲喵内酱",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（手机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【微信抽奖活动】人人可薅，0元拿下iphone14手机\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-28T23:51:45.404Z",
+      "updatedAt": "2026-11-28T23:51:45.411Z",
+      "events": [
+        {
+          "at": "2026-11-28T23:51:45.404Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261128-64",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117696247111626",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "vivoS70新品上市【预约抽奖赢新品手机】-【0.01元福袋锁",
+      "author": "老牛抄底攻略w3",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 15,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "risk",
+          "id": "valueLow",
+          "label": "奖品太便宜",
+          "points": 25
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "low",
+          "amount": 0.01,
+          "label": "约 0.01 元，太便宜"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "太便宜，凑热闹不值得"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "vivoS70新品上市【预约抽奖赢新品手机】-【0.01元福袋锁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-28T23:51:45.450Z",
+      "updatedAt": "2026-11-28T23:51:45.457Z",
+      "events": [
+        {
+          "at": "2026-11-28T23:51:45.450Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261128-65",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117696247111142",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "vivoS70新品上市【预约抽奖赢新品手机】-【0.01元福袋锁",
+      "author": "II小脆靠谱m3",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 15,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "risk",
+          "id": "valueLow",
+          "label": "奖品太便宜",
+          "points": 25
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "low",
+          "amount": 0.01,
+          "label": "约 0.01 元，太便宜"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "太便宜，凑热闹不值得"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "vivoS70新品上市【预约抽奖赢新品手机】-【0.01元福袋锁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-28T23:51:45.496Z",
+      "updatedAt": "2026-11-28T23:51:45.504Z",
+      "events": [
+        {
+          "at": "2026-11-28T23:51:45.496Z",
           "type": "created",
           "detail": "录入"
         }
