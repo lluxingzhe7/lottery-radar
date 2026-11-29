@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:51:19.914Z",
+  "updatedAt": "2026-11-29T21:30:50.977Z",
   "seq": {
     "xhs": 1,
-    "bili": 71
+    "bili": 73
   },
   "activities": [
     {
@@ -4838,6 +4838,128 @@
       "events": [
         {
           "at": "2026-11-29T13:51:19.914Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261129-72",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117694586166656",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【11.28】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【11.28】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【11.28】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-29T21:30:50.931Z",
+      "updatedAt": "2026-11-29T21:30:50.937Z",
+      "events": [
+        {
+          "at": "2026-11-29T21:30:50.931Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261129-73",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117689435560530",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【11.27】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【11.27】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【11.27】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-29T21:30:50.976Z",
+      "updatedAt": "2026-11-29T21:30:50.982Z",
+      "events": [
+        {
+          "at": "2026-11-29T21:30:50.976Z",
           "type": "created",
           "detail": "录入"
         }
