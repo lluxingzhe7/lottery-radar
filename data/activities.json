@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T23:51:45.497Z",
+  "updatedAt": "2026-11-29T04:50:00.420Z",
   "seq": {
     "xhs": 1,
-    "bili": 65
+    "bili": 67
   },
   "activities": [
     {
@@ -4384,6 +4384,168 @@
       "events": [
         {
           "at": "2026-11-28T23:51:45.496Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261129-66",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117086596631093",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "我发现了新抽奖活动的细节！！！！",
+      "author": "神秘Tenna忠实粉",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "我发现了新抽奖活动的细节！！！！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-29T04:50:00.380Z",
+      "updatedAt": "2026-11-29T04:50:00.386Z",
+      "events": [
+        {
+          "at": "2026-11-29T04:50:00.380Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261129-67",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117675778905659",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖送球拍🎁别笑，你也过不了这一关❗️",
+      "author": "Kawasaki川崎运动",
+      "prize": "",
+      "deadline": "2026-12-28",
+      "status": "pending",
+      "score": 28,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "risk",
+          "id": "quality",
+          "label": "入口/上身物品来源不明",
+          "points": 20
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "food",
+          "label": "吃的/喝的",
+          "risk": true
+        },
+        "quality": {
+          "risk": true,
+          "label": "入口/上身物品，来源不明，质量没法保证"
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "入口/上身的东西，质量没法保证"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "screenshot",
+          "label": "截图留存",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "抽奖送球拍🎁别笑，你也过不了这一关❗️\n截图挑战！来试试你的球速有多快？ 把截图发评论区，赞藏+关注本川，截止12月28日，从评论区随机选取1位幸运鹅送1支川崎巧克力88D（羊洋洋同款哦~）",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-29T04:50:00.420Z",
+      "updatedAt": "2026-11-29T04:50:00.426Z",
+      "events": [
+        {
+          "at": "2026-11-29T04:50:00.420Z",
           "type": "created",
           "detail": "录入"
         }
