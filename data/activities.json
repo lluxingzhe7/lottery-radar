@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T04:50:00.420Z",
+  "updatedAt": "2026-11-29T13:51:19.914Z",
   "seq": {
     "xhs": 1,
-    "bili": 67
+    "bili": 71
   },
   "activities": [
     {
@@ -4546,6 +4546,298 @@
       "events": [
         {
           "at": "2026-11-29T04:50:00.420Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261129-68",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117682238132518",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "300-500元二手机推荐,失踪人口回归!抽奖送酷态科10号ultra",
+      "author": "靠谱的阿杰",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": 500,
+          "label": "约 500 元，算贵的"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "300-500元二手机推荐,失踪人口回归!抽奖送酷态科10号ultra",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-29T13:51:19.794Z",
+      "updatedAt": "2026-11-29T13:51:19.801Z",
+      "events": [
+        {
+          "at": "2026-11-29T13:51:19.794Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261129-69",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117055072242546",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": ":)办宽带免费送的手机 真的能用吗？还能玩超多手游！Vivo y53s～",
+      "author": "夏末_Sammerc",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（手机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": ":)办宽带免费送的手机 真的能用吗？还能玩超多手游！Vivo y53s～\n简介神了简介没神，简介神了简介没神，简介神了简介没神",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-29T13:51:19.836Z",
+      "updatedAt": "2026-11-29T13:51:19.841Z",
+      "events": [
+        {
+          "at": "2026-11-29T13:51:19.836Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261129-70",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117698696577307",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽中手机的人竟然不是我的粉丝！并且没有满足参与条件！重新给大家抽奖 一天就开",
+      "author": "爱捡漏的露离",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（手机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽中手机的人竟然不是我的粉丝！并且没有满足参与条件！重新给大家抽奖 一天就开\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-29T13:51:19.874Z",
+      "updatedAt": "2026-11-29T13:51:19.881Z",
+      "events": [
+        {
+          "at": "2026-11-29T13:51:19.874Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261129-71",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117697757060744",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "参与抽奖",
+      "author": "百吨王本尊",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "参与抽奖\n用最原始的手法进行一个参与抽奖+水视频",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-29T13:51:19.914Z",
+      "updatedAt": "2026-11-29T13:51:19.920Z",
+      "events": [
+        {
+          "at": "2026-11-29T13:51:19.914Z",
           "type": "created",
           "detail": "录入"
         }
