@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T21:30:50.977Z",
+  "updatedAt": "2026-11-30T02:56:12.805Z",
   "seq": {
     "xhs": 1,
-    "bili": 73
+    "bili": 77
   },
   "activities": [
     {
@@ -4960,6 +4960,288 @@
       "events": [
         {
           "at": "2026-11-29T21:30:50.976Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261130-74",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117699485106624",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "B站抽奖日历：100元京东卡、88元皮肤津贴、ev63银武士｜11.30 官方互动抽奖精选",
+      "author": "抽奖日历",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 25,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "veto",
+          "id": "wechat",
+          "label": "要求加微信/进群/私信领",
+          "points": 35
+        },
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "mid",
+          "amount": 100,
+          "label": "约 100 元"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "B站抽奖日历：100元京东卡、88元皮肤津贴、ev63银武士｜11.30 官方互动抽奖精选\n本期筛选 23 条仍在进行的 B站官方互动抽奖（只收带官方卡片的，UP自办/加微信的一律不收）。 本期大奖 TOP3（按价值排）： 1. 1799元ROG绝梦25二代显示器（11名额，约0.04%）https://www.bilibili.com/opus/1270879255242211392 2. ProArt GR1X 64GB（5名额，约0.01%）https://www.bilibili.com/opus/1265369722772258818 3. 100元京东卡（10名额，约0.23%）h",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-30T02:56:12.683Z",
+      "updatedAt": "2026-11-30T02:56:12.689Z",
+      "events": [
+        {
+          "at": "2026-11-30T02:56:12.683Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261130-75",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117702605672911",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "上期兑奖已基本完成，最新抽奖也挂上啦！！！",
+      "author": "科技九尺猫",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "上期兑奖已基本完成，最新抽奖也挂上啦！！！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-30T02:56:12.724Z",
+      "updatedAt": "2026-11-30T02:56:12.730Z",
+      "events": [
+        {
+          "at": "2026-11-30T02:56:12.724Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261130-76",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117700307261984",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "木版奶酪抽奖环节",
+      "author": "木刀乐",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "木版奶酪抽奖环节\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-30T02:56:12.764Z",
+      "updatedAt": "2026-11-30T02:56:12.771Z",
+      "events": [
+        {
+          "at": "2026-11-30T02:56:12.764Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261130-77",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117699921314592",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "侯明昊【北京收官演唱会Day3】抽奖小环节的奖励是：性感背肌～",
+      "author": "喵炫子",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "侯明昊【北京收官演唱会Day3】抽奖小环节的奖励是：性感背肌～\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-30T02:56:12.805Z",
+      "updatedAt": "2026-11-30T02:56:12.810Z",
+      "events": [
+        {
+          "at": "2026-11-30T02:56:12.805Z",
           "type": "created",
           "detail": "录入"
         }
