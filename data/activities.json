@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T02:56:12.805Z",
+  "updatedAt": "2026-11-30T13:11:30.766Z",
   "seq": {
     "xhs": 1,
-    "bili": 77
+    "bili": 81
   },
   "activities": [
     {
@@ -5242,6 +5242,275 @@
       "events": [
         {
           "at": "2026-11-30T02:56:12.805Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261130-78",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117366876869034",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "关于40W粉抽奖需要重抽的原因以及道歉",
+      "author": "凛光暗切",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "关于40W粉抽奖需要重抽的原因以及道歉\n非常抱歉！由于我的个人疏忽，需要劳烦大家重新参与一下抽奖！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-30T13:11:30.611Z",
+      "updatedAt": "2026-11-30T13:11:30.619Z",
+      "events": [
+        {
+          "at": "2026-11-30T13:11:30.611Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261130-79",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117557717631194",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "31份34339元奖品！免费送iPhone DUO、迈从全家桶、迈从定制周边！双十一就是宠粉！",
+      "author": "MCHOSE迈从",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": 34339,
+          "label": "约 34339 元，算贵的"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "31份34339元奖品！免费送iPhone DUO、迈从全家桶、迈从定制周边！双十一就是宠粉！\n参与直达→https://www.bilibili.com/opus/1258612680465317891?spm_id_from=333.1387.0.0 关注@MCHOSE迈从 ，评论区说下你最想中奖哪款！我们将随机揪出一位从粉送一份迈从定制周边（版本颜色随机）！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-30T13:11:30.664Z",
+      "updatedAt": "2026-11-30T13:11:30.671Z",
+      "events": [
+        {
+          "at": "2026-11-30T13:11:30.664Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261130-80",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av584364627",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "目前最全13个白嫖硬币大会员贝壳的抽奖活动",
+      "author": "宇宙长征章北海",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "目前最全13个白嫖硬币大会员贝壳的抽奖活动\n一共13个白嫖活动，祝各位都是欧皇，链接放在评论区",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-30T13:11:30.714Z",
+      "updatedAt": "2026-11-30T13:11:30.722Z",
+      "events": [
+        {
+          "at": "2026-11-30T13:11:30.714Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261130-81",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117697572505141",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉",
+      "author": "宠粉我是认真的",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉\n宠粉我是认真的，广西老表安排！！！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-11-30T13:11:30.766Z",
+      "updatedAt": "2026-11-30T13:11:30.774Z",
+      "events": [
+        {
+          "at": "2026-11-30T13:11:30.766Z",
           "type": "created",
           "detail": "录入"
         }
