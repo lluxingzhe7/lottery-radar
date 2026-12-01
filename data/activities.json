@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T03:54:41.909Z",
+  "updatedAt": "2026-12-01T22:17:20.483Z",
   "seq": {
     "xhs": 1,
-    "bili": 85
+    "bili": 89
   },
   "activities": [
     {
@@ -5807,6 +5807,349 @@
       "events": [
         {
           "at": "2026-12-01T03:54:41.909Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261201-86",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117711296332789",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】这是一份时光胶囊收集&百天粉丝信件一",
+      "author": "璃音幻子Cyber",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 28,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "risk",
+          "id": "quality",
+          "label": "入口/上身物品来源不明",
+          "points": 20
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "health",
+          "label": "保健/药品",
+          "risk": true
+        },
+        "quality": {
+          "risk": true,
+          "label": "入口/上身物品，来源不明，质量没法保证"
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "入口/上身的东西，质量没法保证"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【抽奖】这是一份时光胶囊收集&百天粉丝信件一\n小宝们看过来！这里是时光胶囊🥳 今天 2026 年 12 月 1 日，2026 快要结束咯！ 来给一年后的自己写封信吧，和小蛛一起封存，明年今天我们一起开箱回顾！ 写完记得评论区留言，一年后小蛛来踢你！ 福利来啦：关注 + 一键三连参与抽奖！抽 5 位送舰长，不可折现，可以送给指定主播，12 月 31 日开奖！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-01T22:17:20.323Z",
+      "updatedAt": "2026-12-01T22:17:20.335Z",
+      "events": [
+        {
+          "at": "2026-12-01T22:17:20.323Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261201-87",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117708309929831",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "歌予梦恋收藏集，抽奖，这集有劝退意义！！",
+      "author": "千般无奈-",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "save",
+          "label": "收藏",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "歌予梦恋收藏集，抽奖，这集有劝退意义！！\n欢迎大家留言！！！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-01T22:17:20.378Z",
+      "updatedAt": "2026-12-01T22:17:20.386Z",
+      "events": [
+        {
+          "at": "2026-12-01T22:17:20.378Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261201-88",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117686214400359",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】千元内有颜的专业办公屏，联合创新CB27Q1开箱分享！27英寸，2K，120Hz，Type-C反向供电 ，HDR400，全链路色准",
+      "author": "妮可科技",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（显示器），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【抽奖】千元内有颜的专业办公屏，联合创新CB27Q1开箱分享！27英寸，2K，120Hz，Type-C反向供电 ，HDR400，全链路色准\n5000赞开启抽奖，随机抽取一名幸运观众送出视频同款显示器，三连+关注参与抽奖！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-01T22:17:20.430Z",
+      "updatedAt": "2026-12-01T22:17:20.438Z",
+      "events": [
+        {
+          "at": "2026-12-01T22:17:20.430Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261201-89",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117710021205667",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【超电磁计划】进来白嫖！价值5千元200M带宽4通道的示波器真的每月送！",
+      "author": "鼎阳科技",
+      "prize": "",
+      "deadline": "2026-12-31",
+      "status": "pending",
+      "score": 33,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        },
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "risk",
+          "id": "valueLow",
+          "label": "奖品太便宜",
+          "points": 25
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "low",
+          "amount": 5,
+          "label": "约 5 元，太便宜"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "太便宜，凑热闹不值得"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【超电磁计划】进来白嫖！价值5千元200M带宽4通道的示波器真的每月送！\nSIGLENT鼎阳科技 | 超电磁计划全新版本第三季第八期开始啦！ 只要在本期视频下方【关注+评论+转发】就能参与抽奖， 本次活动截止时间为2026年12月31日上午11点， 同时大家也可以继续给我们的最低播放量视频留言，我们会抽取3位幸运粉丝送出我们的周边。 更多详情请点击鼎阳官方商城链接：https://store.siglent.com",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-01T22:17:20.483Z",
+      "updatedAt": "2026-12-01T22:17:20.491Z",
+      "events": [
+        {
+          "at": "2026-12-01T22:17:20.483Z",
           "type": "created",
           "detail": "录入"
         }
