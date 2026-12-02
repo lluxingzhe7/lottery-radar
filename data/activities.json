@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T22:17:20.483Z",
+  "updatedAt": "2026-12-02T17:38:05.050Z",
   "seq": {
     "xhs": 1,
-    "bili": 89
+    "bili": 93
   },
   "activities": [
     {
@@ -6150,6 +6150,288 @@
       "events": [
         {
           "at": "2026-12-01T22:17:20.483Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261202-90",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117711698926864",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.1】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.1】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.1】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-02T17:38:04.942Z",
+      "updatedAt": "2026-12-02T17:38:04.948Z",
+      "events": [
+        {
+          "at": "2026-12-02T17:38:04.942Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261202-91",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117705793345889",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【11月抽奖】结果全过程",
+      "author": "i搞机的伍六柒",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【11月抽奖】结果全过程",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-02T17:38:04.979Z",
+      "updatedAt": "2026-12-02T17:38:04.984Z",
+      "events": [
+        {
+          "at": "2026-12-02T17:38:04.979Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261202-92",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117705038367614",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "B站抽奖日历：iPhone、扫地机器人、现金1126元｜12.01 官方互动抽奖精选",
+      "author": "抽奖日历",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 35,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "veto",
+          "id": "wechat",
+          "label": "要求加微信/进群/私信领",
+          "points": 35
+        },
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        },
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": 1126,
+          "label": "约 1126 元，算贵的"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "B站抽奖日历：iPhone、扫地机器人、现金1126元｜12.01 官方互动抽奖精选\n本期筛选 31 条仍在进行的 B站官方互动抽奖（只收带官方卡片的，UP自办/加微信的一律不收）。 本期大奖 TOP3（按价值排）： 1. iPhone Ultra（12名额，约0.02%）https://www.bilibili.com/opus/1243347243594940416 2. iPhone duo 256G 白色（1名额，约0.00%）https://www.bilibili.com/opus/1266103612415672327 3. 扫地机器人（5名额，约0.03%）https:/",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-02T17:38:05.014Z",
+      "updatedAt": "2026-12-02T17:38:05.019Z",
+      "events": [
+        {
+          "at": "2026-12-02T17:38:05.014Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261202-93",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av818963692",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "咱就是说啊，以后只要抽奖中奖，提到折现两个字了，直接取消中奖资格啊",
+      "author": "小喵酱的小淼",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "咱就是说啊，以后只要抽奖中奖，提到折现两个字了，直接取消中奖资格啊",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-02T17:38:05.050Z",
+      "updatedAt": "2026-12-02T17:38:05.054Z",
+      "events": [
+        {
+          "at": "2026-12-02T17:38:05.050Z",
           "type": "created",
           "detail": "录入"
         }
