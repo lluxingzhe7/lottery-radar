@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T17:38:05.050Z",
+  "updatedAt": "2026-12-03T19:05:02.408Z",
   "seq": {
     "xhs": 1,
-    "bili": 93
+    "bili": 97
   },
   "activities": [
     {
@@ -6432,6 +6432,274 @@
       "events": [
         {
           "at": "2026-12-02T17:38:05.050Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261203-94",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117687992850867",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "又抽奖",
+      "author": "寅媛",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "又抽奖\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-03T19:05:02.240Z",
+      "updatedAt": "2026-12-03T19:05:02.250Z",
+      "events": [
+        {
+          "at": "2026-12-03T19:05:02.240Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261203-95",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117699334184860",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "付费抽奖，中奖主播不发奖",
+      "author": "万一就我咯",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "付费抽奖，中奖主播不发奖\n主播私自修改抽奖规则",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-03T19:05:02.294Z",
+      "updatedAt": "2026-12-03T19:05:02.303Z",
+      "events": [
+        {
+          "at": "2026-12-03T19:05:02.294Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261203-96",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117711766033764",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "11月抽奖结果公布了，但是12月.........",
+      "author": "瑾观数码",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "11月抽奖结果公布了，但是12月.........\n12月还有抽奖，这次规模更大，奖品更丰富，到底是什么呢........",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-03T19:05:02.351Z",
+      "updatedAt": "2026-12-03T19:05:02.360Z",
+      "events": [
+        {
+          "at": "2026-12-03T19:05:02.351Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261203-97",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117723292042907",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "过门活动啦，送福利",
+      "author": "露姐露露H",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "过门活动啦，送福利\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-03T19:05:02.408Z",
+      "updatedAt": "2026-12-03T19:05:02.417Z",
+      "events": [
+        {
+          "at": "2026-12-03T19:05:02.408Z",
           "type": "created",
           "detail": "录入"
         }
