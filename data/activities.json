@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T19:05:02.408Z",
+  "updatedAt": "2026-12-04T09:56:14.909Z",
   "seq": {
     "xhs": 1,
-    "bili": 97
+    "bili": 101
   },
   "activities": [
     {
@@ -6700,6 +6700,274 @@
       "events": [
         {
           "at": "2026-12-03T19:05:02.408Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261204-98",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117720590846222",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "金铲铲离子火花奖池抽奖实测，大家都出什么了呢？",
+      "author": "小陈同学kg",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "金铲铲离子火花奖池抽奖实测，大家都出什么了呢？\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-04T09:56:14.758Z",
+      "updatedAt": "2026-12-04T09:56:14.766Z",
+      "events": [
+        {
+          "at": "2026-12-04T09:56:14.758Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261204-99",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117722637666625",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "限时抽奖活动公布规则，干就完了！",
+      "author": "CFM猫猫虫",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "限时抽奖活动公布规则，干就完了！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-04T09:56:14.809Z",
+      "updatedAt": "2026-12-04T09:56:14.816Z",
+      "events": [
+        {
+          "at": "2026-12-04T09:56:14.809Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261204-100",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117722973210284",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "大萌玄品时装抽奖试水",
+      "author": "小运不错",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "大萌玄品时装抽奖试水\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-04T09:56:14.858Z",
+      "updatedAt": "2026-12-04T09:56:14.866Z",
+      "events": [
+        {
+          "at": "2026-12-04T09:56:14.858Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261204-101",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117727402400262",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "限时抽奖少了几把武器？免费送钥匙即将上线",
+      "author": "小霸王解说",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "限时抽奖少了几把武器？免费送钥匙即将上线\n限时抽奖少了几把武器？免费送钥匙即将上线",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-04T09:56:14.909Z",
+      "updatedAt": "2026-12-04T09:56:14.917Z",
+      "events": [
+        {
+          "at": "2026-12-04T09:56:14.909Z",
           "type": "created",
           "detail": "录入"
         }
