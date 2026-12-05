@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T09:43:05.700Z",
+  "updatedAt": "2026-12-05T18:27:04.637Z",
   "seq": {
     "xhs": 1,
-    "bili": 113
+    "bili": 117
   },
   "activities": [
     {
@@ -7815,6 +7815,291 @@
       "events": [
         {
           "at": "2026-12-05T09:43:05.700Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261205-114",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117731999357038",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "圣诞皮肤抽奖上线！全网首抽能抽出来吗？",
+      "author": "荒野蜂妹",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "圣诞皮肤抽奖上线！全网首抽能抽出来吗？\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-05T18:27:04.476Z",
+      "updatedAt": "2026-12-05T18:27:04.484Z",
+      "events": [
+        {
+          "at": "2026-12-05T18:27:04.476Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261205-115",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117694888150622",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "三模键盘包邮送！十二月包月充电抽奖大回馈",
+      "author": "打铁的杨厂长",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 66,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "ship",
+          "label": "包邮/顺丰",
+          "points": 6
+        },
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（键盘），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "三模键盘包邮送！十二月包月充电抽奖大回馈\n还是老规矩，看到视频的时候到我主页置顶动态参加抽奖就行，评论区发是没用的哈",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-05T18:27:04.533Z",
+      "updatedAt": "2026-12-05T18:27:04.543Z",
+      "events": [
+        {
+          "at": "2026-12-05T18:27:04.533Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261205-116",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117732083308982",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "王者荣耀世界：S2赛季老玩家运气爆棚免费35抽抽出红皮头发+衣服抽奖实况",
+      "author": "Noetar",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "cloth",
+          "label": "服饰/箱包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "王者荣耀世界：S2赛季老玩家运气爆棚免费35抽抽出红皮头发+衣服抽奖实况\n开服第一天玩到现在没缺勤过，运气总算眷顾我一次了",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-05T18:27:04.585Z",
+      "updatedAt": "2026-12-05T18:27:04.594Z",
+      "events": [
+        {
+          "at": "2026-12-05T18:27:04.585Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261205-117",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117731462486766",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "郑州一女子坐公交车抽中10999元iPhone 18 Pro Max！公交公司：“二等奖苹果手表 三等奖华为耳机 后续还有5期抽奖活动”（ 编辑：小易）",
+      "author": "大象新闻",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": 10999,
+          "label": "约 10999 元，算贵的"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "郑州一女子坐公交车抽中10999元iPhone 18 Pro Max！公交公司：“二等奖苹果手表 三等奖华为耳机 后续还有5期抽奖活动”（ 编辑：小易）",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-05T18:27:04.637Z",
+      "updatedAt": "2026-12-05T18:27:04.646Z",
+      "events": [
+        {
+          "at": "2026-12-05T18:27:04.637Z",
           "type": "created",
           "detail": "录入"
         }
