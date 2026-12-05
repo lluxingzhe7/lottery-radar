@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T18:51:22.761Z",
+  "updatedAt": "2026-12-05T01:28:04.712Z",
   "seq": {
     "xhs": 1,
-    "bili": 105
+    "bili": 109
   },
   "activities": [
     {
@@ -7252,6 +7252,289 @@
       "events": [
         {
           "at": "2026-12-04T18:51:22.761Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261205-106",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117720523740449",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "王者荣耀世界S2红皮抽奖实录",
+      "author": "林与花海",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "王者荣耀世界S2红皮抽奖实录\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-05T01:28:04.555Z",
+      "updatedAt": "2026-12-05T01:28:04.564Z",
+      "events": [
+        {
+          "at": "2026-12-05T01:28:04.555Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261205-107",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117727922558412",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "劫杯到场抽奖奖励一览",
+      "author": "逆风刀客-永劫",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "劫杯到场抽奖奖励一览\n劫杯现场场间抽奖，到场英雄可参与。奖品含变体精灵电竞椅L50、殷紫萍金谪·夜影浮香、横刀红谪·泣珠痕和劫杯战旗。宝箱抽取按三日分场：每天各抽2位送灵韵宝箱任选礼300、10位送100、20位送50。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-05T01:28:04.608Z",
+      "updatedAt": "2026-12-05T01:28:04.617Z",
+      "events": [
+        {
+          "at": "2026-12-05T01:28:04.608Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261205-108",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117727603788237",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "√卡周年庆，12杀龄送12抽奖券，相当于每玩一年送你3块钱，抠门到家了",
+      "author": "趁雪_听风",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 15,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "risk",
+          "id": "valueLow",
+          "label": "奖品太便宜",
+          "points": 25
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "low",
+          "amount": 3,
+          "label": "约 3 元，太便宜"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": true,
+          "restricted": false,
+          "label": "券，未看到使用限制"
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "太便宜，凑热闹不值得"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "√卡周年庆，12杀龄送12抽奖券，相当于每玩一年送你3块钱，抠门到家了\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-05T01:28:04.659Z",
+      "updatedAt": "2026-12-05T01:28:04.667Z",
+      "events": [
+        {
+          "at": "2026-12-05T01:28:04.659Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261205-109",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117728979454530",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "白嫖AK奉先！ 新生愿望抽奖",
+      "author": "CFM忆曦欲曙",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "白嫖AK奉先！ 新生愿望抽奖\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-05T01:28:04.712Z",
+      "updatedAt": "2026-12-05T01:28:04.720Z",
+      "events": [
+        {
+          "at": "2026-12-05T01:28:04.712Z",
           "type": "created",
           "detail": "录入"
         }
