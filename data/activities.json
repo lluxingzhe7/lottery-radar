@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T01:28:04.712Z",
+  "updatedAt": "2026-12-05T09:43:05.700Z",
   "seq": {
     "xhs": 1,
-    "bili": 109
+    "bili": 113
   },
   "activities": [
     {
@@ -7535,6 +7535,286 @@
       "events": [
         {
           "at": "2026-12-05T01:28:04.712Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261205-110",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av539188994",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "不知不觉参与了这么多充电抽奖，简单记录一下",
+      "author": "锦州杨三炮",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "不知不觉参与了这么多充电抽奖，简单记录一下\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-05T09:43:05.550Z",
+      "updatedAt": "2026-12-05T09:43:05.558Z",
+      "events": [
+        {
+          "at": "2026-12-05T09:43:05.550Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261205-111",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117727721163612",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉主播 宠粉合集",
+      "author": "jqm7739",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉主播 宠粉合集\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-05T09:43:05.602Z",
+      "updatedAt": "2026-12-05T09:43:05.611Z",
+      "events": [
+        {
+          "at": "2026-12-05T09:43:05.602Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261205-112",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117728023158096",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉主播",
+      "author": "Eavilx",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉主播\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-05T09:43:05.652Z",
+      "updatedAt": "2026-12-05T09:43:05.660Z",
+      "events": [
+        {
+          "at": "2026-12-05T09:43:05.652Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261205-113",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av114449973251843",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "去动态直播预约抽奖",
+      "author": "想唱歌的火鸡",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "去动态直播预约抽奖\n去去动态看直播预约来抽奖 互动抽奖 关注 点赞 转发 评论 抽奖",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-05T09:43:05.700Z",
+      "updatedAt": "2026-12-05T09:43:05.708Z",
+      "events": [
+        {
+          "at": "2026-12-05T09:43:05.700Z",
           "type": "created",
           "detail": "录入"
         }
