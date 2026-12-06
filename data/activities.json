@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T18:27:04.637Z",
+  "updatedAt": "2026-12-06T00:28:59.804Z",
   "seq": {
     "xhs": 1,
-    "bili": 117
+    "bili": 121
   },
   "activities": [
     {
@@ -8100,6 +8100,282 @@
       "events": [
         {
           "at": "2026-12-05T18:27:04.637Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261206-118",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117734046237633",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "我在B在抽奖中奖后被拉黑了",
+      "author": "夜影宵河",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "我在B在抽奖中奖后被拉黑了\n内容绝对属 实转发本视频就是对我最大的帮助，本视频下载链： https://wwalo.lanzouq.com/b01i5z14xe 密码:b46o",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-06T00:28:59.621Z",
+      "updatedAt": "2026-12-06T00:28:59.629Z",
+      "events": [
+        {
+          "at": "2026-12-06T00:28:59.621Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261206-119",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117734482381308",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "12.05限时抽奖有中奖的吗？八个奖励颗粒无收，还好有玉麒麟",
+      "author": "柿子大仙",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "12.05限时抽奖有中奖的吗？八个奖励颗粒无收，还好有玉麒麟\nCF手游 设备：ROG 9 Pro",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-06T00:28:59.718Z",
+      "updatedAt": "2026-12-06T00:28:59.725Z",
+      "events": [
+        {
+          "at": "2026-12-06T00:28:59.718Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261206-120",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117722453119396",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "12月5日限时抽奖参与及兑换流程",
+      "author": "阿田游戏解说",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "12月5日限时抽奖参与及兑换流程\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-06T00:28:59.761Z",
+      "updatedAt": "2026-12-06T00:28:59.768Z",
+      "events": [
+        {
+          "at": "2026-12-06T00:28:59.761Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261206-121",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117732586555661",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "流放之路S31 神龛人送全套装备抽奖环节（中奖的水友记得联系我）",
+      "author": "酒话小雨",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（套装），具体价格待核"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "流放之路S31 神龛人送全套装备抽奖环节（中奖的水友记得联系我）",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-06T00:28:59.804Z",
+      "updatedAt": "2026-12-06T00:28:59.811Z",
+      "events": [
+        {
+          "at": "2026-12-06T00:28:59.804Z",
           "type": "created",
           "detail": "录入"
         }
