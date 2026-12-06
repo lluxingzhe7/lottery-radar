@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T08:03:52.385Z",
+  "updatedAt": "2026-12-06T17:01:54.927Z",
   "seq": {
     "xhs": 1,
-    "bili": 125
+    "bili": 129
   },
   "activities": [
     {
@@ -8638,6 +8638,274 @@
       "events": [
         {
           "at": "2026-12-06T08:03:52.385Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261206-126",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117608166790999",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "4w粉丝福利抽奖来啦！全程直播抽奖！",
+      "author": "残叶与鱼",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "4w粉丝福利抽奖来啦！全程直播抽奖！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-06T17:01:54.784Z",
+      "updatedAt": "2026-12-06T17:01:54.792Z",
+      "events": [
+        {
+          "at": "2026-12-06T17:01:54.784Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261206-127",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117734700548554",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "70公益福利服毕业白嫖累计白嫖 新人送100毕业抽奖每日送毕业抽奖778/60*91*53",
+      "author": "一她说话有股孩子气一",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "70公益福利服毕业白嫖累计白嫖 新人送100毕业抽奖每日送毕业抽奖778/60*91*53\n70公益福利服毕业白嫖累计白嫖 新人送100毕业抽奖每日送毕业抽奖778/60*91*53",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-06T17:01:54.828Z",
+      "updatedAt": "2026-12-06T17:01:54.837Z",
+      "events": [
+        {
+          "at": "2026-12-06T17:01:54.828Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261206-128",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117736764081773",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "又又又送福利",
+      "author": "熊茂暗区突围",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "又又又送福利\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-06T17:01:54.879Z",
+      "updatedAt": "2026-12-06T17:01:54.888Z",
+      "events": [
+        {
+          "at": "2026-12-06T17:01:54.879Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261206-129",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117723023540681",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "「抽奖」2026年辛苦啦！来领取你的年终奖吧～",
+      "author": "浩然Wesley",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "「抽奖」2026年辛苦啦！来领取你的年终奖吧～",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-06T17:01:54.926Z",
+      "updatedAt": "2026-12-06T17:01:54.935Z",
+      "events": [
+        {
+          "at": "2026-12-06T17:01:54.926Z",
           "type": "created",
           "detail": "录入"
         }
