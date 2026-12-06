@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T00:28:59.804Z",
+  "updatedAt": "2026-12-06T08:03:52.385Z",
   "seq": {
     "xhs": 1,
-    "bili": 121
+    "bili": 125
   },
   "activities": [
     {
@@ -8376,6 +8376,268 @@
       "events": [
         {
           "at": "2026-12-06T00:28:59.804Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261206-122",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117734465607752",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.5】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.5】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.5】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-06T08:03:52.225Z",
+      "updatedAt": "2026-12-06T08:03:52.235Z",
+      "events": [
+        {
+          "at": "2026-12-06T08:03:52.225Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261206-123",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117737737166108",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "福利抽奖雷子都没抽到，到底谁在中奖！",
+      "author": "小霸王解说",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "福利抽奖雷子都没抽到，到底谁在中奖！\n福利抽奖雷子都没抽到，到底谁在中奖！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-06T08:03:52.280Z",
+      "updatedAt": "2026-12-06T08:03:52.289Z",
+      "events": [
+        {
+          "at": "2026-12-06T08:03:52.280Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261206-124",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117700978284000",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "元梦之星遗落珍宝抽奖",
+      "author": "若书云",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "元梦之星遗落珍宝抽奖\n纪念元梦第一个高级皮，赌徒的眼泪",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-06T08:03:52.332Z",
+      "updatedAt": "2026-12-06T08:03:52.341Z",
+      "events": [
+        {
+          "at": "2026-12-06T08:03:52.332Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261206-125",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117689267782004",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖ing",
+      "author": "祎娴",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽奖ing\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-06T08:03:52.385Z",
+      "updatedAt": "2026-12-06T08:03:52.393Z",
+      "events": [
+        {
+          "at": "2026-12-06T08:03:52.385Z",
           "type": "created",
           "detail": "录入"
         }
