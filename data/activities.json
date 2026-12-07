@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T04:21:12.532Z",
+  "updatedAt": "2026-12-07T15:54:16.408Z",
   "seq": {
     "xhs": 1,
-    "bili": 137
+    "bili": 141
   },
   "activities": [
     {
@@ -9480,6 +9480,274 @@
       "events": [
         {
           "at": "2026-12-07T04:21:12.532Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261207-138",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117733593190806",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "56次参与限时抽奖都中了什么，不会真的有人四次全中吧",
+      "author": "阿田游戏解说",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "56次参与限时抽奖都中了什么，不会真的有人四次全中吧\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-07T15:54:16.081Z",
+      "updatedAt": "2026-12-07T15:54:16.090Z",
+      "events": [
+        {
+          "at": "2026-12-07T15:54:16.081Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261207-139",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117740438297276",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "庆贺喜爱福爱慕嘉年华爱抽奖陪跑成功",
+      "author": "一只小哑吧",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "庆贺喜爱福爱慕嘉年华爱抽奖陪跑成功\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-07T15:54:16.126Z",
+      "updatedAt": "2026-12-07T15:54:16.135Z",
+      "events": [
+        {
+          "at": "2026-12-07T15:54:16.126Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261207-140",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117739683318086",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "震惊：“cfm直播人气未达1200人次”“单项抽奖活动确超过160万人参与”；“不少玩家家吐槽被周年庆折磨的苦不堪言，浪费人力物力一无所获”",
+      "author": "天水姜伯约啊",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "震惊：“cfm直播人气未达1200人次”“单项抽奖活动确超过160万人参与”；“不少玩家家吐槽被周年庆折磨的苦不堪言，浪费人力物力一无所获”\n“百万人气究竟是真实玩家？还是阴兵特调？”",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-07T15:54:16.172Z",
+      "updatedAt": "2026-12-07T15:54:16.192Z",
+      "events": [
+        {
+          "at": "2026-12-07T15:54:16.172Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261207-141",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117744951363885",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【DIYY】小作坊抽大奖，车主发力了！女主播抽奖最低火箭，金爷直接赞助LV！",
+      "author": "熊毅弟弟",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【DIYY】小作坊抽大奖，车主发力了！女主播抽奖最低火箭，金爷直接赞助LV！\ndiyy刘頔：https://www.douyu.com/231059",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-07T15:54:16.408Z",
+      "updatedAt": "2026-12-07T15:54:16.416Z",
+      "events": [
+        {
+          "at": "2026-12-07T15:54:16.408Z",
           "type": "created",
           "detail": "录入"
         }
