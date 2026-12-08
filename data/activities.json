@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T04:48:59.563Z",
+  "updatedAt": "2026-12-08T16:02:09.883Z",
   "seq": {
     "xhs": 1,
-    "bili": 145
+    "bili": 149
   },
   "activities": [
     {
@@ -10016,6 +10016,305 @@
       "events": [
         {
           "at": "2026-12-08T04:48:59.562Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261208-146",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117749514766597",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "念董卓抽奖又吃保底",
+      "author": "欢杀林一",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "念董卓抽奖又吃保底\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-08T16:02:09.699Z",
+      "updatedAt": "2026-12-08T16:02:09.710Z",
+      "events": [
+        {
+          "at": "2026-12-08T16:02:09.699Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261208-147",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117743927953830",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "终于1000粉了，一波福利抽奖，还有贴心的去松饼服务【抽奖截止时间 2026 年 12 月 17 日 24:00】",
+      "author": "皮志杰gamer",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 72,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "inplatform",
+          "label": "平台内评论区/转发抽奖",
+          "points": 8
+        },
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "bonus",
+          "id": "ship",
+          "label": "包邮/顺丰",
+          "points": 6
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "dm",
+          "label": "私信博主",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "终于1000粉了，一波福利抽奖，还有贴心的去松饼服务【抽奖截止时间 2026 年 12 月 17 日 24:00】\n抽奖截止时间 2026 年 12 月 17 日 24:00 参与方式： 在本条视频底下评论抽奖。我会在截止时间之后拿工具抽取，注意，奖品是给粉丝的，也就是关注者，如果抽取的时候你还没关注，你的名额是会被跳过重新抽的。再强调一遍中奖条件是：不需要点赞、不需要转发。本视频底下评论（内容不限）+关注。 中奖以后我会第一时间来联系你的，所以大家确认一件事就是有没有关私信，你所对应的奖品号码根据抽奖顺序决定，因为是盲盒，所以理论上也不影响。 大陆快递能发的统统包邮，快递发不到的或者什么港澳台海外地区的我可以给你发",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-08T16:02:09.760Z",
+      "updatedAt": "2026-12-08T16:02:09.771Z",
+      "events": [
+        {
+          "at": "2026-12-08T16:02:09.760Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261208-148",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117750856947712",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "周年直播送福利了",
+      "author": "名将杀阿火",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "周年直播送福利了\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-08T16:02:09.822Z",
+      "updatedAt": "2026-12-08T16:02:09.834Z",
+      "events": [
+        {
+          "at": "2026-12-08T16:02:09.822Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261208-149",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117740069197159",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.6】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.6】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.6】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-08T16:02:09.883Z",
+      "updatedAt": "2026-12-08T16:02:09.894Z",
+      "events": [
+        {
+          "at": "2026-12-08T16:02:09.883Z",
           "type": "created",
           "detail": "录入"
         }
