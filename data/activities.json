@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T15:54:16.408Z",
+  "updatedAt": "2026-12-08T04:48:59.563Z",
   "seq": {
     "xhs": 1,
-    "bili": 141
+    "bili": 145
   },
   "activities": [
     {
@@ -9748,6 +9748,274 @@
       "events": [
         {
           "at": "2026-12-07T15:54:16.408Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261208-142",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av114794359229502",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【宠粉抽奖】10年大会员，直接送到2037年！",
+      "author": "超离谱科技",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【宠粉抽奖】10年大会员，直接送到2037年！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-08T04:48:59.371Z",
+      "updatedAt": "2026-12-08T04:48:59.385Z",
+      "events": [
+        {
+          "at": "2026-12-08T04:48:59.371Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261208-143",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117745538565599",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖送3D呆鸟的现场，幸运之星诞生了",
+      "author": "呆得像鸟",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽奖送3D呆鸟的现场，幸运之星诞生了\n见上期牢魔进季后赛抽奖",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-08T04:48:59.442Z",
+      "updatedAt": "2026-12-08T04:48:59.452Z",
+      "events": [
+        {
+          "at": "2026-12-08T04:48:59.442Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261208-144",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117732049750475",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】2026年度回馈粉丝 乐高4195直接送 免费参与",
+      "author": "堕落的天使Jason",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【抽奖】2026年度回馈粉丝 乐高4195直接送 免费参与\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-08T04:48:59.499Z",
+      "updatedAt": "2026-12-08T04:48:59.509Z",
+      "events": [
+        {
+          "at": "2026-12-08T04:48:59.499Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261208-145",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117736780860187",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】648免费送！游戏大志哥回馈粉丝暨生日福利！粉丝越多名额越多！",
+      "author": "游戏大志哥",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【抽奖】648免费送！游戏大志哥回馈粉丝暨生日福利！粉丝越多名额越多！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-08T04:48:59.562Z",
+      "updatedAt": "2026-12-08T04:48:59.573Z",
+      "events": [
+        {
+          "at": "2026-12-08T04:48:59.562Z",
           "type": "created",
           "detail": "录入"
         }
