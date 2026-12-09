@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T16:02:09.883Z",
+  "updatedAt": "2026-12-09T01:49:08.463Z",
   "seq": {
     "xhs": 1,
-    "bili": 149
+    "bili": 153
   },
   "activities": [
     {
@@ -10315,6 +10315,283 @@
       "events": [
         {
           "at": "2026-12-08T16:02:09.883Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261209-150",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117749246394698",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "小叶紫檀开料完成，支持任何定制需求，评论区抽奖送一个笔筒",
+      "author": "海阑干文玩工作室",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "inplatform",
+          "label": "平台内评论区/转发抽奖",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "小叶紫檀开料完成，支持任何定制需求，评论区抽奖送一个笔筒\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-09T01:49:08.299Z",
+      "updatedAt": "2026-12-09T01:49:08.322Z",
+      "events": [
+        {
+          "at": "2026-12-09T01:49:08.299Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261209-151",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117723526858043",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "吐槽codm在天美周年庆抽奖活动送的东西太垃圾，被别人当做串子了",
+      "author": "KIRBO_Iroha",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "吐槽codm在天美周年庆抽奖活动送的东西太垃圾，被别人当做串子了\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-09T01:49:08.364Z",
+      "updatedAt": "2026-12-09T01:49:08.373Z",
+      "events": [
+        {
+          "at": "2026-12-09T01:49:08.364Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261209-152",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117246517055680",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【粉丝抽奖】iPhone 18 pro max、苹果耳机抽奖送！",
+      "author": "来电报告",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（耳机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【粉丝抽奖】iPhone 18 pro max、苹果耳机抽奖送！\n具体详情查看置顶动态，一定要记得【关注】+【转发】才算成功参与，抽奖传送门→https://b23.tv/32D7cI9",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-09T01:49:08.413Z",
+      "updatedAt": "2026-12-09T01:49:08.423Z",
+      "events": [
+        {
+          "at": "2026-12-09T01:49:08.413Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261209-153",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117530219775743",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】一加Ace7Pro免费送！！！共21个名额",
+      "author": "FZ峰仔",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【抽奖】一加Ace7Pro免费送！！！共21个名额\n抽奖动态👉🏻https://www.bilibili.com/opus/1264998878097178648",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-09T01:49:08.463Z",
+      "updatedAt": "2026-12-09T01:49:08.472Z",
+      "events": [
+        {
+          "at": "2026-12-09T01:49:08.463Z",
           "type": "created",
           "detail": "录入"
         }
