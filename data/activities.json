@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T13:47:12.444Z",
+  "updatedAt": "2026-12-10T04:43:49.922Z",
   "seq": {
     "xhs": 1,
-    "bili": 154
+    "bili": 158
   },
   "activities": [
     {
@@ -10659,6 +10659,274 @@
       "events": [
         {
           "at": "2026-12-09T13:47:12.444Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261210-155",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117756460538179",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "小祈宠粉福利大放送！",
+      "author": "PTCG小祈卡社",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "小祈宠粉福利大放送！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-10T04:43:49.760Z",
+      "updatedAt": "2026-12-10T04:43:49.770Z",
+      "events": [
+        {
+          "at": "2026-12-10T04:43:49.760Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261210-156",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117755386926390",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉福利来咯o(^▽^)o",
+      "author": "呀咪ouo",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉福利来咯o(^▽^)o\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-10T04:43:49.813Z",
+      "updatedAt": "2026-12-10T04:43:49.823Z",
+      "events": [
+        {
+          "at": "2026-12-10T04:43:49.813Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261210-157",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117756192168620",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "恭喜你中奖啦！25➕🎁贵货好货全抽送！！",
+      "author": "变美天才心凌酱",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "恭喜你中奖啦！25➕🎁贵货好货全抽送！！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-10T04:43:49.866Z",
+      "updatedAt": "2026-12-10T04:43:49.877Z",
+      "events": [
+        {
+          "at": "2026-12-10T04:43:49.866Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261210-158",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117738072709120",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "居然说千代假宠粉？",
+      "author": "千代蛋仔派对",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "居然说千代假宠粉？\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-10T04:43:49.922Z",
+      "updatedAt": "2026-12-10T04:43:49.933Z",
+      "events": [
+        {
+          "at": "2026-12-10T04:43:49.922Z",
           "type": "created",
           "detail": "录入"
         }
