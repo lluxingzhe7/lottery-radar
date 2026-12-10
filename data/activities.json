@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T04:43:49.922Z",
+  "updatedAt": "2026-12-10T20:19:58.811Z",
   "seq": {
     "xhs": 1,
-    "bili": 158
+    "bili": 162
   },
   "activities": [
     {
@@ -10927,6 +10927,268 @@
       "events": [
         {
           "at": "2026-12-10T04:43:49.922Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261210-159",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117760453577055",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖送一台NUX效果器，三连就可以参加",
+      "author": "山田的世界不只有音乐",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "抽奖送一台NUX效果器，三连就可以参加\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-10T20:19:58.641Z",
+      "updatedAt": "2026-12-10T20:19:58.659Z",
+      "events": [
+        {
+          "at": "2026-12-10T20:19:58.641Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261210-160",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117753910395867",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "日本推活｜唱片放路边白送，抽奖券早被抽走",
+      "author": "日本老四",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": true,
+          "restricted": false,
+          "label": "券，未看到使用限制"
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "日本推活｜唱片放路边白送，抽奖券早被抽走\n东京路边，一箱偶像唱片写着「请随便拿」。有人拿回一张拆开看，唱片还在，附带的抽奖券已经被抽走了。老四讲推活的钱花在哪，为什么有人一买再买，这套规则又是谁定的。 00:00 开场 00:15 老四片头 00:58 一千九百四十万人 01:59 买唱片，买的不是唱片 03:38 地下偶像：一张拍立得 04:45 花到借钱 05:48 为什么是年轻人 07:16 跟大家不一样 13:06 规则是谁定的",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-10T20:19:58.702Z",
+      "updatedAt": "2026-12-10T20:19:58.712Z",
+      "events": [
+        {
+          "at": "2026-12-10T20:19:58.702Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261210-161",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117745135918698",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "庆祝粉丝过万，酬谢抽奖活动，快上车吧~",
+      "author": "木子青聊天室",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "庆祝粉丝过万，酬谢抽奖活动，快上车吧~\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-10T20:19:58.756Z",
+      "updatedAt": "2026-12-10T20:19:58.766Z",
+      "events": [
+        {
+          "at": "2026-12-10T20:19:58.756Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261210-162",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117551023526015",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖啦】索尼PS5免费送！！冲鸭",
+      "author": "安可可测评实验室",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【抽奖啦】索尼PS5免费送！！冲鸭\n开奖日期12.25！ 感谢大家的支持！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-10T20:19:58.810Z",
+      "updatedAt": "2026-12-10T20:19:58.821Z",
+      "events": [
+        {
+          "at": "2026-12-10T20:19:58.810Z",
           "type": "created",
           "detail": "录入"
         }
