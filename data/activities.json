@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T20:19:58.811Z",
+  "updatedAt": "2026-12-11T10:27:56.877Z",
   "seq": {
     "xhs": 1,
-    "bili": 162
+    "bili": 166
   },
   "activities": [
     {
@@ -11189,6 +11189,274 @@
       "events": [
         {
           "at": "2026-12-10T20:19:58.810Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261211-163",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117765050473056",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "鸿蒙星空，12月第11次抽奖，20连抽。又中个金骗我白高兴。",
+      "author": "美女剑豪带着烤肉莱了",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "鸿蒙星空，12月第11次抽奖，20连抽。又中个金骗我白高兴。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-11T10:27:56.750Z",
+      "updatedAt": "2026-12-11T10:27:56.759Z",
+      "events": [
+        {
+          "at": "2026-12-11T10:27:56.750Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261211-164",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117766291987195",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "超市做抽奖活动，两人抽中半边猪肉后闹矛盾，民警“提刀”巧化解",
+      "author": "star星视频",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "超市做抽奖活动，两人抽中半边猪肉后闹矛盾，民警“提刀”巧化解\n超市做抽奖活动，两人抽中半边猪肉后闹矛盾，民警“提刀”巧化解",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-11T10:27:56.795Z",
+      "updatedAt": "2026-12-11T10:27:56.802Z",
+      "events": [
+        {
+          "at": "2026-12-11T10:27:56.795Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261211-165",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117764580707126",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖送人",
+      "author": "失呆症",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽奖送人\n等到500粉的时候就送",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-11T10:27:56.838Z",
+      "updatedAt": "2026-12-11T10:27:56.845Z",
+      "events": [
+        {
+          "at": "2026-12-11T10:27:56.838Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261211-166",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117765990124246",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "新出的维克托礼包抽奖",
+      "author": "C星小南梁",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "新出的维克托礼包抽奖\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-11T10:27:56.877Z",
+      "updatedAt": "2026-12-11T10:27:56.884Z",
+      "events": [
+        {
+          "at": "2026-12-11T10:27:56.877Z",
           "type": "created",
           "detail": "录入"
         }
