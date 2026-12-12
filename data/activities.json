@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T03:40:26.842Z",
+  "updatedAt": "2026-12-12T18:57:51.852Z",
   "seq": {
     "xhs": 1,
-    "bili": 170
+    "bili": 174
   },
   "activities": [
     {
@@ -11725,6 +11725,296 @@
       "events": [
         {
           "at": "2026-12-12T03:40:26.842Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261212-171",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117759597876626",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "Kards11月激励抽奖及规则说明（24小时闪抽）",
+      "author": "__无关人员__",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "Kards11月激励抽奖及规则说明（24小时闪抽）",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-12T18:57:51.713Z",
+      "updatedAt": "2026-12-12T18:57:51.722Z",
+      "events": [
+        {
+          "at": "2026-12-12T18:57:51.713Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261212-172",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117768775009820",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "我来给大家送福利了，希望早日能突破10个粉丝",
+      "author": "诅咒-论坛",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "我来给大家送福利了，希望早日能突破10个粉丝\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-12T18:57:51.760Z",
+      "updatedAt": "2026-12-12T18:57:51.769Z",
+      "events": [
+        {
+          "at": "2026-12-12T18:57:51.760Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261212-173",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av1450423593",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【年终大抽奖】医生也送智商税？录制现场秒变许愿屋？都进来接好运吧！",
+      "author": "大物是也",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【年终大抽奖】医生也送智商税？录制现场秒变许愿屋？都进来接好运吧！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-12T18:57:51.806Z",
+      "updatedAt": "2026-12-12T18:57:51.815Z",
+      "events": [
+        {
+          "at": "2026-12-12T18:57:51.806Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261212-174",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av904206226",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【互动抽奖】办公室圣诞礼物交换，人均200元礼物参考！",
+      "author": "玩转免税购乐帮",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 30,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        },
+        {
+          "kind": "risk",
+          "id": "quality",
+          "label": "入口/上身物品来源不明",
+          "points": 20
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": 200,
+          "label": "约 200 元，算贵的"
+        },
+        "category": {
+          "key": "beauty",
+          "label": "护肤/彩妆",
+          "risk": true
+        },
+        "quality": {
+          "risk": true,
+          "label": "入口/上身物品，来源不明，质量没法保证"
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "入口/上身的东西，质量没法保证"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【互动抽奖】办公室圣诞礼物交换，人均200元礼物参考！\n我们办公室每年都会进行圣诞礼物交换，预算在200元左右，可以给大家一个礼物参考~ 另外本期与免税无关~纯纯娱乐~ 今年圣诞我司甚至连圣诞树还没来得及摆起来，办公室的人就一个一个消失了... 但气氛还是得有，所以我们给大家也准备了一份礼物！ 【在留言区分享你对明年的计划和期许】，我们将会啾一位粉丝送出GUCCI口红一支！！ 快快互动起来吧~",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-12T18:57:51.852Z",
+      "updatedAt": "2026-12-12T18:57:51.861Z",
+      "events": [
+        {
+          "at": "2026-12-12T18:57:51.852Z",
           "type": "created",
           "detail": "录入"
         }
