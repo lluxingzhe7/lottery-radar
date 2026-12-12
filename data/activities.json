@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T10:27:56.877Z",
+  "updatedAt": "2026-12-12T03:40:26.842Z",
   "seq": {
     "xhs": 1,
-    "bili": 166
+    "bili": 170
   },
   "activities": [
     {
@@ -11457,6 +11457,274 @@
       "events": [
         {
           "at": "2026-12-11T10:27:56.877Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261212-167",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117767969703518",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "累充达648啦！【领取奖励+抽盲盒+宠粉】",
+      "author": "小绿芋圆-备战中考版",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "累充达648啦！【领取奖励+抽盲盒+宠粉】\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-12T03:40:26.697Z",
+      "updatedAt": "2026-12-12T03:40:26.708Z",
+      "events": [
+        {
+          "at": "2026-12-12T03:40:26.697Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261212-168",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117748659133727",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "因为说了百万阴兵抽奖，结果被人喷了",
+      "author": "cf老纪念",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "因为说了百万阴兵抽奖，结果被人喷了\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-12T03:40:26.744Z",
+      "updatedAt": "2026-12-12T03:40:26.754Z",
+      "events": [
+        {
+          "at": "2026-12-12T03:40:26.744Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261212-169",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117745588902399",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "限时抽奖爆出内定节奏引发广大玩家众怒！春/香香/游骑兵/王者COP自选你们会如何选择？",
+      "author": "帅哥很苦恼解说",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "限时抽奖爆出内定节奏引发广大玩家众怒！春/香香/游骑兵/王者COP自选你们会如何选择？\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-12T03:40:26.792Z",
+      "updatedAt": "2026-12-12T03:40:26.802Z",
+      "events": [
+        {
+          "at": "2026-12-12T03:40:26.792Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261212-170",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117727435949218",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【星布谷地】超重要！开服千万别无脑抽奖！！！",
+      "author": "魔力骗骗花",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【星布谷地】超重要！开服千万别无脑抽奖！！！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-12T03:40:26.842Z",
+      "updatedAt": "2026-12-12T03:40:26.866Z",
+      "events": [
+        {
+          "at": "2026-12-12T03:40:26.842Z",
           "type": "created",
           "detail": "录入"
         }
