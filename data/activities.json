@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T18:57:51.852Z",
+  "updatedAt": "2026-12-13T07:55:51.905Z",
   "seq": {
     "xhs": 1,
-    "bili": 174
+    "bili": 178
   },
   "activities": [
     {
@@ -12015,6 +12015,276 @@
       "events": [
         {
           "at": "2026-12-12T18:57:51.852Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261213-175",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117773321636862",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "圣诞节开箱活动开启！免费送抽奖船？",
+      "author": "是何夕a-准高三版",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "圣诞节开箱活动开启！免费送抽奖船？\n简评：虽然没啥强度，不过免费的要啥自行车，大家记得每天打一把哦",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-13T07:55:51.768Z",
+      "updatedAt": "2026-12-13T07:55:51.777Z",
+      "events": [
+        {
+          "at": "2026-12-13T07:55:51.768Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261213-176",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117755286129796",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "来看赛博抽奖，近期抽奖视频留档",
+      "author": "长烟云中仙",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "来看赛博抽奖，近期抽奖视频留档\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-13T07:55:51.813Z",
+      "updatedAt": "2026-12-13T07:55:51.822Z",
+      "events": [
+        {
+          "at": "2026-12-13T07:55:51.813Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261213-177",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117777633642800",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "王者营地还有一个万象棋的抽奖活动，想参与的可以参与一下，如果是新用户的话，还有下载红包，但是那个是限量的，可能没有了，活动时间到12月31日",
+      "author": "探灵寻秦",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "cash",
+          "label": "现金/红包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "王者营地还有一个万象棋的抽奖活动，想参与的可以参与一下，如果是新用户的话，还有下载红包，但是那个是限量的，可能没有了，活动时间到12月31日\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-13T07:55:51.859Z",
+      "updatedAt": "2026-12-13T07:55:51.868Z",
+      "events": [
+        {
+          "at": "2026-12-13T07:55:51.859Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261213-178",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117771543249971",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖挑战后续 #2",
+      "author": "盗世_z",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "topic",
+          "label": "带话题标签",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "抽奖挑战后续 #2\n审核辛苦！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-13T07:55:51.905Z",
+      "updatedAt": "2026-12-13T07:55:51.914Z",
+      "events": [
+        {
+          "at": "2026-12-13T07:55:51.905Z",
           "type": "created",
           "detail": "录入"
         }
