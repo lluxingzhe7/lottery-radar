@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T07:55:51.905Z",
+  "updatedAt": "2026-12-13T23:36:02.225Z",
   "seq": {
     "xhs": 1,
-    "bili": 178
+    "bili": 182
   },
   "activities": [
     {
@@ -12285,6 +12285,270 @@
       "events": [
         {
           "at": "2026-12-13T07:55:51.905Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261213-179",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117774009505183",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.12】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.12】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.12】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-13T23:36:02.057Z",
+      "updatedAt": "2026-12-13T23:36:02.067Z",
+      "events": [
+        {
+          "at": "2026-12-13T23:36:02.057Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261213-180",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av113969339568364",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抖音评论区抽奖功能终于开放了，赶紧来体验吧",
+      "author": "巨量星图服务商",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "inplatform",
+          "label": "平台内评论区/转发抽奖",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "抖音评论区抽奖功能终于开放了，赶紧来体验吧\n抖音评论区抽奖功能终于开放了，赶紧来体验吧 功能使用方法👉 ①登陆巨量星图客户端www.xingtu.com ②点击添加组件抽奖活动组件 ③设置奖品信息立即发布即可 ④奖品审核通过创建项目给达人下单 ⑤上传视频审核，审核通过够立即发布 Ps：达人端抖音满一万粉丝做加白名单才可以去做抽奖活动 具体以使用情况为准",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-13T23:36:02.109Z",
+      "updatedAt": "2026-12-13T23:36:02.120Z",
+      "events": [
+        {
+          "at": "2026-12-13T23:36:02.109Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261213-181",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av430657177",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "别再傻乎乎转发抽奖了！有可能你根本没有那个资格！！",
+      "author": "小废物龙龙",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "inplatform",
+          "label": "平台内评论区/转发抽奖",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "别再傻乎乎转发抽奖了！有可能你根本没有那个资格！！\n就我转发了很多个抽奖，最后发现可能一开始我们都没有那个机会。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-13T23:36:02.168Z",
+      "updatedAt": "2026-12-13T23:36:02.179Z",
+      "events": [
+        {
+          "at": "2026-12-13T23:36:02.168Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261213-182",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117756527645022",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "新人up第一次抽奖 出机",
+      "author": "卖洛依的小火柴",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "新人up第一次抽奖 出机",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-13T23:36:02.225Z",
+      "updatedAt": "2026-12-13T23:36:02.236Z",
+      "events": [
+        {
+          "at": "2026-12-13T23:36:02.225Z",
           "type": "created",
           "detail": "录入"
         }
