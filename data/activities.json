@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T23:36:02.225Z",
+  "updatedAt": "2026-12-14T10:59:17.980Z",
   "seq": {
     "xhs": 1,
-    "bili": 182
+    "bili": 186
   },
   "activities": [
     {
@@ -12549,6 +12549,302 @@
       "events": [
         {
           "at": "2026-12-13T23:36:02.225Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261214-183",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117782884649886",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖送手机】iPhone17免费送给你！欧皇就是你",
+      "author": "痛点Lab",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（手机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【抽奖送手机】iPhone17免费送给你！欧皇就是你\n抽奖直达链接：https://b23.tv/FC1scrw",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-14T10:59:17.856Z",
+      "updatedAt": "2026-12-14T10:59:17.863Z",
+      "events": [
+        {
+          "at": "2026-12-14T10:59:17.856Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261214-184",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117783656401852",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖活动逆天黑幕？官方连夜发布说明！",
+      "author": "青山wws",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽奖活动逆天黑幕？官方连夜发布说明！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-14T10:59:17.896Z",
+      "updatedAt": "2026-12-14T10:59:17.904Z",
+      "events": [
+        {
+          "at": "2026-12-14T10:59:17.896Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261214-185",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117783773977011",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "大家积极参与作品点赞评论，以及每晚的直播间抽奖，奖品会越来越丰富。#阿磊摩语#摩托车#抽奖#摩托车装备",
+      "author": "阿磊摩语",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "topic",
+          "label": "带话题标签",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "大家积极参与作品点赞评论，以及每晚的直播间抽奖，奖品会越来越丰富。#阿磊摩语#摩托车#抽奖#摩托车装备\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-14T10:59:17.939Z",
+      "updatedAt": "2026-12-14T10:59:17.947Z",
+      "events": [
+        {
+          "at": "2026-12-14T10:59:17.939Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261214-186",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117777683776993",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "王者营地的万象棋排位赛冲榜活动，前200名都有奖励，其余参与的玩家，分数大于零的，结算之后可以抽奖。拿前三名可以直接抽奖，限三次，活动时间到12月25号",
+      "author": "探灵寻秦",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "王者营地的万象棋排位赛冲榜活动，前200名都有奖励，其余参与的玩家，分数大于零的，结算之后可以抽奖。拿前三名可以直接抽奖，限三次，活动时间到12月25号\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-14T10:59:17.980Z",
+      "updatedAt": "2026-12-14T10:59:17.988Z",
+      "events": [
+        {
+          "at": "2026-12-14T10:59:17.980Z",
           "type": "created",
           "detail": "录入"
         }
