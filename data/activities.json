@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:59:17.980Z",
+  "updatedAt": "2026-12-15T08:30:35.067Z",
   "seq": {
     "xhs": 1,
-    "bili": 186
+    "bili": 190
   },
   "activities": [
     {
@@ -12845,6 +12845,262 @@
       "events": [
         {
           "at": "2026-12-14T10:59:17.980Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261215-187",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117785451567467",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.14】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.14】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.14】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-15T08:30:34.895Z",
+      "updatedAt": "2026-12-15T08:30:34.906Z",
+      "events": [
+        {
+          "at": "2026-12-15T08:30:34.895Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261215-188",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117782549109503",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "奶块粉丝福利白送5510.558极品跟宠免费送一键三连加关注即可参与抽奖",
+      "author": "奶块繁星春雨",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "奶块粉丝福利白送5510.558极品跟宠免费送一键三连加关注即可参与抽奖\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-15T08:30:34.952Z",
+      "updatedAt": "2026-12-15T08:30:34.963Z",
+      "events": [
+        {
+          "at": "2026-12-15T08:30:34.952Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261215-189",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av854761938",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "花100元在学校小卖部买了100张一元抽奖卷，竟然中了，血赚呀！",
+      "author": "账号已注销",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "mid",
+          "amount": 100,
+          "label": "约 100 元"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "花100元在学校小卖部买了100张一元抽奖卷，竟然中了，血赚呀！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-15T08:30:35.008Z",
+      "updatedAt": "2026-12-15T08:30:35.019Z",
+      "events": [
+        {
+          "at": "2026-12-15T08:30:35.008Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261215-190",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117779797646752",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.13】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.13】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.13】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-15T08:30:35.067Z",
+      "updatedAt": "2026-12-15T08:30:35.078Z",
+      "events": [
+        {
+          "at": "2026-12-15T08:30:35.067Z",
           "type": "created",
           "detail": "录入"
         }
