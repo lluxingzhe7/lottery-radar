@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T15:07:28.598Z",
+  "updatedAt": "2026-12-16T22:37:45.209Z",
   "seq": {
     "xhs": 1,
-    "bili": 198
+    "bili": 202
   },
   "activities": [
     {
@@ -13666,6 +13666,256 @@
       "events": [
         {
           "at": "2026-12-16T15:07:28.598Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261216-199",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117710826505138",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "转转开发全b站最唐抽奖方式：点赞最高",
+      "author": "自信小桃",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "转转开发全b站最唐抽奖方式：点赞最高\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-16T22:37:45.022Z",
+      "updatedAt": "2026-12-16T22:37:45.039Z",
+      "events": [
+        {
+          "at": "2026-12-16T22:37:45.022Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261216-200",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117790585396976",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【12月宠粉活动】年底宠粉接力福利连环送送送",
+      "author": "哔哔智造机",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【12月宠粉活动】年底宠粉接力福利连环送送送\n年底粉丝活动直接送送送。 第一波：蒙泰克 KING95 3D PRO 旗舰纯白海景房 第二波：未知玩家幻影1000 白金全模组电源 第三波：蒙泰克LINK FAN INF120磁吸积木异步灯效风扇 第四波：酷凛雪界DF360 一体式CPU水冷散热器 愿各位喜欢本频道的粉丝锦鲤附身，关注本频道月度专题福利多多噢！ 关注本频道，新年宠粉月会有重磅活动哦！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-16T22:37:45.087Z",
+      "updatedAt": "2026-12-16T22:37:45.098Z",
+      "events": [
+        {
+          "at": "2026-12-16T22:37:45.087Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261216-201",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av89821245",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "b站真的存在抽奖黑名单吗？怎样的行为会被系统排除？",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "b站真的存在抽奖黑名单吗？怎样的行为会被系统排除？\n总结：只要不是短时间内转发单个动态抽奖多次就不会被排除，而且并没有所谓黑名单，系统选出人后抽奖的那个up不可以以任何理由要求换人，哪怕是你的黑粉。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-16T22:37:45.151Z",
+      "updatedAt": "2026-12-16T22:37:45.162Z",
+      "events": [
+        {
+          "at": "2026-12-16T22:37:45.151Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261216-202",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117774596704779",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "给前两天的抽奖动态开个奖吧！",
+      "author": "黑川茜是好女孩",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "给前两天的抽奖动态开个奖吧！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-16T22:37:45.209Z",
+      "updatedAt": "2026-12-16T22:37:45.221Z",
+      "events": [
+        {
+          "at": "2026-12-16T22:37:45.209Z",
           "type": "created",
           "detail": "录入"
         }
