@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T03:54:41.336Z",
+  "updatedAt": "2026-12-16T15:07:28.598Z",
   "seq": {
     "xhs": 1,
-    "bili": 194
+    "bili": 198
   },
   "activities": [
     {
@@ -13385,6 +13385,287 @@
       "events": [
         {
           "at": "2026-12-16T03:54:41.336Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261216-195",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117791088712290",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.15】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.15】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.15】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-16T15:07:28.426Z",
+      "updatedAt": "2026-12-16T15:07:28.436Z",
+      "events": [
+        {
+          "at": "2026-12-16T15:07:28.426Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261216-196",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117794578374429",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "莱飞水性漆新色阶Tone Plus系列发售啦！新品首发限量85折优惠，本视频抽奖两位Plus小套装，点赞+关注➕转发+5字以上评论，可参与抽奖哦！下周一开奖！",
+      "author": "莱飞研涂工作室",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（套装），具体价格待核"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "莱飞水性漆新色阶Tone Plus系列发售啦！新品首发限量85折优惠，本视频抽奖两位Plus小套装，点赞+关注➕转发+5字以上评论，可参与抽奖哦！下周一开奖！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-16T15:07:28.484Z",
+      "updatedAt": "2026-12-16T15:07:28.495Z",
+      "events": [
+        {
+          "at": "2026-12-16T15:07:28.484Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261216-197",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av114624422807100",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "666，假抽奖演都不演了",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "666，假抽奖演都不演了\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-16T15:07:28.541Z",
+      "updatedAt": "2026-12-16T15:07:28.552Z",
+      "events": [
+        {
+          "at": "2026-12-16T15:07:28.541Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261216-198",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117783337636287",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "千粉赚440，分完！这是抽奖视频",
+      "author": "试着吃素",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "千粉赚440，分完！这是抽奖视频\n暂时定纯利收入的20%自己，40%公益，40%回馈粉丝。以后会变，但是不会变差，不怕崩人设。。未来百大，欢迎入股。。欢迎各种锐评，全部接收。我的内心和钻石一样硬？？",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-16T15:07:28.598Z",
+      "updatedAt": "2026-12-16T15:07:28.608Z",
+      "events": [
+        {
+          "at": "2026-12-16T15:07:28.598Z",
           "type": "created",
           "detail": "录入"
         }
