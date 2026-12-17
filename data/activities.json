@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T02:49:04.989Z",
+  "updatedAt": "2026-12-17T08:57:52.717Z",
   "seq": {
     "xhs": 1,
-    "bili": 206
+    "bili": 210
   },
   "activities": [
     {
@@ -14198,6 +14198,303 @@
       "events": [
         {
           "at": "2026-12-17T02:49:04.988Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-207",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117779227216514",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "［内含抽奖］价值999的璀璨晶耀礼盒，开来看看吧",
+      "author": "老高欧一点",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": 999,
+          "label": "约 999 元，算贵的"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "［内含抽奖］价值999的璀璨晶耀礼盒，开来看看吧\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T08:57:52.540Z",
+      "updatedAt": "2026-12-17T08:57:52.551Z",
+      "events": [
+        {
+          "at": "2026-12-17T08:57:52.540Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-208",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117799192172574",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "今日上线注意事项，大将抽奖别碰，福利活动一定不要漏下！",
+      "author": "跃烊",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "今日上线注意事项，大将抽奖别碰，福利活动一定不要漏下！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T08:57:52.598Z",
+      "updatedAt": "2026-12-17T08:57:52.609Z",
+      "events": [
+        {
+          "at": "2026-12-17T08:57:52.598Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-209",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117795937387595",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "正缘！ON庆功宴抽奖抽到Viper！全场欢呼！！！",
+      "author": "峡谷记者小波比",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "正缘！ON庆功宴抽奖抽到Viper！全场欢呼！！！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T08:57:52.654Z",
+      "updatedAt": "2026-12-17T08:57:52.665Z",
+      "events": [
+        {
+          "at": "2026-12-17T08:57:52.654Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-210",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117796205823649",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "王者营地的万象棋活动，玩万象棋可以抽奖，可以抽万象棋限时道具/现金，活动时间到12月22号，大家可以来抽抽试试",
+      "author": "探灵寻秦",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 23,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "risk",
+          "id": "couponLimit",
+          "label": "券有使用限制",
+          "points": 25
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "cash",
+          "label": "现金/红包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": true,
+          "restricted": true,
+          "label": "券有使用限制（限时）"
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "限定使用的券/红包，实际用不上"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "王者营地的万象棋活动，玩万象棋可以抽奖，可以抽万象棋限时道具/现金，活动时间到12月22号，大家可以来抽抽试试\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T08:57:52.717Z",
+      "updatedAt": "2026-12-17T08:57:52.727Z",
+      "events": [
+        {
+          "at": "2026-12-17T08:57:52.717Z",
           "type": "created",
           "detail": "录入"
         }
