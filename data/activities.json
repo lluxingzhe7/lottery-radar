@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T22:37:45.209Z",
+  "updatedAt": "2026-12-17T02:49:04.989Z",
   "seq": {
     "xhs": 1,
-    "bili": 202
+    "bili": 206
   },
   "activities": [
     {
@@ -13916,6 +13916,288 @@
       "events": [
         {
           "at": "2026-12-16T22:37:45.209Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-203",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117794880358355",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "24份总价值37039元奖品！百万UP主免费送RTX 5070Ti显卡、迈从全家桶、黄金生肖羊金粒！",
+      "author": "MCHOSE迈从",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": 37039,
+          "label": "约 37039 元，算贵的"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "24份总价值37039元奖品！百万UP主免费送RTX 5070Ti显卡、迈从全家桶、黄金生肖羊金粒！\n参与直达→https://www.bilibili.com/opus/1282055262682742786?spm_id_from=333.1387.0.0 关注 @MCHOSE迈从 ，评论区说下你最想中奖哪款！我们将随机揪出一位从粉送一份迈从定制周边（版本颜色随机）！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T02:49:04.857Z",
+      "updatedAt": "2026-12-17T02:49:04.865Z",
+      "events": [
+        {
+          "at": "2026-12-17T02:49:04.857Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-204",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117796306486824",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "反恐精英Online，周年庆送的芯片随便抽一下。我最喜欢抽奖了，但是能中最好。",
+      "author": "美女剑豪带着烤肉莱了",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "反恐精英Online，周年庆送的芯片随便抽一下。我最喜欢抽奖了，但是能中最好。\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T02:49:04.903Z",
+      "updatedAt": "2026-12-17T02:49:04.911Z",
+      "events": [
+        {
+          "at": "2026-12-17T02:49:04.903Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-205",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117787582269182",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "重磅！梅西放出首件告别纪念签名球衣抽奖｜梅西ins发文：致所有陪伴我走过国家队征程的人们，作为一份谢意，我准备抽奖送出这件阿根廷特别版球衣！它装裱完好，是和",
+      "author": "婷紫兴",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "重磅！梅西放出首件告别纪念签名球衣抽奖｜梅西ins发文：致所有陪伴我走过国家队征程的人们，作为一份谢意，我准备抽奖送出这件阿根廷特别版球衣！它装裱完好，是和\n梅西ins发文：致所有陪伴我走过国家队征程的人们，作为一份谢意，我准备抽奖送出这件阿根廷特别版球衣！它装裱完好，是和 @icons_memorabilia 独家联名签名款。这也是我正式签下的第一件告别纪念特别版球衣。 想要参与抽奖、拥有赢取它的机会，请前往 icons.com/win，按指引完成步骤。符合条件的参与者之中将随机抽出获奖者，并由我的官方签名合作方 @icons_memorabilia 联系中奖者。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T02:49:04.947Z",
+      "updatedAt": "2026-12-17T02:49:04.955Z",
+      "events": [
+        {
+          "at": "2026-12-17T02:49:04.947Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-206",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117794259607397",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "阿里山西瓜，不定时抽奖送福利。",
+      "author": "欣儿有个店",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "阿里山西瓜，不定时抽奖送福利。\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T02:49:04.988Z",
+      "updatedAt": "2026-12-17T02:49:04.996Z",
+      "events": [
+        {
+          "at": "2026-12-17T02:49:04.988Z",
           "type": "created",
           "detail": "录入"
         }
