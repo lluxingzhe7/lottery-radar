@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T15:44:14.542Z",
+  "updatedAt": "2026-12-17T20:01:55.091Z",
   "seq": {
     "xhs": 1,
-    "bili": 214
+    "bili": 218
   },
   "activities": [
     {
@@ -14779,6 +14779,290 @@
       "events": [
         {
           "at": "2026-12-17T15:44:14.542Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-215",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117801205368309",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "幻梦星斗罗新世纪，神级武魂，氪金抽奖，随便送，每晚定点福利直接拉满，交流群：947082790",
+      "author": "幻梦星斗罗",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "幻梦星斗罗新世纪，神级武魂，氪金抽奖，随便送，每晚定点福利直接拉满，交流群：947082790\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T20:01:54.917Z",
+      "updatedAt": "2026-12-17T20:01:54.928Z",
+      "events": [
+        {
+          "at": "2026-12-17T20:01:54.917Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-216",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117761695091521",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】送华为畅享100 Pro Max手机，12 月 31 日开",
+      "author": "码哥评测",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 68,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（手机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【抽奖】送华为畅享100 Pro Max手机，12 月 31 日开",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T20:01:54.974Z",
+      "updatedAt": "2026-12-17T20:01:54.986Z",
+      "events": [
+        {
+          "at": "2026-12-17T20:01:54.974Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-217",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117689838208245",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "龙颜大悦！40W粉抽奖已就位！🎁🎁🎁",
+      "author": "图吧首穷菜哥",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "龙颜大悦！40W粉抽奖已就位！🎁🎁🎁\n其实到现在我都不敢相信，自己已经当了7年的UP... 7年来，身边人来人往，新旧交替... 但不变的，是日出日落，还有与小伙伴的陪伴... 感谢大家的喜欢，也感谢大家的信任， 感谢大家的支持，也感谢大家的包容， 感谢大家的期待，也感谢大家的理解... 40万的粉丝，让我最自豪的其实不是数量， 而是里面隐藏着的，每一丝小小的温暖... 这也是我，为什么最喜欢B站的各位小伙伴了.....",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T20:01:55.032Z",
+      "updatedAt": "2026-12-17T20:01:55.044Z",
+      "events": [
+        {
+          "at": "2026-12-17T20:01:55.032Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-218",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117647744174675",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】雕妹：真的，这些都是送的！",
+      "author": "AORUS技嘉电竞",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（显示器），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【抽奖】雕妹：真的，这些都是送的！\n评论区置顶链接参与抽奖~ 奖品：M27Q2 QD ICE 电竞显示器；AORUS定制电竞椅",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T20:01:55.090Z",
+      "updatedAt": "2026-12-17T20:01:55.102Z",
+      "events": [
+        {
+          "at": "2026-12-17T20:01:55.090Z",
           "type": "created",
           "detail": "录入"
         }
