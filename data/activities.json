@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T20:01:55.091Z",
+  "updatedAt": "2026-12-17T23:33:16.377Z",
   "seq": {
     "xhs": 1,
-    "bili": 218
+    "bili": 222
   },
   "activities": [
     {
@@ -15063,6 +15063,330 @@
       "events": [
         {
           "at": "2026-12-17T20:01:55.090Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-219",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117801138329415",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "千粉福利！",
+      "author": "小晨Bot",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "千粉福利！\n1000粉丝福利视频！感谢大家的陪伴！关注点赞三连转发参与抽奖吧！！！ 时间截至再12.31号速速转发参与抽奖吧！！！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T23:33:16.205Z",
+      "updatedAt": "2026-12-17T23:33:16.216Z",
+      "events": [
+        {
+          "at": "2026-12-17T23:33:16.205Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-220",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117801121546428",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "「抽奖」新年的第一台 iPhone 17，我来送！还有20张购物卡",
+      "author": "像素蛙",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 80,
+      "level": "可信",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        },
+        {
+          "kind": "bonus",
+          "id": "history",
+          "label": "有往期中奖公示",
+          "points": 12
+        },
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "mid",
+          "amount": 50,
+          "label": "约 50 元"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "save",
+          "label": "收藏",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "「抽奖」新年的第一台 iPhone 17，我来送！还有20张购物卡\n2026 年最后一期粉丝福利，提前给兄弟们送上一份新年礼物！ 🎁 本期福利 iPhone 17 × 1 台 50 元京东 E 卡 × 20 张 前往像素蛙主页，找到本期抽奖动态，关注并转发，留下你的 2027 年新年愿望！ 📅 开奖时间：2027 年 1 月 15 日 由 B 站官方抽奖工具抽取中奖名单。 感谢各位观众姥爷这一年来的陪伴和支持，感谢大家的每一次点赞、投币、收藏，还有那些催更的评论。 2027 年，咱们继续聊数码、折腾电脑，每月的粉丝福利也会继续安排！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T23:33:16.262Z",
+      "updatedAt": "2026-12-17T23:33:16.273Z",
+      "events": [
+        {
+          "at": "2026-12-17T23:33:16.262Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-221",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117771459363844",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "真的没人觉得LV.1 的人很稀有吗？5万粉抽奖！",
+      "author": "剑菲酱",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "真的没人觉得LV.1 的人很稀有吗？5万粉抽奖！\n5万了，谢谢各位！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T23:33:16.320Z",
+      "updatedAt": "2026-12-17T23:33:16.331Z",
+      "events": [
+        {
+          "at": "2026-12-17T23:33:16.320Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-222",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117802111343920",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "大柚公主的切片：动态抽奖实录丨2026年12月两周年庆会&新衣出道回动态转发抽奖，直播切片",
+      "author": "大柚公主切片姬",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "inplatform",
+          "label": "平台内评论区/转发抽奖",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "大柚公主的切片：动态抽奖实录丨2026年12月两周年庆会&新衣出道回动态转发抽奖，直播切片\n本视频为大柚公主的直播间直出切片。喜欢请一键三连并关注大柚公主哦~~ 大柚公主主页：https://space.bilibili.com/3546648342956717?spm_id_from=333.40164.0.0 大柚公主直播间：https://live.bilibili.com/1924296058?spm_id_from=333.1391.0.0&live_from=88001",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T23:33:16.377Z",
+      "updatedAt": "2026-12-17T23:33:16.388Z",
+      "events": [
+        {
+          "at": "2026-12-17T23:33:16.377Z",
           "type": "created",
           "detail": "录入"
         }
