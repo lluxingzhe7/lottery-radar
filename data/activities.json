@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T08:57:52.717Z",
+  "updatedAt": "2026-12-17T15:44:14.542Z",
   "seq": {
     "xhs": 1,
-    "bili": 210
+    "bili": 214
   },
   "activities": [
     {
@@ -14495,6 +14495,290 @@
       "events": [
         {
           "at": "2026-12-17T08:57:52.717Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-211",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117799779369453",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉抽奖福利来啦！",
+      "author": "ㅡ根华仔",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉抽奖福利来啦！\n视频原创@九局下半（都哥们）",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T15:44:14.418Z",
+      "updatedAt": "2026-12-17T15:44:14.426Z",
+      "events": [
+        {
+          "at": "2026-12-17T15:44:14.418Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-212",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117699837435736",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉主播 生怕观众没看见还问问",
+      "author": "晓宁宁丫",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉主播 生怕观众没看见还问问\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T15:44:14.460Z",
+      "updatedAt": "2026-12-17T15:44:14.467Z",
+      "events": [
+        {
+          "at": "2026-12-17T15:44:14.460Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-213",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av734034918",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "大妈在街角摆摊卖抽奖卡片，19岁姑娘花25元抽奖中了225元，太赚",
+      "author": "街边美食探秘吖",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 15,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "risk",
+          "id": "valueLow",
+          "label": "奖品太便宜",
+          "points": 25
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "low",
+          "amount": 25,
+          "label": "约 25 元，太便宜"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "太便宜，凑热闹不值得"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "大妈在街角摆摊卖抽奖卡片，19岁姑娘花25元抽奖中了225元，太赚",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T15:44:14.502Z",
+      "updatedAt": "2026-12-17T15:44:14.509Z",
+      "events": [
+        {
+          "at": "2026-12-17T15:44:14.502Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261217-214",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av115960576999433",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "开奖前删除抽奖？【别让官方抽奖成为骗取关注的手段】",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "开奖前删除抽奖？【别让官方抽奖成为骗取关注的手段】\n开奖前删除抽奖？【别让官方抽奖成为骗取关注的手段】",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-17T15:44:14.542Z",
+      "updatedAt": "2026-12-17T15:44:14.549Z",
+      "events": [
+        {
+          "at": "2026-12-17T15:44:14.542Z",
           "type": "created",
           "detail": "录入"
         }
