@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T08:51:45.789Z",
+  "updatedAt": "2026-12-18T15:30:38.737Z",
   "seq": {
     "xhs": 1,
-    "bili": 230
+    "bili": 233
   },
   "activities": [
     {
@@ -15927,6 +15927,208 @@
       "events": [
         {
           "at": "2026-12-18T08:51:45.789Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-231",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117803872945075",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "送福利.送福利.",
+      "author": "哈基米模玩小店",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "送福利.送福利.\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T15:30:38.616Z",
+      "updatedAt": "2026-12-18T15:30:38.628Z",
+      "events": [
+        {
+          "at": "2026-12-18T15:30:38.616Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-232",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117796608413779",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.16】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.16】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.16】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T15:30:38.676Z",
+      "updatedAt": "2026-12-18T15:30:38.689Z",
+      "events": [
+        {
+          "at": "2026-12-18T15:30:38.676Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-233",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117807077523517",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "转发抽奖一整年 晒一下我都白嫖到了什么",
+      "author": "凯凯洋食消极迭代中",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "inplatform",
+          "label": "平台内评论区/转发抽奖",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "转发抽奖一整年 晒一下我都白嫖到了什么\n在叔叔家和各大平台转发关注抽奖一整年 晒一下我都白嫖了什么",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T15:30:38.737Z",
+      "updatedAt": "2026-12-18T15:30:38.749Z",
+      "events": [
+        {
+          "at": "2026-12-18T15:30:38.737Z",
           "type": "created",
           "detail": "录入"
         }
