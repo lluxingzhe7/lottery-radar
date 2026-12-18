@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T15:30:38.737Z",
+  "updatedAt": "2026-12-18T19:59:50.429Z",
   "seq": {
     "xhs": 1,
-    "bili": 233
+    "bili": 237
   },
   "activities": [
     {
@@ -16129,6 +16129,275 @@
       "events": [
         {
           "at": "2026-12-18T15:30:38.737Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-234",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117806943182482",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "武动水晶居然需要花4000玉筹？三国杀OL最新抽奖活动锦盒藏珍解析",
+      "author": "凤阁乘烟日暮里",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "武动水晶居然需要花4000玉筹？三国杀OL最新抽奖活动锦盒藏珍解析\n三国杀OL锦盒藏珍活动概率计算",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T19:59:50.250Z",
+      "updatedAt": "2026-12-18T19:59:50.261Z",
+      "events": [
+        {
+          "at": "2026-12-18T19:59:50.250Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-235",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117807597486530",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "高校联赛专属播报参与活动抽奖获取，99+头像框关注获取，播报的活动时间到12月20号，头像框的活动时间到12月26号，限量",
+      "author": "探灵寻秦",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "高校联赛专属播报参与活动抽奖获取，99+头像框关注获取，播报的活动时间到12月20号，头像框的活动时间到12月26号，限量\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T19:59:50.308Z",
+      "updatedAt": "2026-12-18T19:59:50.320Z",
+      "events": [
+        {
+          "at": "2026-12-18T19:59:50.308Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-236",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117801390120474",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【小哥哥】伊莫全新童话风抽奖时装星霜奇缘，很曲折的一次抽奖经历，最终价格在最后",
+      "author": "关爱萌新的小哥哥",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【小哥哥】伊莫全新童话风抽奖时装星霜奇缘，很曲折的一次抽奖经历，最终价格在最后",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T19:59:50.368Z",
+      "updatedAt": "2026-12-18T19:59:50.380Z",
+      "events": [
+        {
+          "at": "2026-12-18T19:59:50.368Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-237",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117805886216239",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "又到了周五抽奖日啦~本周又新增了项目让我们拭目以待~",
+      "author": "Sigafun西咔娃娃",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "又到了周五抽奖日啦~本周又新增了项目让我们拭目以待~",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T19:59:50.429Z",
+      "updatedAt": "2026-12-18T19:59:50.441Z",
+      "events": [
+        {
+          "at": "2026-12-18T19:59:50.429Z",
           "type": "created",
           "detail": "录入"
         }
