@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T19:59:50.429Z",
+  "updatedAt": "2026-12-18T23:33:47.293Z",
   "seq": {
     "xhs": 1,
-    "bili": 237
+    "bili": 238
   },
   "activities": [
     {
@@ -16398,6 +16398,73 @@
       "events": [
         {
           "at": "2026-12-18T19:59:50.429Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-238",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117808067319744",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "今晚蔚来全球车友家宴送福利，明天NIO Day咱们继续抽",
+      "author": "SuperSun超级老孙",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "今晚蔚来全球车友家宴送福利，明天NIO Day咱们继续抽",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T23:33:47.293Z",
+      "updatedAt": "2026-12-18T23:33:47.304Z",
+      "events": [
+        {
+          "at": "2026-12-18T23:33:47.293Z",
           "type": "created",
           "detail": "录入"
         }
