@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T02:41:57.387Z",
+  "updatedAt": "2026-12-18T08:51:45.789Z",
   "seq": {
     "xhs": 1,
-    "bili": 226
+    "bili": 230
   },
   "activities": [
     {
@@ -15656,6 +15656,277 @@
       "events": [
         {
           "at": "2026-12-18T02:41:57.387Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-227",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117799074661968",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "异环官网充值福利！注意大小月卡不算！30就能拿下头像框+抽奖机会！还能抽京东卡骰子！",
+      "author": "江小荣解说",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "cash",
+          "label": "现金/红包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "异环官网充值福利！注意大小月卡不算！30就能拿下头像框+抽奖机会！还能抽京东卡骰子！\n异环官网充值福利！注意大小月卡不算！30就能拿下头像框+抽奖机会！还能抽京东卡骰子！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T08:51:45.632Z",
+      "updatedAt": "2026-12-18T08:51:45.642Z",
+      "events": [
+        {
+          "at": "2026-12-18T08:51:45.632Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-228",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117803168301834",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【异环】抽抽抽奖~中奖名单公示（11.15-12.17）",
+      "author": "向天笑SkyRoar",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 62,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "history",
+          "label": "有往期中奖公示",
+          "points": 12
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【异环】抽抽抽奖~中奖名单公示（11.15-12.17）",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T08:51:45.694Z",
+      "updatedAt": "2026-12-18T08:51:45.703Z",
+      "events": [
+        {
+          "at": "2026-12-18T08:51:45.694Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-229",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117794561660402",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【CSOL】战友节大战120雪花芯片+10个周年武器抽奖券",
+      "author": "章鱼有鸡物",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": true,
+          "restricted": false,
+          "label": "券，未看到使用限制"
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【CSOL】战友节大战120雪花芯片+10个周年武器抽奖券\n喜欢就关注一下吧…… 他们既没把我当战友，更没把我当人……",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T08:51:45.741Z",
+      "updatedAt": "2026-12-18T08:51:45.751Z",
+      "events": [
+        {
+          "at": "2026-12-18T08:51:45.741Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-230",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117800936931656",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】2026年最后一个月！抽一台电脑主机！还想抽什么，评论区告诉我！",
+      "author": "LANGHIAM浪险电竞",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（电脑），具体价格待核"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【抽奖】2026年最后一个月！抽一台电脑主机！还想抽什么，评论区告诉我！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T08:51:45.789Z",
+      "updatedAt": "2026-12-18T08:51:45.799Z",
+      "events": [
+        {
+          "at": "2026-12-18T08:51:45.789Z",
           "type": "created",
           "detail": "录入"
         }
