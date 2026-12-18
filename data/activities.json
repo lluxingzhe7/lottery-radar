@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T23:33:16.377Z",
+  "updatedAt": "2026-12-18T02:41:57.387Z",
   "seq": {
     "xhs": 1,
-    "bili": 222
+    "bili": 226
   },
   "activities": [
     {
@@ -15387,6 +15387,275 @@
       "events": [
         {
           "at": "2026-12-17T23:33:16.377Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-223",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117803302519814",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "挑战最宠粉v，跨年活动奖池大放送～",
+      "author": "洛莉莉安official",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "挑战最宠粉v，跨年活动奖池大放送～\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T02:41:57.220Z",
+      "updatedAt": "2026-12-18T02:41:57.231Z",
+      "events": [
+        {
+          "at": "2026-12-18T02:41:57.220Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-224",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117799192102699",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "鲲鹏专属宠粉福利开奖！看看谁是幸运儿！",
+      "author": "网小怪official",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "鲲鹏专属宠粉福利开奖！看看谁是幸运儿！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T02:41:57.274Z",
+      "updatedAt": "2026-12-18T02:41:57.285Z",
+      "events": [
+        {
+          "at": "2026-12-18T02:41:57.274Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-225",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117437995424308",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉主播",
+      "author": "Eavilx",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉主播\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T02:41:57.331Z",
+      "updatedAt": "2026-12-18T02:41:57.342Z",
+      "events": [
+        {
+          "at": "2026-12-18T02:41:57.331Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261218-226",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av266814144",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "花100元在小卖部买50张“现金拉开卡”抽奖，结果是亏还是赚？",
+      "author": "芦大头",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "mid",
+          "amount": 100,
+          "label": "约 100 元"
+        },
+        "category": {
+          "key": "cash",
+          "label": "现金/红包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "花100元在小卖部买50张“现金拉开卡”抽奖，结果是亏还是赚？\n花100元在小卖部买50张“超级全图王”拉开卡，结果是亏还是赚？",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-18T02:41:57.387Z",
+      "updatedAt": "2026-12-18T02:41:57.398Z",
+      "events": [
+        {
+          "at": "2026-12-18T02:41:57.387Z",
           "type": "created",
           "detail": "录入"
         }
