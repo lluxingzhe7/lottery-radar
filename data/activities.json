@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T18:50:52.954Z",
+  "updatedAt": "2026-12-19T21:47:22.140Z",
   "seq": {
     "xhs": 1,
-    "bili": 252
+    "bili": 256
   },
   "activities": [
     {
@@ -17437,6 +17437,281 @@
       "events": [
         {
           "at": "2026-12-19T18:50:52.954Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-253",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117812714538738",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "直接送出50个钻码！零成本领抽奖资格",
+      "author": "温尘尘尘尘丶",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "直接送出50个钻码！零成本领抽奖资格\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T21:47:21.989Z",
+      "updatedAt": "2026-12-19T21:47:22.000Z",
+      "events": [
+        {
+          "at": "2026-12-19T21:47:21.989Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-254",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117813805056309",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "官方补偿后公测第六天流水再次不降反升！《白银之城》官方送五星自选30抽奖励，畅销总榜排名再次回升，成绩和热度上升",
+      "author": "梦礼去",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "官方补偿后公测第六天流水再次不降反升！《白银之城》官方送五星自选30抽奖励，畅销总榜排名再次回升，成绩和热度上升",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T21:47:22.039Z",
+      "updatedAt": "2026-12-19T21:47:22.050Z",
+      "events": [
+        {
+          "at": "2026-12-19T21:47:22.039Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-255",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117807110949356",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】送iPhone 17、闪极好物、大会员……30位朋友！",
+      "author": "碳基少年",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【抽奖】送iPhone 17、闪极好物、大会员……30位朋友！\n中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T21:47:22.090Z",
+      "updatedAt": "2026-12-19T21:47:22.100Z",
+      "events": [
+        {
+          "at": "2026-12-19T21:47:22.090Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-256",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117805231906354",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "这抽奖马和签到送的有何区别（）",
+      "author": "洗衣液請認準藍月",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "这抽奖马和签到送的有何区别（）",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T21:47:22.140Z",
+      "updatedAt": "2026-12-19T21:47:22.150Z",
+      "events": [
+        {
+          "at": "2026-12-19T21:47:22.140Z",
           "type": "created",
           "detail": "录入"
         }
