@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T08:35:59.002Z",
+  "updatedAt": "2026-12-19T14:38:02.283Z",
   "seq": {
     "xhs": 1,
-    "bili": 246
+    "bili": 248
   },
   "activities": [
     {
@@ -17004,6 +17004,165 @@
       "events": [
         {
           "at": "2026-12-19T08:35:59.001Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-247",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117813217853521",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【摆烂仙人】年末福利抽奖第二弹｜两台MG高达",
+      "author": "反卷斗士摆烂仙人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 66,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "inplatform",
+          "label": "平台内评论区/转发抽奖",
+          "points": 8
+        },
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【摆烂仙人】年末福利抽奖第二弹｜两台MG高达\n一键三连、关注、转发评论参加抽奖 评论区抽一位幸运儿获得奖品“MG逆红异端高达” saki个人动态发的生日回预热动态在评论区由saki抽一位幸运儿获得“MG红色异端高达” 摆烂仙人和saki都会在12月23号晚上即24号凌晨开奖 【缘咲Saki-1223圣诞生日回的个人空间-哔哩哔哩】 https://b23.tv/nJDRKYy 【缘咲Saki直播间】 https://b23.tv/E1iLXwz",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T14:38:02.222Z",
+      "updatedAt": "2026-12-19T14:38:02.235Z",
+      "events": [
+        {
+          "at": "2026-12-19T14:38:02.222Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-248",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117715171805640",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "新的一月也是发福利宠粉的一个月！抽星耀竟然没保底？",
+      "author": "我系夜风吖",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "新的一月也是发福利宠粉的一个月！抽星耀竟然没保底？\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T14:38:02.283Z",
+      "updatedAt": "2026-12-19T14:38:02.297Z",
+      "events": [
+        {
+          "at": "2026-12-19T14:38:02.283Z",
           "type": "created",
           "detail": "录入"
         }
