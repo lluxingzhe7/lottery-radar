@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:38:02.283Z",
+  "updatedAt": "2026-12-19T18:50:52.954Z",
   "seq": {
     "xhs": 1,
-    "bili": 248
+    "bili": 252
   },
   "activities": [
     {
@@ -17163,6 +17163,280 @@
       "events": [
         {
           "at": "2026-12-19T14:38:02.283Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-249",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117809543644840",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "本周抽奖活动视频录像",
+      "author": "智者模玩",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "本周抽奖活动视频录像\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T18:50:52.830Z",
+      "updatedAt": "2026-12-19T18:50:52.839Z",
+      "events": [
+        {
+          "at": "2026-12-19T18:50:52.830Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-250",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117783236976138",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】发“硬核压岁钱”了，看看谁被选中！",
+      "author": "国防时报TV",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【抽奖】发“硬核压岁钱”了，看看谁被选中！\n年底粉丝福利来啦！感谢大家一路以来的支持与陪伴！本次将抽取20位幸运粉丝，送出国防时报纪念徽章。一枚徽章，承载着大国重器的浪漫与国防情怀。记得点赞+关注+评论，一起迎接这份年终小惊喜。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T18:50:52.872Z",
+      "updatedAt": "2026-12-19T18:50:52.881Z",
+      "events": [
+        {
+          "at": "2026-12-19T18:50:52.872Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-251",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117789360723982",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "时光服一周年！300万抽奖！惊喜好礼相送！",
+      "author": "夏一可",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "时光服一周年！300万抽奖！惊喜好礼相送！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T18:50:52.913Z",
+      "updatedAt": "2026-12-19T18:50:52.922Z",
+      "events": [
+        {
+          "at": "2026-12-19T18:50:52.913Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-252",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117813503134204",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【FC27】忍不住啊3.0——91传奇抽奖",
+      "author": "Pupi_东方",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【FC27】忍不住啊3.0——91传奇抽奖",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T18:50:52.954Z",
+      "updatedAt": "2026-12-19T18:50:52.963Z",
+      "events": [
+        {
+          "at": "2026-12-19T18:50:52.954Z",
           "type": "created",
           "detail": "录入"
         }
