@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T02:37:37.994Z",
+  "updatedAt": "2026-12-19T08:35:59.002Z",
   "seq": {
     "xhs": 1,
-    "bili": 242
+    "bili": 246
   },
   "activities": [
     {
@@ -16740,6 +16740,270 @@
       "events": [
         {
           "at": "2026-12-19T02:37:37.994Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-243",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117807798818762",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.18】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.18】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.18】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T08:35:58.818Z",
+      "updatedAt": "2026-12-19T08:35:58.831Z",
+      "events": [
+        {
+          "at": "2026-12-19T08:35:58.818Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-244",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117802497282306",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.17】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.17】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.17】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T08:35:58.879Z",
+      "updatedAt": "2026-12-19T08:35:58.891Z",
+      "events": [
+        {
+          "at": "2026-12-19T08:35:58.879Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-245",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117752920540951",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "全民抽Mac笔记本ipad！win平板！Ayaneo！限量键盘！Itx主机！魔镜！5800X3D！巴慕达！拯救者！树上大猫2026年终b站感恩抽奖",
+      "author": "-树上大猫-",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（平板），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "全民抽Mac笔记本ipad！win平板！Ayaneo！限量键盘！Itx主机！魔镜！5800X3D！巴慕达！拯救者！树上大猫2026年终b站感恩抽奖\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T08:35:58.939Z",
+      "updatedAt": "2026-12-19T08:35:58.951Z",
+      "events": [
+        {
+          "at": "2026-12-19T08:35:58.939Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-246",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117564697025323",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "元梦之星S22奇想狂欢赛季赛季祈愿抽奖实录",
+      "author": "青崖黯",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "元梦之星S22奇想狂欢赛季赛季祈愿抽奖实录\n依旧大保底",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T08:35:59.001Z",
+      "updatedAt": "2026-12-19T08:35:59.014Z",
+      "events": [
+        {
+          "at": "2026-12-19T08:35:59.001Z",
           "type": "created",
           "detail": "录入"
         }
