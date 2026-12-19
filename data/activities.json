@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T23:33:47.293Z",
+  "updatedAt": "2026-12-19T02:37:37.994Z",
   "seq": {
     "xhs": 1,
-    "bili": 238
+    "bili": 242
   },
   "activities": [
     {
@@ -16465,6 +16465,281 @@
       "events": [
         {
           "at": "2026-12-18T23:33:47.293Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-239",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117807530378553",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "#逃跑吧少年#猫猫B站[4k粉]专属【宠粉福利】《第一期》#钻码免费送#活动真实有效",
+      "author": "逃跑吧少年丶占星猫",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "topic",
+          "label": "带话题标签",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "#逃跑吧少年#猫猫B站[4k粉]专属【宠粉福利】《第一期》#钻码免费送#活动真实有效\n猫猫B站[4k粉]专属【宠粉福利】活动真实有效！ 一键三连并评论猫猫宠粉即可参与哦~",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T02:37:37.857Z",
+      "updatedAt": "2026-12-19T02:37:37.865Z",
+      "events": [
+        {
+          "at": "2026-12-19T02:37:37.857Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-240",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117807933031579",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉",
+      "author": "宠粉我是认真的",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉\n宠粉我是认真的！浙江粉丝，安排",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T02:37:37.898Z",
+      "updatedAt": "2026-12-19T02:37:37.910Z",
+      "events": [
+        {
+          "at": "2026-12-19T02:37:37.898Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-241",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117711195603353",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "9000粉宠粉福利来了！！！",
+      "author": "唐玩数码",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "9000粉宠粉福利来了！！！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T02:37:37.944Z",
+      "updatedAt": "2026-12-19T02:37:37.953Z",
+      "events": [
+        {
+          "at": "2026-12-19T02:37:37.944Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261219-242",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117613132782927",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "白嫖财富宠粉节118红包套现",
+      "author": "贝洛内橘橘宝",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "cash",
+          "label": "现金/红包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "白嫖财富宠粉节118红包套现\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-19T02:37:37.994Z",
+      "updatedAt": "2026-12-19T02:37:38.003Z",
+      "events": [
+        {
+          "at": "2026-12-19T02:37:37.994Z",
           "type": "created",
           "detail": "录入"
         }
