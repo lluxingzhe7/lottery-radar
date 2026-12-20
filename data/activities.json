@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T19:46:10.046Z",
+  "updatedAt": "2026-12-20T22:54:22.966Z",
   "seq": {
     "xhs": 1,
-    "bili": 274
+    "bili": 278
   },
   "activities": [
     {
@@ -19008,6 +19008,276 @@
       "events": [
         {
           "at": "2026-12-20T19:46:10.046Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-275",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117813066925713",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "［喜嘻琪］粉丝福利开奖！！！粉丝必看！！！",
+      "author": "喜嘻琪",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "［喜嘻琪］粉丝福利开奖！！！粉丝必看！！！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T22:54:22.775Z",
+      "updatedAt": "2026-12-20T22:54:22.788Z",
+      "events": [
+        {
+          "at": "2026-12-20T22:54:22.775Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-276",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117817781256291",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "年会抽奖神器！",
+      "author": "包装大王",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 38,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "risk",
+          "id": "app",
+          "label": "要求下载APP/注册/实名",
+          "points": 12
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "app",
+          "label": "下载APP/注册",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "年会抽奖神器！\n一个免费的抽奖小工具，不需要下载软件，打开网页就能直接用，傻瓜式操作，非常容易上手，今年的年会一定要用它来抽奖，气氛一下就顶起来了！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T22:54:22.840Z",
+      "updatedAt": "2026-12-20T22:54:22.854Z",
+      "events": [
+        {
+          "at": "2026-12-20T22:54:22.840Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-277",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117815969317138",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【官方抽奖+非官方抽奖】合集，12.24-12.26❤️今日全部！❤️抽奖合集！❤️评论区置顶链接 ❤️每日更新❤️",
+      "author": "爱情不敌坚持泪R",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【官方抽奖+非官方抽奖】合集，12.24-12.26❤️今日全部！❤️抽奖合集！❤️评论区置顶链接 ❤️每日更新❤️\n【官方抽奖+非官方抽奖】合集，12.24-12.26❤️今日全部！❤️抽奖合集！❤️评论区置顶链接 ❤️每日更新❤️",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T22:54:22.904Z",
+      "updatedAt": "2026-12-20T22:54:22.916Z",
+      "events": [
+        {
+          "at": "2026-12-20T22:54:22.904Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-278",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117817210902821",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "一千订阅无偿抽奖",
+      "author": "小八选手",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "一千订阅无偿抽奖\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T22:54:22.966Z",
+      "updatedAt": "2026-12-20T22:54:22.981Z",
+      "events": [
+        {
+          "at": "2026-12-20T22:54:22.966Z",
           "type": "created",
           "detail": "录入"
         }
