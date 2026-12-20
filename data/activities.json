@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T05:05:35.205Z",
+  "updatedAt": "2026-12-20T10:46:03.096Z",
   "seq": {
     "xhs": 1,
-    "bili": 263
+    "bili": 267
   },
   "activities": [
     {
@@ -18261,6 +18261,274 @@
       "events": [
         {
           "at": "2026-12-20T05:05:35.205Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-264",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117806087536900",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "1w粉丝福利来了，抽10人？！评论区参与",
+      "author": "蛋仔小饼干-",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "1w粉丝福利来了，抽10人？！评论区参与\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T10:46:02.905Z",
+      "updatedAt": "2026-12-20T10:46:02.918Z",
+      "events": [
+        {
+          "at": "2026-12-20T10:46:02.905Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-265",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117817479333486",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【土豆史诗 · 搜打撤】萌新别被人机揍了，三连+关注送装备 - 抽奖活动来了！",
+      "author": "丑张鸟",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【土豆史诗 · 搜打撤】萌新别被人机揍了，三连+关注送装备 - 抽奖活动来了！\n《土豆史诗》三连+关注，送装备啦！ 抽奖名单见评论区哟，看看有没有你~ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T10:46:02.969Z",
+      "updatedAt": "2026-12-20T10:46:02.983Z",
+      "events": [
+        {
+          "at": "2026-12-20T10:46:02.969Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-266",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117780384847263",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "出卡加抽奖",
+      "author": "奏9",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "出卡加抽奖\n被自己非死了。。。有大佬收吗，有专属语音和动态效果",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T10:46:03.033Z",
+      "updatedAt": "2026-12-20T10:46:03.047Z",
+      "events": [
+        {
+          "at": "2026-12-20T10:46:03.033Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-267",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117767969702923",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "三角洲大厅更新 免费赠送枪皮抽奖劵 新圣诞活动再送皮肤 还有新的大厅音乐",
+      "author": "爱玩MC的呀哈哈",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "三角洲大厅更新 免费赠送枪皮抽奖劵 新圣诞活动再送皮肤 还有新的大厅音乐",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T10:46:03.096Z",
+      "updatedAt": "2026-12-20T10:46:03.110Z",
+      "events": [
+        {
+          "at": "2026-12-20T10:46:03.096Z",
           "type": "created",
           "detail": "录入"
         }
