@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T21:47:22.140Z",
+  "updatedAt": "2026-12-20T00:11:32.256Z",
   "seq": {
     "xhs": 1,
-    "bili": 256
+    "bili": 260
   },
   "activities": [
     {
@@ -17712,6 +17712,330 @@
       "events": [
         {
           "at": "2026-12-19T21:47:22.140Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-257",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117787800375564",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽一个人 不送东西 纯抽",
+      "author": "小吃吃吃吃cicici",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽一个人 不送东西 纯抽\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T00:11:32.133Z",
+      "updatedAt": "2026-12-20T00:11:32.141Z",
+      "events": [
+        {
+          "at": "2026-12-20T00:11:32.133Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-258",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117806104381769",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】谁许愿要面包的？？阿桃被圣诞老人抓走了！",
+      "author": "桃李面包官方账号",
+      "prize": "",
+      "deadline": "2026-12-28",
+      "status": "pending",
+      "score": 36,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "inplatform",
+          "label": "平台内评论区/转发抽奖",
+          "points": 8
+        },
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "risk",
+          "id": "quality",
+          "label": "入口/上身物品来源不明",
+          "points": 20
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "food",
+          "label": "吃的/喝的",
+          "risk": true
+        },
+        "quality": {
+          "risk": true,
+          "label": "入口/上身物品，来源不明，质量没法保证"
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "入口/上身的东西，质量没法保证"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "dm",
+          "label": "私信博主",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【抽奖】谁许愿要面包的？？阿桃被圣诞老人抓走了！\n阿桃请大家吃面包！！关注+三连将从评论区抽取三位，送面包一箱！截止时间12月28日早上9点~ 请中奖的小伙伴注意私信哦~ 圣诞快乐，阿桃陪大家共度圣诞节。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T00:11:32.177Z",
+      "updatedAt": "2026-12-20T00:11:32.185Z",
+      "events": [
+        {
+          "at": "2026-12-20T00:11:32.177Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-259",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117806976797026",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "自己复刻猫屎咖啡 做完还要抽奖送人",
+      "author": "瓜林摊主黄药柿",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 20,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "risk",
+          "id": "quality",
+          "label": "入口/上身物品来源不明",
+          "points": 20
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "food",
+          "label": "吃的/喝的",
+          "risk": true
+        },
+        "quality": {
+          "risk": true,
+          "label": "入口/上身物品，来源不明，质量没法保证"
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "入口/上身的东西，质量没法保证"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "自己复刻猫屎咖啡 做完还要抽奖送人\n你是说自己在家模仿复刻猫屎咖啡，多出来的豆子还要抽粉丝送出去吗",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T00:11:32.216Z",
+      "updatedAt": "2026-12-20T00:11:32.223Z",
+      "events": [
+        {
+          "at": "2026-12-20T00:11:32.216Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-260",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117812412686071",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "王小贱来火影忍者送福利了？",
+      "author": "王者荣耀夜白小贱",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "王小贱来火影忍者送福利了？\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T00:11:32.256Z",
+      "updatedAt": "2026-12-20T00:11:32.263Z",
+      "events": [
+        {
+          "at": "2026-12-20T00:11:32.256Z",
           "type": "created",
           "detail": "录入"
         }
