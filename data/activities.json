@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T15:53:26.206Z",
+  "updatedAt": "2026-12-20T19:46:10.046Z",
   "seq": {
     "xhs": 1,
-    "bili": 271
+    "bili": 274
   },
   "activities": [
     {
@@ -18806,6 +18806,208 @@
       "events": [
         {
           "at": "2026-12-20T15:53:26.206Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-272",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117818452414537",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "关注麦克玩具一键三连 评论区免费抽奖送！送！送！",
+      "author": "麦克玩具5",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "关注麦克玩具一键三连 评论区免费抽奖送！送！送！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T19:46:09.951Z",
+      "updatedAt": "2026-12-20T19:46:09.960Z",
+      "events": [
+        {
+          "at": "2026-12-20T19:46:09.951Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-273",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117816472640770",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "木版蔷薇，评论区留言有抽奖",
+      "author": "木刀乐",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "木版蔷薇，评论区留言有抽奖\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T19:46:09.999Z",
+      "updatedAt": "2026-12-20T19:46:10.009Z",
+      "events": [
+        {
+          "at": "2026-12-20T19:46:09.999Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-274",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117816657190621",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "如果你这样练，你一不小心会成为乒乓球高手；如果本视频播放量破10000，那我会抽奖送50元红包，你不小心会中奖。我说到做到。",
+      "author": "爱乒乓球的左手将",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "mid",
+          "amount": 50,
+          "label": "约 50 元"
+        },
+        "category": {
+          "key": "cash",
+          "label": "现金/红包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "如果你这样练，你一不小心会成为乒乓球高手；如果本视频播放量破10000，那我会抽奖送50元红包，你不小心会中奖。我说到做到。\n如果你这样练，你一不小心会成为乒乓球高手；如果本视频播放量破10000，那我会抽奖送50元红包，你不小心会中奖。我说到做到。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T19:46:10.046Z",
+      "updatedAt": "2026-12-20T19:46:10.055Z",
+      "events": [
+        {
+          "at": "2026-12-20T19:46:10.046Z",
           "type": "created",
           "detail": "录入"
         }
