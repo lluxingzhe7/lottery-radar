@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T00:11:32.256Z",
+  "updatedAt": "2026-12-20T05:05:35.205Z",
   "seq": {
     "xhs": 1,
-    "bili": 260
+    "bili": 263
   },
   "activities": [
     {
@@ -18036,6 +18036,231 @@
       "events": [
         {
           "at": "2026-12-20T00:11:32.256Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-261",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117710272858507",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【宠粉福利】动态抽奖｜第 35 期宠粉福利名单公布。（活动链接👉 https://bili2233.cn/4PedjyC）（1）中奖产品：苹果 iPho…",
+      "author": "码哥评测",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 68,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（手机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "dm",
+          "label": "私信博主",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【宠粉福利】动态抽奖｜第 35 期宠粉福利名单公布。（活动链接👉 https://bili2233.cn/4PedjyC）（1）中奖产品：苹果 iPho…\n【宠粉福利】动态抽奖｜第 35 期宠粉福利名单公布。（活动链接👉 https://bili2233.cn/4PedjyC） （1）中奖产品：苹果 iPhone 18 Pro Max 手机（可折现） （2）中奖童鞋：@黄豆子123 （3）开奖时间：2026 年 11 月 30 日晚 - 12 月 1 日凌晨 记得私信我收件地址（包括姓名、电话、地址），一周内有效否则视为放弃，产品会在两周内安排寄出，注意查收。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T05:05:35.090Z",
+      "updatedAt": "2026-12-20T05:05:35.101Z",
+      "events": [
+        {
+          "at": "2026-12-20T05:05:35.090Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-262",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av926299799",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【和平精英】新军需金风玉露抽奖全过程与上身展示",
+      "author": "捉急Design",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【和平精英】新军需金风玉露抽奖全过程与上身展示\n攒了半年的勋章一次花光 氪穿新军需金风玉露～ 展示在P2 感谢超超的录制和素材提供 BGM： 芒种—音阙诗听/赵方婧",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T05:05:35.145Z",
+      "updatedAt": "2026-12-20T05:05:35.156Z",
+      "events": [
+        {
+          "at": "2026-12-20T05:05:35.145Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261220-263",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117587597858352",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉主播",
+      "author": "俺是奶龙王",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 20,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "risk",
+          "id": "quality",
+          "label": "入口/上身物品来源不明",
+          "points": 20
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "food",
+          "label": "吃的/喝的",
+          "risk": true
+        },
+        "quality": {
+          "risk": true,
+          "label": "入口/上身物品，来源不明，质量没法保证"
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "入口/上身的东西，质量没法保证"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉主播\n今天去龙门浩那边，偶遇粉丝小姐姐，社恐人士也是拍上照了，非常不好意思的蹭了一顿火锅，嘿嘿",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-20T05:05:35.205Z",
+      "updatedAt": "2026-12-20T05:05:35.216Z",
+      "events": [
+        {
+          "at": "2026-12-20T05:05:35.205Z",
           "type": "created",
           "detail": "录入"
         }
