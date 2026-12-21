@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T07:58:06.805Z",
+  "updatedAt": "2026-12-21T17:48:40.634Z",
   "seq": {
     "xhs": 1,
-    "bili": 284
+    "bili": 285
   },
   "activities": [
     {
@@ -19669,6 +19669,92 @@
       "events": [
         {
           "at": "2026-12-21T07:58:06.805Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261221-285",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117822361502052",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "年末宠粉！抽奖送5090显卡【关注+点赞+转发+评论抽奖】",
+      "author": "Switch专营店",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "inplatform",
+          "label": "平台内评论区/转发抽奖",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "年末宠粉！抽奖送5090显卡【关注+点赞+转发+评论抽奖】\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-21T17:48:40.634Z",
+      "updatedAt": "2026-12-21T17:48:40.646Z",
+      "events": [
+        {
+          "at": "2026-12-21T17:48:40.634Z",
           "type": "created",
           "detail": "录入"
         }
