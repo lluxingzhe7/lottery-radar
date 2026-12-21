@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T01:49:39.395Z",
+  "updatedAt": "2026-12-21T07:58:06.805Z",
   "seq": {
     "xhs": 1,
-    "bili": 280
+    "bili": 284
   },
   "activities": [
     {
@@ -19406,6 +19406,269 @@
       "events": [
         {
           "at": "2026-12-21T01:49:39.395Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261221-281",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117822143332756",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】三国杀新品万象归心免费送",
+      "author": "公仔桶面",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【抽奖】三国杀新品万象归心免费送",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-21T07:58:06.678Z",
+      "updatedAt": "2026-12-21T07:58:06.687Z",
+      "events": [
+        {
+          "at": "2026-12-21T07:58:06.678Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261221-282",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117819526093287",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.20】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.20】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.20】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-21T07:58:06.718Z",
+      "updatedAt": "2026-12-21T07:58:06.728Z",
+      "events": [
+        {
+          "at": "2026-12-21T07:58:06.718Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261221-283",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117818351879689",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "男子车展抽奖，抽中一等奖，说没有奖品了，一说找领导，马上又拿出来了",
+      "author": "欢乐黄黄仔",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "男子车展抽奖，抽中一等奖，说没有奖品了，一说找领导，马上又拿出来了",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-21T07:58:06.759Z",
+      "updatedAt": "2026-12-21T07:58:06.767Z",
+      "events": [
+        {
+          "at": "2026-12-21T07:58:06.759Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261221-284",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117821740681022",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【官方抽奖+非官方抽奖】合集，12.25-12.27❤️今日全部！❤️抽奖合集！❤️评论区置顶链接 ❤️每日更新❤️",
+      "author": "爱情不敌坚持泪R",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【官方抽奖+非官方抽奖】合集，12.25-12.27❤️今日全部！❤️抽奖合集！❤️评论区置顶链接 ❤️每日更新❤️\n【官方抽奖+非官方抽奖】合集，12.25-12.27❤️今日全部！❤️抽奖合集！❤️评论区置顶链接 ❤️每日更新❤️",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-21T07:58:06.805Z",
+      "updatedAt": "2026-12-21T07:58:06.814Z",
+      "events": [
+        {
+          "at": "2026-12-21T07:58:06.805Z",
           "type": "created",
           "detail": "录入"
         }
