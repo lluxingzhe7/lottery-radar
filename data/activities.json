@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T22:54:22.966Z",
+  "updatedAt": "2026-12-21T01:49:39.395Z",
   "seq": {
     "xhs": 1,
-    "bili": 278
+    "bili": 280
   },
   "activities": [
     {
@@ -19278,6 +19278,134 @@
       "events": [
         {
           "at": "2026-12-20T22:54:22.966Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261221-279",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117584242411089",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖十年大会员！",
+      "author": "麦橘TEL",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽奖十年大会员！\n抽奖十年大会员！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-21T01:49:39.345Z",
+      "updatedAt": "2026-12-21T01:49:39.356Z",
+      "events": [
+        {
+          "at": "2026-12-21T01:49:39.345Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261221-280",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117719634548817",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "确定了抽奖要送的机型-嘻游机y1无外箱开机分享",
+      "author": "torrocat",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "确定了抽奖要送的机型-嘻游机y1无外箱开机分享\n本期视频分享y1掌机的相关情况 并且确定抽奖活动送出的就是这个机型",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-21T01:49:39.395Z",
+      "updatedAt": "2026-12-21T01:49:39.405Z",
+      "events": [
+        {
+          "at": "2026-12-21T01:49:39.395Z",
           "type": "created",
           "detail": "录入"
         }
