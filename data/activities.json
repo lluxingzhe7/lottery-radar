@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T17:48:40.634Z",
+  "updatedAt": "2026-12-21T23:50:49.386Z",
   "seq": {
     "xhs": 1,
-    "bili": 285
+    "bili": 289
   },
   "activities": [
     {
@@ -19755,6 +19755,275 @@
       "events": [
         {
           "at": "2026-12-21T17:48:40.634Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261221-286",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117823737235947",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【FC27】忍不住啊4.0——基础传奇抽奖",
+      "author": "Pupi_东方",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【FC27】忍不住啊4.0——基础传奇抽奖",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-21T23:50:49.234Z",
+      "updatedAt": "2026-12-21T23:50:49.244Z",
+      "events": [
+        {
+          "at": "2026-12-21T23:50:49.234Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261221-287",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117825079415013",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "猴子，裁决上架万象宝光，星黛迷梦系列返场，新的抽奖奖池，圣诞相关套装，A车，皮肤。#QQ飞车手游 #QQ飞车手游9周年 #我们9爱玩飞车",
+      "author": "秋水不水啊",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（套装），具体价格待核"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "topic",
+          "label": "带话题标签",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "猴子，裁决上架万象宝光，星黛迷梦系列返场，新的抽奖奖池，圣诞相关套装，A车，皮肤。#QQ飞车手游 #QQ飞车手游9周年 #我们9爱玩飞车\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-21T23:50:49.285Z",
+      "updatedAt": "2026-12-21T23:50:49.296Z",
+      "events": [
+        {
+          "at": "2026-12-21T23:50:49.285Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261221-288",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117824777362993",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "崩崩魔女祈愿--莱茵的清算单发试水抽奖，能否拿下？",
+      "author": "北辰虫子_official",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "崩崩魔女祈愿--莱茵的清算单发试水抽奖，能否拿下？\n本期视频，虫子给大家带来崩崩魔女祈愿-莱茵的清算专场单抽试水，能否成功拿下？",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-21T23:50:49.334Z",
+      "updatedAt": "2026-12-21T23:50:49.345Z",
+      "events": [
+        {
+          "at": "2026-12-21T23:50:49.334Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261221-289",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117823552685729",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "年会不要停，中奖不能虚。 2026年“深圳烽火玩家”嘉年华圆满完结，两张票抽奖全中！",
+      "author": "书浩真的好累啊",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "年会不要停，中奖不能虚。 2026年“深圳烽火玩家”嘉年华圆满完结，两张票抽奖全中！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-21T23:50:49.386Z",
+      "updatedAt": "2026-12-21T23:50:49.398Z",
+      "events": [
+        {
+          "at": "2026-12-21T23:50:49.386Z",
           "type": "created",
           "detail": "录入"
         }
