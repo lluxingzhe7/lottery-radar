@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T19:21:55.287Z",
+  "updatedAt": "2026-12-22T23:54:51.707Z",
   "seq": {
     "xhs": 1,
-    "bili": 300
+    "bili": 304
   },
   "activities": [
     {
@@ -20770,6 +20770,274 @@
       "events": [
         {
           "at": "2026-12-22T19:21:55.287Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-301",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117830531947302",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖",
+      "author": "御坂1100号",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽奖\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T23:54:51.542Z",
+      "updatedAt": "2026-12-22T23:54:51.560Z",
+      "events": [
+        {
+          "at": "2026-12-22T23:54:51.542Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-302",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117830531941186",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖活动通知！！！大学生送评结果总结以及评级过程说明！阶段性总结",
+      "author": "小生品泉",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽奖活动通知！！！大学生送评结果总结以及评级过程说明！阶段性总结\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T23:54:51.599Z",
+      "updatedAt": "2026-12-22T23:54:51.612Z",
+      "events": [
+        {
+          "at": "2026-12-22T23:54:51.599Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-303",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117829575639156",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "全新抽奖活动璀璨登场将于25号上线",
+      "author": "摇摆的酷头",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "全新抽奖活动璀璨登场将于25号上线\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T23:54:51.653Z",
+      "updatedAt": "2026-12-22T23:54:51.664Z",
+      "events": [
+        {
+          "at": "2026-12-22T23:54:51.653Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-304",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117829777037819",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "婚姻七年，谢谢参与（元旦，丈夫带我去参加公司年会。抽奖前，主持人打趣：“都）",
+      "author": "六颗星_1han",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "婚姻七年，谢谢参与（元旦，丈夫带我去参加公司年会。抽奖前，主持人打趣：“都）",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T23:54:51.706Z",
+      "updatedAt": "2026-12-22T23:54:51.718Z",
+      "events": [
+        {
+          "at": "2026-12-22T23:54:51.706Z",
           "type": "created",
           "detail": "录入"
         }
