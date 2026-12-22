@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T04:46:12.570Z",
+  "updatedAt": "2026-12-22T12:11:12.957Z",
   "seq": {
     "xhs": 1,
-    "bili": 293
+    "bili": 296
   },
   "activities": [
     {
@@ -20292,6 +20292,222 @@
       "events": [
         {
           "at": "2026-12-22T04:46:12.570Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-294",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av567975042",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖视频崛起：一场双向奔赴的花钱买粉",
+      "author": "Boreas天翼",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽奖视频崛起：一场双向奔赴的花钱买粉",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T12:11:12.825Z",
+      "updatedAt": "2026-12-22T12:11:12.839Z",
+      "events": [
+        {
+          "at": "2026-12-22T12:11:12.825Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-295",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117822294595674",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉爱播 发现闪了赶紧下播",
+      "author": "cey7737",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉爱播 发现闪了赶紧下播",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T12:11:12.891Z",
+      "updatedAt": "2026-12-22T12:11:12.906Z",
+      "events": [
+        {
+          "at": "2026-12-22T12:11:12.891Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-296",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117562113332854",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "京东0.01元抽奖退款问题",
+      "author": "时光晓曦",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 15,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "risk",
+          "id": "valueLow",
+          "label": "奖品太便宜",
+          "points": 25
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "low",
+          "amount": 0.01,
+          "label": "约 0.01 元，太便宜"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "太便宜，凑热闹不值得"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "京东0.01元抽奖退款问题\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T12:11:12.956Z",
+      "updatedAt": "2026-12-22T12:11:12.971Z",
+      "events": [
+        {
+          "at": "2026-12-22T12:11:12.956Z",
           "type": "created",
           "detail": "录入"
         }
