@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T12:11:12.957Z",
+  "updatedAt": "2026-12-22T19:21:55.287Z",
   "seq": {
     "xhs": 1,
-    "bili": 296
+    "bili": 300
   },
   "activities": [
     {
@@ -20508,6 +20508,268 @@
       "events": [
         {
           "at": "2026-12-22T12:11:12.956Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-297",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117830079086838",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "欧王附体！00后湖北女孩抽奖2次中跨晚门票",
+      "author": "九派新闻",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "欧王附体！00后湖北女孩抽奖2次中跨晚门票",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T19:21:55.106Z",
+      "updatedAt": "2026-12-22T19:21:55.119Z",
+      "events": [
+        {
+          "at": "2026-12-22T19:21:55.106Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-298",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117827595998989",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "鸿蒙星空。12月第22次抽奖20连抽。",
+      "author": "美女剑豪带着烤肉莱了",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "鸿蒙星空。12月第22次抽奖20连抽。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T19:21:55.167Z",
+      "updatedAt": "2026-12-22T19:21:55.180Z",
+      "events": [
+        {
+          "at": "2026-12-22T19:21:55.167Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-299",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117829894414059",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "冬至快乐！肖队免费送手册！",
+      "author": "使命召唤肖队",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "冬至快乐！肖队免费送手册！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T19:21:55.228Z",
+      "updatedAt": "2026-12-22T19:21:55.242Z",
+      "events": [
+        {
+          "at": "2026-12-22T19:21:55.228Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-300",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117831001708828",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.22】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.22】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.22】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T19:21:55.287Z",
+      "updatedAt": "2026-12-22T19:21:55.299Z",
+      "events": [
+        {
+          "at": "2026-12-22T19:21:55.287Z",
           "type": "created",
           "detail": "录入"
         }
