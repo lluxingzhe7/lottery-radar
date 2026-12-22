@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T23:50:49.386Z",
+  "updatedAt": "2026-12-22T04:46:12.570Z",
   "seq": {
     "xhs": 1,
-    "bili": 289
+    "bili": 293
   },
   "activities": [
     {
@@ -20024,6 +20024,274 @@
       "events": [
         {
           "at": "2026-12-21T23:50:49.386Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-290",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117825314293509",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【女流66】炮炮好心给66冒险岛随礼送点券 结果全部买错抽奖包 66：你这花钱方式最好别去澳门",
+      "author": "女流录像小屋",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": true,
+          "restricted": false,
+          "label": "券，未看到使用限制"
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【女流66】炮炮好心给66冒险岛随礼送点券 结果全部买错抽奖包 66：你这花钱方式最好别去澳门\n不定时更新女流66的直播日常~",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T04:46:12.434Z",
+      "updatedAt": "2026-12-22T04:46:12.444Z",
+      "events": [
+        {
+          "at": "2026-12-22T04:46:12.434Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-291",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117777113286915",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "现在演都不演了，我抽了一万多，把我限制掉抽奖，过一会别人过人抽中了，牛逼的平台",
+      "author": "这个产业真赚钱",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "现在演都不演了，我抽了一万多，把我限制掉抽奖，过一会别人过人抽中了，牛逼的平台\n磁力赏",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T04:46:12.479Z",
+      "updatedAt": "2026-12-22T04:46:12.489Z",
+      "events": [
+        {
+          "at": "2026-12-22T04:46:12.479Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-292",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117818939152774",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【远古时代装机猿】现在和将来，NV不会在搞抽奖送显卡的活动了吗？送1080TI？",
+      "author": "二哈是个拆家能手",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【远古时代装机猿】现在和将来，NV不会在搞抽奖送显卡的活动了吗？送1080TI？\n【远古时代装机猿】现在和将来，NV不会在搞抽奖送显卡的活动了吗？送1080TI？",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T04:46:12.525Z",
+      "updatedAt": "2026-12-22T04:46:12.536Z",
+      "events": [
+        {
+          "at": "2026-12-22T04:46:12.525Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261222-293",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117824961904694",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "粉丝福利--送书，开奖啦！！！",
+      "author": "硬件微讲堂",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "粉丝福利--送书，开奖啦！！！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-22T04:46:12.570Z",
+      "updatedAt": "2026-12-22T04:46:12.580Z",
+      "events": [
+        {
+          "at": "2026-12-22T04:46:12.570Z",
           "type": "created",
           "detail": "录入"
         }
