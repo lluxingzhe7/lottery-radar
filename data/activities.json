@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T12:08:26.913Z",
+  "updatedAt": "2026-12-23T18:58:35.764Z",
   "seq": {
     "xhs": 1,
-    "bili": 312
+    "bili": 316
   },
   "activities": [
     {
@@ -21610,6 +21610,275 @@
       "events": [
         {
           "at": "2026-12-23T12:08:26.913Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-313",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117833669414798",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "你是说我给号主出了火箭模型，元气骑士免费抽奖出皮肤？",
+      "author": "一只九鸟咕咕",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "你是说我给号主出了火箭模型，元气骑士免费抽奖出皮肤？\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T18:58:35.617Z",
+      "updatedAt": "2026-12-23T18:58:35.628Z",
+      "events": [
+        {
+          "at": "2026-12-23T18:58:35.617Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-314",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117836018157912",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "自存抽奖衣服",
+      "author": "整点薯条给林鸥",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "cloth",
+          "label": "服饰/箱包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "自存抽奖衣服\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T18:58:35.664Z",
+      "updatedAt": "2026-12-23T18:58:35.675Z",
+      "events": [
+        {
+          "at": "2026-12-23T18:58:35.664Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-315",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117834290036991",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "2027年会抽奖-《彩虹年会抽奖》",
+      "author": "彩虹年会抽奖",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "2027年会抽奖-《彩虹年会抽奖》",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T18:58:35.712Z",
+      "updatedAt": "2026-12-23T18:58:35.723Z",
+      "events": [
+        {
+          "at": "2026-12-23T18:58:35.712Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-316",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117834910795014",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖，揭露",
+      "author": "猫咪太弱",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽奖，揭露\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T18:58:35.764Z",
+      "updatedAt": "2026-12-23T18:58:35.775Z",
+      "events": [
+        {
+          "at": "2026-12-23T18:58:35.764Z",
           "type": "created",
           "detail": "录入"
         }
