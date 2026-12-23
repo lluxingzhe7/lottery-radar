@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T18:58:35.764Z",
+  "updatedAt": "2026-12-23T23:41:54.438Z",
   "seq": {
     "xhs": 1,
-    "bili": 316
+    "bili": 320
   },
   "activities": [
     {
@@ -21879,6 +21879,274 @@
       "events": [
         {
           "at": "2026-12-23T18:58:35.764Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-317",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117837075056985",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "年末宠粉！抽奖5090显卡免费送！活动真实有效！",
+      "author": "Zz我套你候子",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "年末宠粉！抽奖5090显卡免费送！活动真实有效！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T23:41:54.273Z",
+      "updatedAt": "2026-12-23T23:41:54.285Z",
+      "events": [
+        {
+          "at": "2026-12-23T23:41:54.273Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-318",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117632309141318",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉=^V^=",
+      "author": "爱你草莓桃子",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉=^V^=\n今天来宠一下一个粉吧",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T23:41:54.326Z",
+      "updatedAt": "2026-12-23T23:41:54.339Z",
+      "events": [
+        {
+          "at": "2026-12-23T23:41:54.326Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-319",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117836269752575",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖船免费送？十字军免费送？现代战舰国服2026年最强深海寻宝开启",
+      "author": "pkdsky-九天",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽奖船免费送？十字军免费送？现代战舰国服2026年最强深海寻宝开启\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T23:41:54.378Z",
+      "updatedAt": "2026-12-23T23:41:54.398Z",
+      "events": [
+        {
+          "at": "2026-12-23T23:41:54.378Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-320",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117833870607736",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "停云直播间抽奖送星芋啵啵结果中奖人是自己小号",
+      "author": "弥菲X",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "停云直播间抽奖送星芋啵啵结果中奖人是自己小号",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T23:41:54.438Z",
+      "updatedAt": "2026-12-23T23:41:54.449Z",
+      "events": [
+        {
+          "at": "2026-12-23T23:41:54.438Z",
           "type": "created",
           "detail": "录入"
         }
