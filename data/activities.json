@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T23:54:51.707Z",
+  "updatedAt": "2026-12-23T04:58:23.503Z",
   "seq": {
     "xhs": 1,
-    "bili": 304
+    "bili": 308
   },
   "activities": [
     {
@@ -21038,6 +21038,300 @@
       "events": [
         {
           "at": "2026-12-22T23:54:51.706Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-305",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117833350513468",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "机械姬新抽奖时装 冰雪诗章·伊甜 个人7抽+1免费抽出，附带时装特效展示",
+      "author": "霜月はるか丶",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "机械姬新抽奖时装 冰雪诗章·伊甜 个人7抽+1免费抽出，附带时装特效展示\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T04:58:23.312Z",
+      "updatedAt": "2026-12-23T04:58:23.326Z",
+      "events": [
+        {
+          "at": "2026-12-23T04:58:23.312Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-306",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117833283410519",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "2027年会抽奖合集：4种主流抽奖形式全搞定，一个平台就够了",
+      "author": "蜀乐互动",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 57,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "risk",
+          "id": "external",
+          "label": "跳到第三方小程序/公众号抽奖",
+          "points": 15
+        },
+        {
+          "kind": "bonus",
+          "id": "history",
+          "label": "有往期中奖公示",
+          "points": 12
+        },
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（礼盒），具体价格待核"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "topic",
+          "label": "带话题标签",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "2027年会抽奖合集：4种主流抽奖形式全搞定，一个平台就够了\n年会抽奖全场景解决方案合集，涵盖4种主流抽奖形式： 扫码参与的头像滚动抽奖：员工扫码签到，头像自动上大屏滚动抽奖 导入名单的抽奖：Excel批量导入员工名单，支持指定部门/分组抽奖 弹幕消息抽奖：现场发弹幕互动抽奖，气氛直接拉满 年会现场员工上台抽奖：手动开奖、礼盒揭晓、中奖名单轮播 一个平台搞定所有年会抽奖需求，不用到处找工具。#年会抽奖软件 #年会策划 #现场抽奖小程序 #年会抽奖",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T04:58:23.374Z",
+      "updatedAt": "2026-12-23T04:58:23.388Z",
+      "events": [
+        {
+          "at": "2026-12-23T04:58:23.374Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-307",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117833216295075",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖啦兄弟们！！！（充电，关注，点赞，转发，在此视频下回复6个字:老哥我想中奖）抽奖活动截止：27年1月26日，开奖日期：27年1月27日或28日。",
+      "author": "Diesel-柴油",
+      "prize": "",
+      "deadline": "2027-01-26",
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "抽奖啦兄弟们！！！（充电，关注，点赞，转发，在此视频下回复6个字:老哥我想中奖）抽奖活动截止：27年1月26日，开奖日期：27年1月27日或28日。\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T04:58:23.440Z",
+      "updatedAt": "2026-12-23T04:58:23.453Z",
+      "events": [
+        {
+          "at": "2026-12-23T04:58:23.440Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-308",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117833316962794",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "婚姻七年，谢谢参与（元旦，丈夫带我去参加公司年会。抽奖前，主持人打趣：“都）",
+      "author": "码字摸鱼选手",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "婚姻七年，谢谢参与（元旦，丈夫带我去参加公司年会。抽奖前，主持人打趣：“都）",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T04:58:23.502Z",
+      "updatedAt": "2026-12-23T04:58:23.516Z",
+      "events": [
+        {
+          "at": "2026-12-23T04:58:23.502Z",
           "type": "created",
           "detail": "录入"
         }
