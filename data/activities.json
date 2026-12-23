@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T04:58:23.503Z",
+  "updatedAt": "2026-12-23T12:08:26.913Z",
   "seq": {
     "xhs": 1,
-    "bili": 308
+    "bili": 312
   },
   "activities": [
     {
@@ -21332,6 +21332,284 @@
       "events": [
         {
           "at": "2026-12-23T04:58:23.502Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-309",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117787683002416",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "瑞幸x原神新活动抽奖，兑换码在评论区",
+      "author": "淘气包科小比",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 28,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "risk",
+          "id": "quality",
+          "label": "入口/上身物品来源不明",
+          "points": 20
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "food",
+          "label": "吃的/喝的",
+          "risk": true
+        },
+        "quality": {
+          "risk": true,
+          "label": "入口/上身物品，来源不明，质量没法保证"
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "入口/上身的东西，质量没法保证"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "瑞幸x原神新活动抽奖，兑换码在评论区\n每一档原石奖励，一个号只能兑换一次，大家注意了！ 每天都可以抽，买饮料有额外次数 抽中游戏内料理，要16号早上10点开始兑换，不要着急（因为我换过了说结束了，其实是没开始） 活动时间是12月14日00:00-12月27日23：57（抽卡界面有详细的规则）",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T12:08:26.757Z",
+      "updatedAt": "2026-12-23T12:08:26.769Z",
+      "events": [
+        {
+          "at": "2026-12-23T12:08:26.757Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-310",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av116072145620885",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【王者荣耀】过年沉浸式消费3w点券～买年限+过累充+抽奖",
+      "author": "MoonCake_Lucky",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": true,
+          "restricted": false,
+          "label": "券，未看到使用限制"
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【王者荣耀】过年沉浸式消费3w点券～买年限+过累充+抽奖\n过3w累充～ 120抽猴子124抽李信50抽伽罗池子+买全套年限+换安琪拉典藏",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T12:08:26.810Z",
+      "updatedAt": "2026-12-23T12:08:26.822Z",
+      "events": [
+        {
+          "at": "2026-12-23T12:08:26.810Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-311",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117822294333228",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉爱播 闪完就下播",
+      "author": "piv0938",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉爱播 闪完就下播",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T12:08:26.861Z",
+      "updatedAt": "2026-12-23T12:08:26.873Z",
+      "events": [
+        {
+          "at": "2026-12-23T12:08:26.861Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261223-312",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av115961600409780",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "我是蛋仔派对的新人主播！我很宠粉哒！大家可以点赞投币支持一下主播吗？我会定时给粉丝发福利的 蛋仔ID小界萌",
+      "author": "小兔爱ovo",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "我是蛋仔派对的新人主播！我很宠粉哒！大家可以点赞投币支持一下主播吗？我会定时给粉丝发福利的 蛋仔ID小界萌\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-23T12:08:26.913Z",
+      "updatedAt": "2026-12-23T12:08:26.925Z",
+      "events": [
+        {
+          "at": "2026-12-23T12:08:26.913Z",
           "type": "created",
           "detail": "录入"
         }
