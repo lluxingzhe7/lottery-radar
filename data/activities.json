@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T23:41:54.438Z",
+  "updatedAt": "2026-12-24T03:43:41.949Z",
   "seq": {
     "xhs": 1,
-    "bili": 320
+    "bili": 323
   },
   "activities": [
     {
@@ -22147,6 +22147,215 @@
       "events": [
         {
           "at": "2026-12-23T23:41:54.438Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261224-321",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117833870679363",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "停云直播间抽奖送星芋啵啵结果中奖人是自己小号",
+      "author": "AchaNiO",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "停云直播间抽奖送星芋啵啵结果中奖人是自己小号",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-24T03:43:41.859Z",
+      "updatedAt": "2026-12-24T03:43:41.869Z",
+      "events": [
+        {
+          "at": "2026-12-24T03:43:41.859Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261224-322",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117835380622506",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "进群抽奖送月卡",
+      "author": "艹四",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 15,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "veto",
+          "id": "wechat",
+          "label": "要求加微信/进群/私信领",
+          "points": 35
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "group",
+          "label": "进群/加群",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "进群抽奖送月卡\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-24T03:43:41.902Z",
+      "updatedAt": "2026-12-24T03:43:41.915Z",
+      "events": [
+        {
+          "at": "2026-12-24T03:43:41.902Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261224-323",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117836320087707",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "88块钱包邮还送夹具的4倍镜！（继续抽奖！）",
+      "author": "皮特精品光学",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 56,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "ship",
+          "label": "包邮/顺丰",
+          "points": 6
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "mid",
+          "amount": 88,
+          "label": "约 88 元"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "88块钱包邮还送夹具的4倍镜！（继续抽奖！）\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-24T03:43:41.949Z",
+      "updatedAt": "2026-12-24T03:43:41.959Z",
+      "events": [
+        {
+          "at": "2026-12-24T03:43:41.949Z",
           "type": "created",
           "detail": "录入"
         }
