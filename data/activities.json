@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T10:57:57.323Z",
+  "updatedAt": "2026-12-24T17:38:00.258Z",
   "seq": {
     "xhs": 1,
-    "bili": 327
+    "bili": 331
   },
   "activities": [
     {
@@ -22656,6 +22656,275 @@
       "events": [
         {
           "at": "2026-12-24T10:57:57.323Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261224-328",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117836387193312",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.23】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.23】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.23】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-24T17:38:00.067Z",
+      "updatedAt": "2026-12-24T17:38:00.082Z",
+      "events": [
+        {
+          "at": "2026-12-24T17:38:00.067Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261224-329",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117830045405071",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "B站抽奖日历：iPhone、100元京东卡、50元礼品卡｜12.23 官方互动抽奖精选",
+      "author": "抽奖日历",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 25,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "veto",
+          "id": "wechat",
+          "label": "要求加微信/进群/私信领",
+          "points": 35
+        },
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "mid",
+          "amount": 100,
+          "label": "约 100 元"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "B站抽奖日历：iPhone、100元京东卡、50元礼品卡｜12.23 官方互动抽奖精选\n本期筛选 23 条仍在进行的 B站官方互动抽奖（只收带官方卡片的，UP自办/加微信的一律不收）。 本期大奖 TOP3（按价值排）： 1. iPhone18ProMax512GB（61名额，约0.15%）https://www.bilibili.com/opus/1280568598424715333 2. 100元京东卡（13名额，约0.09%）https://www.bilibili.com/opus/1279687228174368784 3. 50元礼品卡（5名额，约0.11%）https://w",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-24T17:38:00.131Z",
+      "updatedAt": "2026-12-24T17:38:00.145Z",
+      "events": [
+        {
+          "at": "2026-12-24T17:38:00.131Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261224-330",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av115813424109555",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【元旦抽奖】不整虚的，元旦给你们送点数码东西",
+      "author": "共同体验Get",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【元旦抽奖】不整虚的，元旦给你们送点数码东西\n喜欢就三连哦，祝大家中奖",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-24T17:38:00.194Z",
+      "updatedAt": "2026-12-24T17:38:00.208Z",
+      "events": [
+        {
+          "at": "2026-12-24T17:38:00.194Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261224-331",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117841219029488",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "年末宠粉！抽奖送5090显卡【名额有限先到先得】",
+      "author": "ROG贵哥",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "年末宠粉！抽奖送5090显卡【名额有限先到先得】\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-24T17:38:00.258Z",
+      "updatedAt": "2026-12-24T17:38:00.271Z",
+      "events": [
+        {
+          "at": "2026-12-24T17:38:00.258Z",
           "type": "created",
           "detail": "录入"
         }
