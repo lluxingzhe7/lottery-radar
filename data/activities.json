@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T17:38:00.258Z",
+  "updatedAt": "2026-12-24T22:12:00.875Z",
   "seq": {
     "xhs": 1,
-    "bili": 331
+    "bili": 335
   },
   "activities": [
     {
@@ -22925,6 +22925,262 @@
       "events": [
         {
           "at": "2026-12-24T17:38:00.258Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261224-332",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117840397010763",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "游戏主播太宠粉了！暗区突围联动点都得抽奖结果揭晓，评论区沾沾喜气赢大餐！",
+      "author": "薏金",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "游戏主播太宠粉了！暗区突围联动点都得抽奖结果揭晓，评论区沾沾喜气赢大餐！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-24T22:12:00.676Z",
+      "updatedAt": "2026-12-24T22:12:00.691Z",
+      "events": [
+        {
+          "at": "2026-12-24T22:12:00.676Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261224-333",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av257879590",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【开源】【抽奖】抽奖啦 全自动抽奖小助手",
+      "author": "老杨Solves",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【开源】【抽奖】抽奖啦 全自动抽奖小助手\nB站全自动抽奖工具小助手。【开源】https://pan.baidu.com/s/1XLFFBt1nnzQbUb02uXUqRQ?pwd=i6na 分享动态 创客宏万的动态-哔哩哔哩 (bilibili.com) 即可参与。 打开 http://182.61.138.83/bilibili.html 即可查看抽奖小助手实时运行截屏",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-24T22:12:00.743Z",
+      "updatedAt": "2026-12-24T22:12:00.757Z",
+      "events": [
+        {
+          "at": "2026-12-24T22:12:00.743Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261224-334",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117840648604081",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "停云直播间抽奖送星芋啵啵结果中奖人是自己小号",
+      "author": "Flywheels_",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "停云直播间抽奖送星芋啵啵结果中奖人是自己小号",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-24T22:12:00.808Z",
+      "updatedAt": "2026-12-24T22:12:00.823Z",
+      "events": [
+        {
+          "at": "2026-12-24T22:12:00.808Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261224-335",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117839407157632",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "Poker Fate抽奖试水。免费送的抽能中角色吗？",
+      "author": "不换位不替班",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "Poker Fate抽奖试水。免费送的抽能中角色吗？\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-24T22:12:00.875Z",
+      "updatedAt": "2026-12-24T22:12:00.890Z",
+      "events": [
+        {
+          "at": "2026-12-24T22:12:00.875Z",
           "type": "created",
           "detail": "录入"
         }
