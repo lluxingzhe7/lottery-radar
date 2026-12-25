@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T22:12:00.875Z",
+  "updatedAt": "2026-12-25T02:37:31.861Z",
   "seq": {
     "xhs": 1,
-    "bili": 335
+    "bili": 336
   },
   "activities": [
     {
@@ -23181,6 +23181,74 @@
       "events": [
         {
           "at": "2026-12-24T22:12:00.875Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261225-336",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av115000316265497",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【UP主必看】如何正确发起非官方抽奖，以及如何正确开奖！",
+      "author": "B站抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【UP主必看】如何正确发起非官方抽奖，以及如何正确开奖！\n【UP主必看】如何正确发起非官方抽奖，以及如何正确开奖！ 初音社开奖工具（感谢初音社的大佬制作并分享） 工具的使用地址 https://bilibili.mikuclub.cc/ 备用地址 https://bilibili.mikuclub.eu/ GITHUB项目地址 https://github.com/hexie2108/bilibili_dynamic_lottery",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-25T02:37:31.861Z",
+      "updatedAt": "2026-12-25T02:37:31.872Z",
+      "events": [
+        {
+          "at": "2026-12-25T02:37:31.861Z",
           "type": "created",
           "detail": "录入"
         }
