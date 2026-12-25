@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T09:30:18.367Z",
+  "updatedAt": "2026-12-25T16:48:17.781Z",
   "seq": {
     "xhs": 1,
-    "bili": 340
+    "bili": 344
   },
   "activities": [
     {
@@ -23521,6 +23521,283 @@
       "events": [
         {
           "at": "2026-12-25T09:30:18.367Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261225-341",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117846872955235",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "战舰世界传奇 官方送福利 抽奖结果 wowsl",
+      "author": "胖豆只",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "战舰世界传奇 官方送福利 抽奖结果 wowsl\n中奖的兄弟查看站内信",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-25T16:48:17.597Z",
+      "updatedAt": "2026-12-25T16:48:17.611Z",
+      "events": [
+        {
+          "at": "2026-12-25T16:48:17.597Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261225-342",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117846000539910",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "年终抽奖来喽！抽手机！抽手环！抽大会员！",
+      "author": "简数码",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（手机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "年终抽奖来喽！抽手机！抽手环！抽大会员！\n听说一键三连能够增加欧气！！欧皇们快去参与吧！！！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-25T16:48:17.658Z",
+      "updatedAt": "2026-12-25T16:48:17.672Z",
+      "events": [
+        {
+          "at": "2026-12-25T16:48:17.658Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261225-343",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117846151534603",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "圣诞抽奖活动 一整套送到家~",
+      "author": "电波系干物宅丽弥",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "圣诞抽奖活动 一整套送到家~\n昨天团建没睡好觉 今天就是头晕眼花的起来就录 大家凑合看，有需要帮忙挑化妆品也后太戳我嗷",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-25T16:48:17.719Z",
+      "updatedAt": "2026-12-25T16:48:17.732Z",
+      "events": [
+        {
+          "at": "2026-12-25T16:48:17.719Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261225-344",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117846252259293",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "年末宠粉!抽奖5090显卡免费送!活动真实有效!顶！",
+      "author": "ROG玩家国度条哥",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "年末宠粉!抽奖5090显卡免费送!活动真实有效!顶！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-25T16:48:17.781Z",
+      "updatedAt": "2026-12-25T16:48:17.794Z",
+      "events": [
+        {
+          "at": "2026-12-25T16:48:17.781Z",
           "type": "created",
           "detail": "录入"
         }
