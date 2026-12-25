@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T02:37:31.861Z",
+  "updatedAt": "2026-12-25T09:30:18.367Z",
   "seq": {
     "xhs": 1,
-    "bili": 336
+    "bili": 340
   },
   "activities": [
     {
@@ -23249,6 +23249,278 @@
       "events": [
         {
           "at": "2026-12-25T02:37:31.861Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261225-337",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117840279503049",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "免费抽奖送车！！价值5万+，还有PS5，30万粉福利来了！",
+      "author": "平凡小吴",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 15,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "risk",
+          "id": "valueLow",
+          "label": "奖品太便宜",
+          "points": 25
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "low",
+          "amount": 5,
+          "label": "约 5 元，太便宜"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "太便宜，凑热闹不值得"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "免费抽奖送车！！价值5万+，还有PS5，30万粉福利来了！\n感谢家人们多年来的支持 嘎嘎三连 祝家人们欧气爆棚，喜提新车！！！ kisskiss~~",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-25T09:30:18.196Z",
+      "updatedAt": "2026-12-25T09:30:18.210Z",
+      "events": [
+        {
+          "at": "2026-12-25T09:30:18.196Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261225-338",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117842041247745",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.24】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.24】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.24】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-25T09:30:18.254Z",
+      "updatedAt": "2026-12-25T09:30:18.267Z",
+      "events": [
+        {
+          "at": "2026-12-25T09:30:18.254Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261225-339",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117833602173207",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "挑战7天送福利姿势不重样",
+      "author": "网易蛋仔派对",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "挑战7天送福利姿势不重样\n你问皮蛋在跳什么舞，皮蛋大手一挥说全送了！ 12月24日10点起，精美动作福利7连送！蛋仔们每日登录即可从全新团舞动作&lt;群星闪耀时&gt;及动作&lt;靓丽转身&gt;&lt;比划两下&gt;&lt;草原舞步&gt;&lt;战斗准备&gt;&lt;鄂伦春开心舞&gt;&lt;猜猜舞&gt;中领取一个，提前GET跨年好心情！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-25T09:30:18.310Z",
+      "updatedAt": "2026-12-25T09:30:18.324Z",
+      "events": [
+        {
+          "at": "2026-12-25T09:30:18.310Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261225-340",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av115223738647696",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "不要再去什么抽送满命的直播间了！",
+      "author": "皨晨",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "不要再去什么抽送满命的直播间了！\n文案一周前就写得差不多了，今天有时间就发一下。 省流文案在评论区，只是因为字数限制，分成好几段发。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-25T09:30:18.367Z",
+      "updatedAt": "2026-12-25T09:30:18.380Z",
+      "events": [
+        {
+          "at": "2026-12-25T09:30:18.367Z",
           "type": "created",
           "detail": "录入"
         }
