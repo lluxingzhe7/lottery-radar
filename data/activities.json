@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T16:48:17.781Z",
+  "updatedAt": "2026-12-25T21:41:29.898Z",
   "seq": {
     "xhs": 1,
-    "bili": 344
+    "bili": 348
   },
   "activities": [
     {
@@ -23798,6 +23798,275 @@
       "events": [
         {
           "at": "2026-12-25T16:48:17.781Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261225-345",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117848299012323",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "圣诞老人送车啦！粉丝群也开始抽奖啦！持续到元旦！大奖抓紧进群哦！还有很多大奖大车等你！",
+      "author": "车瓶人虹泽RC",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 15,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "veto",
+          "id": "wechat",
+          "label": "要求加微信/进群/私信领",
+          "points": 35
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "group",
+          "label": "进群/加群",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "圣诞老人送车啦！粉丝群也开始抽奖啦！持续到元旦！大奖抓紧进群哦！还有很多大奖大车等你！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-25T21:41:29.690Z",
+      "updatedAt": "2026-12-25T21:41:29.706Z",
+      "events": [
+        {
+          "at": "2026-12-25T21:41:29.690Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261225-346",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117837880362851",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "伤心欲茄222，冲上四百五十万粉仍高频宠粉抽奖，红了也没飘",
+      "author": "大曼波_-",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "伤心欲茄222，冲上四百五十万粉仍高频宠粉抽奖，红了也没飘\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-25T21:41:29.759Z",
+      "updatedAt": "2026-12-25T21:41:29.775Z",
+      "events": [
+        {
+          "at": "2026-12-25T21:41:29.759Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261225-347",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117845463729361",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉",
+      "author": "宠粉我是认真的",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉\n宠粉我是认真的！北京粉丝，安排！！！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-25T21:41:29.828Z",
+      "updatedAt": "2026-12-25T21:41:29.845Z",
+      "events": [
+        {
+          "at": "2026-12-25T21:41:29.828Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261225-348",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117800718959033",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【互动抽奖合集】配件涨价了？试试抽奖装机吧！邪修装机法启动！！！",
+      "author": "官Feifei",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【互动抽奖合集】配件涨价了？试试抽奖装机吧！邪修装机法启动！！！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-25T21:41:29.897Z",
+      "updatedAt": "2026-12-25T21:41:29.913Z",
+      "events": [
+        {
+          "at": "2026-12-25T21:41:29.897Z",
           "type": "created",
           "detail": "录入"
         }
