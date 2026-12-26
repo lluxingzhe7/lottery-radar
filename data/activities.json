@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T07:52:10.022Z",
+  "updatedAt": "2026-12-26T14:36:46.470Z",
   "seq": {
     "xhs": 1,
-    "bili": 356
+    "bili": 358
   },
   "activities": [
     {
@@ -24598,6 +24598,172 @@
       "events": [
         {
           "at": "2026-12-26T07:52:10.022Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-357",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117843249139756",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "说出你与ARZOPA云相框背后的故事！只要购买过阿卓帕相框的粉丝宝宝都有抽奖资格呦#ARZOPA数码相框#八周年#宠粉福利-75622174925217006",
+      "author": "萌萌哒976",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "topic",
+          "label": "带话题标签",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "说出你与ARZOPA云相框背后的故事！只要购买过阿卓帕相框的粉丝宝宝都有抽奖资格呦#ARZOPA数码相框#八周年#宠粉福利-75622174925217006",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T14:36:46.415Z",
+      "updatedAt": "2026-12-26T14:36:46.429Z",
+      "events": [
+        {
+          "at": "2026-12-26T14:36:46.415Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-358",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av116628847069728",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "[抽奖] 一万粉丝奖牌开箱 全部收益宠粉抽奖",
+      "author": "Abby日记",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 25,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "veto",
+          "id": "private",
+          "label": "引导私下交易/脱离平台",
+          "points": 25
+        },
+        {
+          "kind": "bonus",
+          "id": "history",
+          "label": "有往期中奖公示",
+          "points": 12
+        },
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "mid",
+          "amount": 100,
+          "label": "约 100 元"
+        },
+        "category": {
+          "key": "cash",
+          "label": "现金/红包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "dm",
+          "label": "私信博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "screenshot",
+          "label": "截图留存",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "[抽奖] 一万粉丝奖牌开箱 全部收益宠粉抽奖\n🎁万粉福利抽奖 共随机抽取5名幸运粉丝，首位中奖者奖励100元现金，其余四人各奖励50元现金 ✅参与要求 1. 关注本账号 2. 在评论区正常留言即可 一键三连更好，哈哈 ⏰活动时间 即日起至6月3日 20:00截止 到期开奖 🎲开奖方式 使用初音社B站抽奖工具随机抽取，全程录屏保证公平公正 开奖完毕后会发布动态，截图公示中奖名单，所有人均可查看监督 📩兑奖相关通知 开奖后会主动私信中奖用户核对信息，奖金统一通过支付宝转账发放 中奖者需在72小时内回应消息，逾期未回复将视作自动放弃中奖名额，空",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T14:36:46.470Z",
+      "updatedAt": "2026-12-26T14:36:46.483Z",
+      "events": [
+        {
+          "at": "2026-12-26T14:36:46.470Z",
           "type": "created",
           "detail": "录入"
         }
