@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T01:49:32.412Z",
+  "updatedAt": "2026-12-26T07:52:10.022Z",
   "seq": {
     "xhs": 1,
-    "bili": 352
+    "bili": 356
   },
   "activities": [
     {
@@ -24336,6 +24336,268 @@
       "events": [
         {
           "at": "2026-12-26T01:49:32.411Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-353",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117845698616167",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】知音堂深圳丨门槛修缮完毕，迎来深圳知音堂一周年活动",
+      "author": "知音堂音频馆-深圳店",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【抽奖】知音堂深圳丨门槛修缮完毕，迎来深圳知音堂一周年活动",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T07:52:09.824Z",
+      "updatedAt": "2026-12-26T07:52:09.839Z",
+      "events": [
+        {
+          "at": "2026-12-26T07:52:09.824Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-354",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117845916651403",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "40hx大抽奖时代来了",
+      "author": "Baka明天",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "40hx大抽奖时代来了\n07是2070 06是2060s",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T07:52:09.889Z",
+      "updatedAt": "2026-12-26T07:52:09.904Z",
+      "events": [
+        {
+          "at": "2026-12-26T07:52:09.889Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-355",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117846302591106",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "兄弟们抽奖活动的视频我置顶了，感谢大家多多支持！",
+      "author": "Diesel-柴油",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "兄弟们抽奖活动的视频我置顶了，感谢大家多多支持！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T07:52:09.957Z",
+      "updatedAt": "2026-12-26T07:52:09.972Z",
+      "events": [
+        {
+          "at": "2026-12-26T07:52:09.957Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-356",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117847594506478",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.25】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.25】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.25】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T07:52:10.022Z",
+      "updatedAt": "2026-12-26T07:52:10.037Z",
+      "events": [
+        {
+          "at": "2026-12-26T07:52:10.022Z",
           "type": "created",
           "detail": "录入"
         }
