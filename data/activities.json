@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T19:06:05.848Z",
+  "updatedAt": "2026-12-26T22:45:53.322Z",
   "seq": {
     "xhs": 1,
-    "bili": 362
+    "bili": 364
   },
   "activities": [
     {
@@ -25041,6 +25041,148 @@
       "events": [
         {
           "at": "2026-12-26T19:06:05.847Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-363",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117851386086545",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【新年抽奖送耳机】新年新气象，欧皇一定是你！！！",
+      "author": "共同体验Get",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（耳机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【新年抽奖送耳机】新年新气象，欧皇一定是你！！！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T22:45:53.256Z",
+      "updatedAt": "2026-12-26T22:45:53.269Z",
+      "events": [
+        {
+          "at": "2026-12-26T22:45:53.256Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-364",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117853046965355",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "20261217期和20261221期视频抽奖结果公布",
+      "author": "宿森手作",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "20261217期和20261221期视频抽奖结果公布\n20261217期和20261221期视频抽奖结果公布",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T22:45:53.322Z",
+      "updatedAt": "2026-12-26T22:45:53.337Z",
+      "events": [
+        {
+          "at": "2026-12-26T22:45:53.322Z",
           "type": "created",
           "detail": "录入"
         }
