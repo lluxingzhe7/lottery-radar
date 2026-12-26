@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T21:41:29.898Z",
+  "updatedAt": "2026-12-26T01:49:32.412Z",
   "seq": {
     "xhs": 1,
-    "bili": 348
+    "bili": 352
   },
   "activities": [
     {
@@ -24067,6 +24067,275 @@
       "events": [
         {
           "at": "2026-12-25T21:41:29.897Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-349",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117848097753709",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖送车啦！第一轮评论区获奖名单公布！",
+      "author": "车瓶人虹泽RC",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "抽奖送车啦！第一轮评论区获奖名单公布！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T01:49:32.273Z",
+      "updatedAt": "2026-12-26T01:49:32.284Z",
+      "events": [
+        {
+          "at": "2026-12-26T01:49:32.273Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-350",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117840715713131",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "《天下布魔》六周年影音二创大赛八强正式出炉！留言投票就送！人人有奖，不用抽奖！",
+      "author": "天下布魔_官方帳號",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "《天下布魔》六周年影音二创大赛八强正式出炉！留言投票就送！人人有奖，不用抽奖！\n【留言投票就送！人人有奖，不用抽奖！】 《天下布魔》六周年影音二创大赛八强正式出炉！ 这次只要参与人气投票，完成有效留言，即可获得魔晶石×500、召唤契约×1！ 不用比运气，不用等抽奖，成功投票就有奖！ 还有机会额外获得六周年专属压克力立牌！ 魔王大人们的创意究竟有多狂？快来欣赏八强作品，为你最喜欢的作品投下神圣的一票！ 【投票方式】 观看八强作品，选出你最喜欢的一部。 在本篇贴文留言【作品编号】＋【简短理由】＋【玩家UID】。留言范例：3号，超好笑！UID：123456789 每组UID在",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T01:49:32.320Z",
+      "updatedAt": "2026-12-26T01:49:32.330Z",
+      "events": [
+        {
+          "at": "2026-12-26T01:49:32.320Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-351",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117845312739267",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【Live2D 量贩模型】（含抽奖）万元级高精睡衣小护士 ！｜多服装｜40+ 按键｜多发型｜全套ui周边物料｜多表情",
+      "author": "是木芷不是木子",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "inplatform",
+          "label": "平台内评论区/转发抽奖",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【Live2D 量贩模型】（含抽奖）万元级高精睡衣小护士 ！｜多服装｜40+ 按键｜多发型｜全套ui周边物料｜多表情\n三连加关注评论区揪3位小伙伴送出“眠眠”完整版模型加大礼包一份奥。超可爱的兔兔护士 ! 希望能治愈你的每一天！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T01:49:32.365Z",
+      "updatedAt": "2026-12-26T01:49:32.375Z",
+      "events": [
+        {
+          "at": "2026-12-26T01:49:32.365Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-352",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av115626374863431",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "iPhone17Pro抽奖送",
+      "author": "假如科技",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "iPhone17Pro抽奖送\n抽奖链接直达：https://b23.tv/lbqZ2If",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T01:49:32.411Z",
+      "updatedAt": "2026-12-26T01:49:32.421Z",
+      "events": [
+        {
+          "at": "2026-12-26T01:49:32.411Z",
           "type": "created",
           "detail": "录入"
         }
