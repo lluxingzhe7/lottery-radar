@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T14:36:46.470Z",
+  "updatedAt": "2026-12-26T19:06:05.848Z",
   "seq": {
     "xhs": 1,
-    "bili": 358
+    "bili": 362
   },
   "activities": [
     {
@@ -24764,6 +24764,283 @@
       "events": [
         {
           "at": "2026-12-26T14:36:46.470Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-359",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av633718779",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "免费白嫖b站50次抽奖！内附方法！",
+      "author": "我不想拖后腿鸭",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "免费白嫖b站50次抽奖！内附方法！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T19:06:05.677Z",
+      "updatedAt": "2026-12-26T19:06:05.690Z",
+      "events": [
+        {
+          "at": "2026-12-26T19:06:05.677Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-360",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av115533311641304",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【十万粉丝大抽奖！】iPhone17、ROG全家桶免费送……",
+      "author": "Harry张",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "inplatform",
+          "label": "平台内评论区/转发抽奖",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【十万粉丝大抽奖！】iPhone17、ROG全家桶免费送……\n感谢大家多年来的支持，我们终于突破十万粉丝啦！为了庆祝这个重要时刻，我们决定搞一次大抽奖！记得来转发抽奖动态哦~ https://b23.tv/y9wiLYk 具体详情查看置顶动态，直接点【互动抽奖】小蓝标即可一键参与（或者直接【关注】+【转发】）",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T19:06:05.732Z",
+      "updatedAt": "2026-12-26T19:06:05.745Z",
+      "events": [
+        {
+          "at": "2026-12-26T19:06:05.732Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-361",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av113733888248417",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "B站生物档案之抽奖哥",
+      "author": "毛毛余鱼",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "B站生物档案之抽奖哥\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T19:06:05.784Z",
+      "updatedAt": "2026-12-26T19:06:05.803Z",
+      "events": [
+        {
+          "at": "2026-12-26T19:06:05.784Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261226-362",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117848181571629",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "继续宠粉！这才是人人买得起的折叠手机 #努比亚 #努比亚flip2 #努比亚耳机 #抽奖",
+      "author": "bili_3690972781218439",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（手机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "topic",
+          "label": "带话题标签",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "继续宠粉！这才是人人买得起的折叠手机 #努比亚 #努比亚flip2 #努比亚耳机 #抽奖",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-26T19:06:05.847Z",
+      "updatedAt": "2026-12-26T19:06:05.860Z",
+      "events": [
+        {
+          "at": "2026-12-26T19:06:05.847Z",
           "type": "created",
           "detail": "录入"
         }
