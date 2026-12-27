@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:04:59.993Z",
+  "updatedAt": "2026-12-27T23:46:21.159Z",
   "seq": {
     "xhs": 1,
-    "bili": 375
+    "bili": 378
   },
   "activities": [
     {
@@ -25971,6 +25971,207 @@
       "events": [
         {
           "at": "2026-12-27T20:04:59.993Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-376",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117852493318508",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【送兽设】迟到的圣诞节福利送设！快点端上来，点赞评论蹲蹲即可参与抽奖！",
+      "author": "狗子一动不动",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【送兽设】迟到的圣诞节福利送设！快点端上来，点赞评论蹲蹲即可参与抽奖！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T23:46:21.049Z",
+      "updatedAt": "2026-12-27T23:46:21.061Z",
+      "events": [
+        {
+          "at": "2026-12-27T23:46:21.049Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-377",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117844440255112",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】影驰日跨年送大礼！一张 5060，还有最新ENT系列主机",
+      "author": "影驰科技",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【抽奖】影驰日跨年送大礼！一张 5060，还有最新ENT系列主机\n小伙伴们可以前往首页置顶动态一键参与抽奖哦！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T23:46:21.104Z",
+      "updatedAt": "2026-12-27T23:46:21.117Z",
+      "events": [
+        {
+          "at": "2026-12-27T23:46:21.104Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-378",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117858600290370",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "性价比百元机推荐！上期视频粉丝福利开奖",
+      "author": "捡漏的小林",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "性价比百元机推荐！上期视频粉丝福利开奖\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T23:46:21.159Z",
+      "updatedAt": "2026-12-27T23:46:21.172Z",
+      "events": [
+        {
+          "at": "2026-12-27T23:46:21.159Z",
           "type": "created",
           "detail": "录入"
         }
