@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T15:40:19.346Z",
+  "updatedAt": "2026-12-27T20:04:59.993Z",
   "seq": {
     "xhs": 1,
-    "bili": 374
+    "bili": 375
   },
   "activities": [
     {
@@ -25904,6 +25904,73 @@
       "events": [
         {
           "at": "2026-12-27T15:40:19.346Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-375",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117839323202518",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "攒够开抽",
+      "author": "ikun灬kun",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "攒够开抽\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T20:04:59.993Z",
+      "updatedAt": "2026-12-27T20:05:00.006Z",
+      "events": [
+        {
+          "at": "2026-12-27T20:04:59.993Z",
           "type": "created",
           "detail": "录入"
         }
