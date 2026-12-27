@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T22:45:53.322Z",
+  "updatedAt": "2026-12-27T01:59:42.091Z",
   "seq": {
     "xhs": 1,
-    "bili": 364
+    "bili": 368
   },
   "activities": [
     {
@@ -25183,6 +25183,306 @@
       "events": [
         {
           "at": "2026-12-26T22:45:53.322Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-365",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117847040720951",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "BLG夺冠活动抽奖结果",
+      "author": "魔物姬二次元",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "BLG夺冠活动抽奖结果",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T01:59:41.924Z",
+      "updatedAt": "2026-12-27T01:59:41.940Z",
+      "events": [
+        {
+          "at": "2026-12-27T01:59:41.924Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-366",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117851033831559",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "PUBG-NEWSTATE-冬日小姐抽奖",
+      "author": "真爱至蓝",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "PUBG-NEWSTATE-冬日小姐抽奖\n成为冬季狂欢节的女主人！这套服装灵感来源于美丽的冬日小姐。向前冲，去散发你的魅力吧！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T01:59:41.980Z",
+      "updatedAt": "2026-12-27T01:59:41.994Z",
+      "events": [
+        {
+          "at": "2026-12-27T01:59:41.980Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-367",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117840850000309",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】壹号本ONEXPLAYER又拿奖了？英特尔尊享级合作伙伴奖牌开箱！",
+      "author": "OnexPlayer壹号掌机",
+      "prize": "",
+      "deadline": "2026-12-31",
+      "status": "pending",
+      "score": 80,
+      "level": "可信",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "history",
+          "label": "有往期中奖公示",
+          "points": 12
+        },
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（充电宝），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "dm",
+          "label": "私信博主",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【抽奖】壹号本ONEXPLAYER又拿奖了？英特尔尊享级合作伙伴奖牌开箱！\n🎉壹号本 × 英特尔「尊享级合作伙伴」开箱福利，感谢每一位一路同行的你！🎉 【一键三连】+【关注】@OneXPlayer壹号掌机 +【评论区回复】 我们将从【视频评论区】随机抽： 🎁 1位小伙伴，送出 英特尔定制周边大礼盒×1 🔋 5位小伙伴，各送出 充电宝×1 🖱️ 5位小伙伴，各送出 定制鼠标垫×1 📅 开奖日期：2026年12月31日19:00，中奖名单会在评论区置顶公布，并私信联系！中奖后请在7天内回复私信，逾期视为自动放弃。公平公正，第三方抽奖软件随机抽取。感谢英特尔一路同行，也感谢每一位玩",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T01:59:42.036Z",
+      "updatedAt": "2026-12-27T01:59:42.049Z",
+      "events": [
+        {
+          "at": "2026-12-27T01:59:42.036Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-368",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117850832569511",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "今天晚上最后一次嘉年华抽奖依旧没有抽到神兽，但我拿到了牌子",
+      "author": "梦幻悠悠铭",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "今天晚上最后一次嘉年华抽奖依旧没有抽到神兽，但我拿到了牌子",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T01:59:42.091Z",
+      "updatedAt": "2026-12-27T01:59:42.104Z",
+      "events": [
+        {
+          "at": "2026-12-27T01:59:42.091Z",
           "type": "created",
           "detail": "录入"
         }
