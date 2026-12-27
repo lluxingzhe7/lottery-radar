@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:39:27.016Z",
+  "updatedAt": "2026-12-27T15:40:19.346Z",
   "seq": {
     "xhs": 1,
-    "bili": 370
+    "bili": 374
   },
   "activities": [
     {
@@ -25628,6 +25628,282 @@
       "events": [
         {
           "at": "2026-12-27T08:39:27.015Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-371",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117848835887583",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "说出你与ARZOPA云相框背后的故事！只要购买过阿卓帕相框的粉丝宝宝都有抽奖资格呦#ARZOPA数码相框#八周年#宠粉福利-75622174925217006",
+      "author": "我没吃过牛排",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "topic",
+          "label": "带话题标签",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "说出你与ARZOPA云相框背后的故事！只要购买过阿卓帕相框的粉丝宝宝都有抽奖资格呦#ARZOPA数码相框#八周年#宠粉福利-75622174925217006",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T15:40:19.192Z",
+      "updatedAt": "2026-12-27T15:40:19.205Z",
+      "events": [
+        {
+          "at": "2026-12-27T15:40:19.192Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-372",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117506849116291",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉主播又开播了",
+      "author": "Eavilx",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉主播又开播了\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T15:40:19.243Z",
+      "updatedAt": "2026-12-27T15:40:19.257Z",
+      "events": [
+        {
+          "at": "2026-12-27T15:40:19.243Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-373",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117762919766167",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【12月11日—13日互动抽奖 开奖合集-哔哩哔哩】",
+      "author": "J君名",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【12月11日—13日互动抽奖 开奖合集-哔哩哔哩】\n【12月11日—13日互动抽奖 开奖合集-哔哩哔哩】 https://b23.tv/Vf4waKb",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T15:40:19.295Z",
+      "updatedAt": "2026-12-27T15:40:19.308Z",
+      "events": [
+        {
+          "at": "2026-12-27T15:40:19.295Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-374",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av116668424525072",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【总价值30000元】苹果全家桶/大疆三件套！抽奖送！",
+      "author": "来电报告",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": 30000,
+          "label": "约 30000 元，算贵的"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【总价值30000元】苹果全家桶/大疆三件套！抽奖送！\n具体详情查看置顶动态，一定要记得【关注】+【转发】才算成功参与，抽奖传送门→https://b23.tv/32D7cI9",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T15:40:19.346Z",
+      "updatedAt": "2026-12-27T15:40:19.360Z",
+      "events": [
+        {
+          "at": "2026-12-27T15:40:19.346Z",
           "type": "created",
           "detail": "录入"
         }
