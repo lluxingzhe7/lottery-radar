@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:59:42.091Z",
+  "updatedAt": "2026-12-27T08:39:27.016Z",
   "seq": {
     "xhs": 1,
-    "bili": 368
+    "bili": 370
   },
   "activities": [
     {
@@ -25483,6 +25483,151 @@
       "events": [
         {
           "at": "2026-12-27T01:59:42.091Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-369",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117853265075184",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.26】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.26】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.26】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T08:39:26.950Z",
+      "updatedAt": "2026-12-27T08:39:26.964Z",
+      "events": [
+        {
+          "at": "2026-12-27T08:39:26.950Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261227-370",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av116780781539005",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖周报】互动抽奖入口06.22-06.28开奖，本周奖品有 648现金/拯救者Y900 等",
+      "author": "哔哩抽奖小助理",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 23,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "risk",
+          "id": "valueLow",
+          "label": "奖品太便宜",
+          "points": 25
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "low",
+          "amount": 648,
+          "label": "约 648 元，算贵的，且含小样/券类"
+        },
+        "category": {
+          "key": "cash",
+          "label": "现金/红包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "含低价品类词「贴纸」",
+            "太便宜，凑热闹不值得"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【抽奖周报】互动抽奖入口06.22-06.28开奖，本周奖品有 648现金/拯救者Y900 等\n【抽奖秘籍】听说三连可以增加幸运值哦~ 高价值抽奖请认准🔥标识 06月22日 https://t.bilibili.com/1205230628579049477 奖品：明日方舟：终末地-贴纸包-“没问题” x10，明日方舟终末地 06月22日 https://t.bilibili.com/1205217739425185796 奖品：🔥现金648元 x5，明日方舟终末地 06月22日 https://t.bilibili.com/1205454770049908786 奖品：明日方舟：终末地-角",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-27T08:39:27.015Z",
+      "updatedAt": "2026-12-27T08:39:27.029Z",
+      "events": [
+        {
+          "at": "2026-12-27T08:39:27.015Z",
           "type": "created",
           "detail": "录入"
         }
