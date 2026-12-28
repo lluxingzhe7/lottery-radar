@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T23:46:21.159Z",
+  "updatedAt": "2026-12-28T03:27:39.127Z",
   "seq": {
     "xhs": 1,
-    "bili": 378
+    "bili": 382
   },
   "activities": [
     {
@@ -26172,6 +26172,268 @@
       "events": [
         {
           "at": "2026-12-27T23:46:21.159Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261228-379",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117852963078946",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【元气骑士】根本没有这样的抽奖！",
+      "author": "半莲子少年",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【元气骑士】根本没有这样的抽奖！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-28T03:27:38.923Z",
+      "updatedAt": "2026-12-28T03:27:38.938Z",
+      "events": [
+        {
+          "at": "2026-12-28T03:27:38.923Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261228-380",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117858902219214",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.27】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.27】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.27】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-28T03:27:38.991Z",
+      "updatedAt": "2026-12-28T03:27:39.007Z",
+      "events": [
+        {
+          "at": "2026-12-28T03:27:38.991Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261228-381",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117858835175380",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "CF手游：5大抽奖活动即将下架！两抽奖币清空",
+      "author": "老南栀呀",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "CF手游：5大抽奖活动即将下架！两抽奖币清空\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-28T03:27:39.059Z",
+      "updatedAt": "2026-12-28T03:27:39.075Z",
+      "events": [
+        {
+          "at": "2026-12-28T03:27:39.059Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261228-382",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117861301356744",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "火影11周年移动光圈免费获取方式来了，还有抽奖赢周边，有概率获得螺旋手里剑金币饰品材料等奖励",
+      "author": "苦逼的求赞人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "火影11周年移动光圈免费获取方式来了，还有抽奖赢周边，有概率获得螺旋手里剑金币饰品材料等奖励\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-28T03:27:39.127Z",
+      "updatedAt": "2026-12-28T03:27:39.142Z",
+      "events": [
+        {
+          "at": "2026-12-28T03:27:39.127Z",
           "type": "created",
           "detail": "录入"
         }
