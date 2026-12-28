@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T03:27:39.127Z",
+  "updatedAt": "2026-12-28T12:16:40.082Z",
   "seq": {
     "xhs": 1,
-    "bili": 382
+    "bili": 383
   },
   "activities": [
     {
@@ -26434,6 +26434,67 @@
       "events": [
         {
           "at": "2026-12-28T03:27:39.127Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261228-383",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117852929595221",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "免费送号！+11金兔来找有缘人啦✨",
+      "author": "摆烂的九夜",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "免费送号！+11金兔来找有缘人啦✨\n点个赞吧OvO",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-28T12:16:40.082Z",
+      "updatedAt": "2026-12-28T12:16:40.095Z",
+      "events": [
+        {
+          "at": "2026-12-28T12:16:40.082Z",
           "type": "created",
           "detail": "录入"
         }
