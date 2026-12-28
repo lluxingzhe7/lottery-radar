@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T12:16:40.082Z",
+  "updatedAt": "2026-12-28T22:44:30.242Z",
   "seq": {
     "xhs": 1,
-    "bili": 383
+    "bili": 387
   },
   "activities": [
     {
@@ -26495,6 +26495,262 @@
       "events": [
         {
           "at": "2026-12-28T12:16:40.082Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261228-384",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117857191002261",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "说出你与ARZOPA云相框背后的故事！只要购买过阿卓帕相框的粉丝宝宝都有抽奖资格呦#ARZOPA数码相框#八周年#宠粉福利-756221749252170061",
+      "author": "呃呃严选好物",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "topic",
+          "label": "带话题标签",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "说出你与ARZOPA云相框背后的故事！只要购买过阿卓帕相框的粉丝宝宝都有抽奖资格呦#ARZOPA数码相框#八周年#宠粉福利-756221749252170061",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-28T22:44:30.093Z",
+      "updatedAt": "2026-12-28T22:44:30.104Z",
+      "events": [
+        {
+          "at": "2026-12-28T22:44:30.093Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261228-385",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117863465685469",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "这会不会有点太宠粉了！完全双向奔赴来的吧",
+      "author": "松鼠摸娱酱",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "这会不会有点太宠粉了！完全双向奔赴来的吧\n这会不会有点太宠粉了！完全双向奔赴来的吧",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-28T22:44:30.143Z",
+      "updatedAt": "2026-12-28T22:44:30.153Z",
+      "events": [
+        {
+          "at": "2026-12-28T22:44:30.143Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261228-386",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av1852760430",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "别急着氪限定金！49抽奖法34抽1金2紫，出货率很高！",
+      "author": "萨托玺",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "别急着氪限定金！49抽奖法34抽1金2紫，出货率很高！\n【49抽奖法】[原神·枫丹_好戏！]喜欢的给个三连吧，谢谢[脱单doge] 1.球最好30个以上， 2.先抽4发，再换个人少的地区直接一发10连 3.然后抽5发使抽奖次数的个位变为9，然后再换地区一发10连。 4.然后单抽让个位数变成4，循环下去，直到出货。 5.中途出金光也不要打乱节奏。 6.实测出货率更高，但毕竟是玄学，不能保证必出。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-28T22:44:30.194Z",
+      "updatedAt": "2026-12-28T22:44:30.204Z",
+      "events": [
+        {
+          "at": "2026-12-28T22:44:30.194Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261228-387",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av113554942332569",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "买回以前的第五账号，亲生号抽奖待遇就是不一样",
+      "author": "月酿酿moon",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "买回以前的第五账号，亲生号抽奖待遇就是不一样\n姨青回...",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-28T22:44:30.242Z",
+      "updatedAt": "2026-12-28T22:44:30.252Z",
+      "events": [
+        {
+          "at": "2026-12-28T22:44:30.242Z",
           "type": "created",
           "detail": "录入"
         }
