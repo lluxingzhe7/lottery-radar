@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:57:31.797Z",
+  "updatedAt": "2026-12-29T20:41:58.252Z",
   "seq": {
     "xhs": 1,
-    "bili": 395
+    "bili": 399
   },
   "activities": [
     {
@@ -27283,6 +27283,276 @@
       "events": [
         {
           "at": "2026-12-29T12:57:31.797Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261229-396",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117857744655953",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉欧皇！两局大金，百万撤离！",
+      "author": "爱玩游戏的喵子",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉欧皇！两局大金，百万撤离！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-29T20:41:58.047Z",
+      "updatedAt": "2026-12-29T20:41:58.063Z",
+      "events": [
+        {
+          "at": "2026-12-29T20:41:58.047Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261229-397",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117853718054732",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "卡卡 嘉年华宠粉赛决赛最后一小时：恭喜卡纸团员赛道第一名——2026.12.26",
+      "author": "海洋汁腥",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "卡卡 嘉年华宠粉赛决赛最后一小时：恭喜卡纸团员赛道第一名——2026.12.26\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-29T20:41:58.118Z",
+      "updatedAt": "2026-12-29T20:41:58.133Z",
+      "events": [
+        {
+          "at": "2026-12-29T20:41:58.118Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261229-398",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117862693933331",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "继续宠粉！这才是人人买得起的折叠手机 #努比亚 #努比亚flip2 #努比亚耳机 #抽奖",
+      "author": "薯条带你追星",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（手机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "topic",
+          "label": "带话题标签",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "继续宠粉！这才是人人买得起的折叠手机 #努比亚 #努比亚flip2 #努比亚耳机 #抽奖",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-29T20:41:58.184Z",
+      "updatedAt": "2026-12-29T20:41:58.200Z",
+      "events": [
+        {
+          "at": "2026-12-29T20:41:58.184Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261229-399",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117828048984078",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉主播【惠】零帧闪现",
+      "author": "润润灵灵",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉主播【惠】零帧闪现",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-29T20:41:58.252Z",
+      "updatedAt": "2026-12-29T20:41:58.267Z",
+      "events": [
+        {
+          "at": "2026-12-29T20:41:58.252Z",
           "type": "created",
           "detail": "录入"
         }
