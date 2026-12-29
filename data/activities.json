@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T22:44:30.242Z",
+  "updatedAt": "2026-12-29T04:26:45.996Z",
   "seq": {
     "xhs": 1,
-    "bili": 387
+    "bili": 391
   },
   "activities": [
     {
@@ -26751,6 +26751,274 @@
       "events": [
         {
           "at": "2026-12-28T22:44:30.242Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261229-388",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117862492541221",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "28号2点新推送，及高级账号抽奖箱",
+      "author": "4nyT",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "28号2点新推送，及高级账号抽奖箱\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-29T04:26:45.845Z",
+      "updatedAt": "2026-12-29T04:26:45.857Z",
+      "events": [
+        {
+          "at": "2026-12-29T04:26:45.845Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261229-389",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117862593207107",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "全平台5000粉福利！免费抽奖和开箱视频",
+      "author": "不管了直接制钠",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "全平台5000粉福利！免费抽奖和开箱视频",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-29T04:26:45.895Z",
+      "updatedAt": "2026-12-29T04:26:45.906Z",
+      "events": [
+        {
+          "at": "2026-12-29T04:26:45.895Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261229-390",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av113305381248377",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "以后一定记得开发票！能抽奖！",
+      "author": "大瑞真机灵",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "以后一定记得开发票！能抽奖！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-29T04:26:45.946Z",
+      "updatedAt": "2026-12-29T04:26:45.957Z",
+      "events": [
+        {
+          "at": "2026-12-29T04:26:45.946Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261229-391",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av616133769",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "赶快拿出你手中的发票一块来抽奖！",
+      "author": "小聪明张建国",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "赶快拿出你手中的发票一块来抽奖！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-29T04:26:45.995Z",
+      "updatedAt": "2026-12-29T04:26:46.006Z",
+      "events": [
+        {
+          "at": "2026-12-29T04:26:45.995Z",
           "type": "created",
           "detail": "录入"
         }
