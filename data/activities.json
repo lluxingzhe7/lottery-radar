@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T04:26:45.996Z",
+  "updatedAt": "2026-12-29T12:57:31.797Z",
   "seq": {
     "xhs": 1,
-    "bili": 391
+    "bili": 395
   },
   "activities": [
     {
@@ -27019,6 +27019,270 @@
       "events": [
         {
           "at": "2026-12-29T04:26:45.995Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261229-392",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117867458598831",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "S51赛季来临，看看特训军需抽奖抽到了什么？",
+      "author": "荒野行动无情",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "S51赛季来临，看看特训军需抽奖抽到了什么？\nS51赛季来临，看看特训军需抽奖抽到了什么？",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-29T12:57:31.625Z",
+      "updatedAt": "2026-12-29T12:57:31.639Z",
+      "events": [
+        {
+          "at": "2026-12-29T12:57:31.625Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261229-393",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117867542480603",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "别人一辈子九次抽奖机会，我开局直接三百抽《开局送我三百抽》",
+      "author": "我只看漫剧",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "别人一辈子九次抽奖机会，我开局直接三百抽《开局送我三百抽》",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-29T12:57:31.684Z",
+      "updatedAt": "2026-12-29T12:57:31.698Z",
+      "events": [
+        {
+          "at": "2026-12-29T12:57:31.684Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261229-394",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117869018878234",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "预估2w卡组开出30601,粉丝裙超多抽奖福利等你参与!!",
+      "author": "平价卡牌",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "cloth",
+          "label": "服饰/箱包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "预估2w卡组开出30601,粉丝裙超多抽奖福利等你参与!!",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-29T12:57:31.742Z",
+      "updatedAt": "2026-12-29T12:57:31.755Z",
+      "events": [
+        {
+          "at": "2026-12-29T12:57:31.742Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261229-395",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117864908523106",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "生日红包抽奖结果公布",
+      "author": "爱码字的猫",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "cash",
+          "label": "现金/红包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "dm",
+          "label": "私信博主",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "生日红包抽奖结果公布\n让我们恭喜四位幸运的朋友，看到私信记得回复。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-29T12:57:31.797Z",
+      "updatedAt": "2026-12-29T12:57:31.810Z",
+      "events": [
+        {
+          "at": "2026-12-29T12:57:31.797Z",
           "type": "created",
           "detail": "录入"
         }
