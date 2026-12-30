@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:40:58.259Z",
+  "updatedAt": "2026-12-30T16:35:34.615Z",
   "seq": {
     "xhs": 1,
-    "bili": 407
+    "bili": 411
   },
   "activities": [
     {
@@ -28150,6 +28150,293 @@
       "events": [
         {
           "at": "2026-12-30T08:40:58.259Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261230-408",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117869304092816",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.28】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁1",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.28】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁1\n🎁【12.28】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-30T16:35:34.371Z",
+      "updatedAt": "2026-12-30T16:35:34.388Z",
+      "events": [
+        {
+          "at": "2026-12-30T16:35:34.371Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261230-409",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117873079093095",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "#抽奖##转发抽奖##互动抽奖##关注抽奖#",
+      "author": "祸是不吉物动词",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "inplatform",
+          "label": "平台内评论区/转发抽奖",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "topic",
+          "label": "带话题标签",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "#抽奖##转发抽奖##互动抽奖##关注抽奖#\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-30T16:35:34.454Z",
+      "updatedAt": "2026-12-30T16:35:34.473Z",
+      "events": [
+        {
+          "at": "2026-12-30T16:35:34.454Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261230-410",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117875662653161",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "又到一年一度的抽奖拉，给大家准备了一些小礼物，希望大家在新的一年对我们多多支持，记得点赞评论关注转发",
+      "author": "16BitPiexl",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "又到一年一度的抽奖拉，给大家准备了一些小礼物，希望大家在新的一年对我们多多支持，记得点赞评论关注转发\n奖品：机箱：酷冷至尊神界360(仅拍摄）、IDC FLOW 500黑色（仅拆封）、未知玩家P80(仅拍摄）、硕一星际U620黑色（全新） 散热器：酷冷至尊龙影二代性能版黑色（全新）、泰尼威尔指挥官360水冷（全新）、九州风神AK620 G2（仅拍摄）、超频三RZ700D(仅拍摄)、酷冷至尊 612 apex pro(仅拍摄）、IDC 雪格510AMD限定版（全新） 电源：酷冷至尊 GX GOLD 850白色(仅拍摄）、酷冷至尊GX GOLD 850 PLUS黑色(仅拍摄）、酷冷至尊GX GOLD 750",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-30T16:35:34.531Z",
+      "updatedAt": "2026-12-30T16:35:34.555Z",
+      "events": [
+        {
+          "at": "2026-12-30T16:35:34.531Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261230-411",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117846755510176",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "主播又又又又又又又又又双缀来抽奖了！",
+      "author": "赛博小doro",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "主播又又又又又又又又又双缀来抽奖了！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-30T16:35:34.615Z",
+      "updatedAt": "2026-12-30T16:35:34.632Z",
+      "events": [
+        {
+          "at": "2026-12-30T16:35:34.615Z",
           "type": "created",
           "detail": "录入"
         }
