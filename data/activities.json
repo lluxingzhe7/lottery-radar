@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:41:58.252Z",
+  "updatedAt": "2026-12-30T01:40:00.217Z",
   "seq": {
     "xhs": 1,
-    "bili": 399
+    "bili": 403
   },
   "activities": [
     {
@@ -27553,6 +27553,335 @@
       "events": [
         {
           "at": "2026-12-29T20:41:58.252Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261230-400",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117864052825561",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖信息更新了",
+      "author": "抽奖批发员",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽奖信息更新了\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-30T01:40:00.019Z",
+      "updatedAt": "2026-12-30T01:40:00.034Z",
+      "events": [
+        {
+          "at": "2026-12-30T01:40:00.019Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261230-401",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av116385678166829",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】送车！？拿18岁老破车送人好意思吗？？",
+      "author": "汉子不是车贩子",
+      "prize": "",
+      "deadline": "2026-06-18",
+      "status": "pending",
+      "score": 68,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": 30000,
+          "label": "约 30000 元，算贵的"
+        },
+        "category": {
+          "key": "cash",
+          "label": "现金/红包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【抽奖】送车！？拿18岁老破车送人好意思吗？？\n参与方式：【关注 @汉子不是车贩子 】+【转发置顶抽奖动态】！！ 二者缺一不可！！！ 一等奖1名：中古大众甲壳虫（可折现30000元） 二等奖10名：1000元 中国石化加油卡 三等奖100名：100元 现金红包 开奖时间：2026年6月18日18时18分 记得为汉子的视频三连！！ 能增加欧气哦！！！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-30T01:40:00.087Z",
+      "updatedAt": "2026-12-30T01:40:00.102Z",
+      "events": [
+        {
+          "at": "2026-12-30T01:40:00.087Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261230-402",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117348019214235",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】粉丝突破 5W ！万元大奖免费抽！大疆 Pocket4等18份好礼等你来薅！",
+      "author": "鼎阳科技",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 78,
+      "level": "可信",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        },
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（耳机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【抽奖】粉丝突破 5W ！万元大奖免费抽！大疆 Pocket4等18份好礼等你来薅！\n5万粉丝福利抽奖来啦 感谢粉丝朋友们一直以来的支持与陪伴，我们又给大家送礼物了！ 大疆Pocket 4、大疆Osmo Action 4、OPPO Enco Free4蓝牙耳机等众多好礼等你带回家 活动时间：9月28日—10月30日上午11点 参与形式：【关注+转发+评论】 更多详情请点击鼎阳官方商城链接：https://store.siglent.com",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-30T01:40:00.150Z",
+      "updatedAt": "2026-12-30T01:40:00.166Z",
+      "events": [
+        {
+          "at": "2026-12-30T01:40:00.150Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261230-403",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av946917718",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "大妈在街角摆摊卖抽奖卡片，姑娘花4元抽奖没想中了340元，太赚了",
+      "author": "街边美食探秘吖",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 15,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "risk",
+          "id": "valueLow",
+          "label": "奖品太便宜",
+          "points": 25
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "low",
+          "amount": 4,
+          "label": "约 4 元，太便宜"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "太便宜，凑热闹不值得"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "大妈在街角摆摊卖抽奖卡片，姑娘花4元抽奖没想中了340元，太赚了",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-30T01:40:00.217Z",
+      "updatedAt": "2026-12-30T01:40:00.232Z",
+      "events": [
+        {
+          "at": "2026-12-30T01:40:00.217Z",
           "type": "created",
           "detail": "录入"
         }
