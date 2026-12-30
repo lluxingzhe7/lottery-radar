@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T01:40:00.217Z",
+  "updatedAt": "2026-12-30T08:40:58.259Z",
   "seq": {
     "xhs": 1,
-    "bili": 403
+    "bili": 407
   },
   "activities": [
     {
@@ -27882,6 +27882,274 @@
       "events": [
         {
           "at": "2026-12-30T01:40:00.217Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261230-404",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117819727414866",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【QQ宠物】圣诞活动-麋鹿颂歌抽奖",
+      "author": "ToolBox_JX彡",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【QQ宠物】圣诞活动-麋鹿颂歌抽奖\n没看到有人发，好像是限时皮肤，我也挺喜欢的就抽了，发个视频回点血吧。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-30T08:40:58.045Z",
+      "updatedAt": "2026-12-30T08:40:58.061Z",
+      "events": [
+        {
+          "at": "2026-12-30T08:40:58.045Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261230-405",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117058679348197",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "这是一个澜无双池抽奖实录",
+      "author": "荒川怜",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "这是一个澜无双池抽奖实录\n哇咔咔抽得发狠了忘情了 在b站也存一个抽奖实录 省流：170抽三个九尾，一个澜，一个嫦娥如梦令，一套按键和播报，两个动态头像框",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-30T08:40:58.114Z",
+      "updatedAt": "2026-12-30T08:40:58.131Z",
+      "events": [
+        {
+          "at": "2026-12-30T08:40:58.114Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261230-406",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117819089880929",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "千粉小目标达成！抽奖福利来咯！",
+      "author": "新莽苦茶梓",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "千粉小目标达成！抽奖福利来咯！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-30T08:40:58.186Z",
+      "updatedAt": "2026-12-30T08:40:58.205Z",
+      "events": [
+        {
+          "at": "2026-12-30T08:40:58.186Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261230-407",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117869757079185",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "宠粉主播 惠 经典宠粉合集回放",
+      "author": "润润宁影",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "宠粉主播 惠 经典宠粉合集回放",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-30T08:40:58.259Z",
+      "updatedAt": "2026-12-30T08:40:58.276Z",
+      "events": [
+        {
+          "at": "2026-12-30T08:40:58.259Z",
           "type": "created",
           "detail": "录入"
         }
