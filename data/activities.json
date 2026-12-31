@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T10:32:05.958Z",
+  "updatedAt": "2026-12-31T18:06:00.001Z",
   "seq": {
     "xhs": 1,
-    "bili": 423
+    "bili": 426
   },
   "activities": [
     {
@@ -29263,6 +29263,235 @@
       "events": [
         {
           "at": "2026-12-31T10:32:05.958Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-424",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117734197172624",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖！3W现金，13个中奖名额！12月31日开奖~",
+      "author": "Colin咔咔",
+      "prize": "",
+      "deadline": "2026-12-31",
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "cash",
+          "label": "现金/红包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "抽奖！3W现金，13个中奖名额！12月31日开奖~",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T18:05:59.863Z",
+      "updatedAt": "2026-12-31T18:05:59.879Z",
+      "events": [
+        {
+          "at": "2026-12-31T18:05:59.863Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-425",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117880175791517",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【宠粉抽奖】4台电脑0元购！ROG枪神10Plus免费送！真实无套路，战绩可查！",
+      "author": "ASUS华硕官方UP",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（电脑），具体价格待核"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【宠粉抽奖】4台电脑0元购！ROG枪神10Plus免费送！真实无套路，战绩可查！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T18:05:59.931Z",
+      "updatedAt": "2026-12-31T18:05:59.959Z",
+      "events": [
+        {
+          "at": "2026-12-31T18:05:59.931Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-426",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117832293549499",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽个小奖】快一万粉啦～谢谢你们，分享一点点AI分区直播经验",
+      "author": "森虫虫进化中",
+      "prize": "",
+      "deadline": "2026-12-30",
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【抽个小奖】快一万粉啦～谢谢你们，分享一点点AI分区直播经验\n抽奖条件：关注+点赞+投币 开奖时间：12月30日晚20点在直播间现场抽哦",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T18:06:00.001Z",
+      "updatedAt": "2026-12-31T18:06:00.013Z",
+      "events": [
+        {
+          "at": "2026-12-31T18:06:00.001Z",
           "type": "created",
           "detail": "录入"
         }
