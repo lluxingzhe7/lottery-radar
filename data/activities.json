@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:58:35.170Z",
+  "updatedAt": "2026-12-31T10:32:05.958Z",
   "seq": {
     "xhs": 1,
-    "bili": 419
+    "bili": 423
   },
   "activities": [
     {
@@ -28974,6 +28974,295 @@
       "events": [
         {
           "at": "2026-12-31T02:58:35.170Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-420",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117863096653790",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "雪赚月福利加码！保底拿军需20连抽",
+      "author": "和平精英",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 58,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "雪赚月福利加码！保底拿军需20连抽\n雪赚月福利狂欢加码！1月1日起，参与活动保底拿军需20连抽，最高赢100连抽！完成任务免费领暗黑统帅系列联名外观。新春金币纳福开启，更有机会将荣耀勋章收入囊中！1月8日起，联名枪皮肤Vector-暗黑统帅也将免费送出。新的一年，和特种兵们一起雪赚开局！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T10:32:05.563Z",
+      "updatedAt": "2026-12-31T10:32:05.582Z",
+      "events": [
+        {
+          "at": "2026-12-31T10:32:05.563Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-421",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117805986940813",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "2万粉丝福利大放送，免费抽苹果手机 华为手机 免费抽 平板电脑 免费抽手表 只为回馈粉丝",
+      "author": "捡漏的沐辰",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（手机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "2万粉丝福利大放送，免费抽苹果手机 华为手机 免费抽 平板电脑 免费抽手表 只为回馈粉丝\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T10:32:05.713Z",
+      "updatedAt": "2026-12-31T10:32:05.727Z",
+      "events": [
+        {
+          "at": "2026-12-31T10:32:05.713Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-422",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117875343892077",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "球包抽奖！点赞 评论 转发 +关注 即可参与抽奖",
+      "author": "铁铁租拍-回收置换",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "球包抽奖！点赞 评论 转发 +关注 即可参与抽奖\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T10:32:05.772Z",
+      "updatedAt": "2026-12-31T10:32:05.786Z",
+      "events": [
+        {
+          "at": "2026-12-31T10:32:05.772Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-423",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117875914448808",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "🎁【12.30】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "author": "你的抽奖工具人",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "🎁【12.30】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁\n🎁【12.30】🎁今日全部！抽奖合集！🎁评论区置顶传送门🎁每日更新🎁",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T10:32:05.958Z",
+      "updatedAt": "2026-12-31T10:32:05.973Z",
+      "events": [
+        {
+          "at": "2026-12-31T10:32:05.958Z",
           "type": "created",
           "detail": "录入"
         }
