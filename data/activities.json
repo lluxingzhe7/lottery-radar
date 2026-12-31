@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T18:06:00.001Z",
+  "updatedAt": "2026-12-31T23:29:50.756Z",
   "seq": {
     "xhs": 1,
-    "bili": 426
+    "bili": 430
   },
   "activities": [
     {
@@ -29492,6 +29492,288 @@
       "events": [
         {
           "at": "2026-12-31T18:06:00.001Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-427",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117882138664315",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "可领2027金币，千万别在游戏里充，游戏外多一次抽奖次数！",
+      "author": "许仙火影忍者手游",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "可领2027金币，千万别在游戏里充，游戏外多一次抽奖次数！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T23:29:50.555Z",
+      "updatedAt": "2026-12-31T23:29:50.569Z",
+      "events": [
+        {
+          "at": "2026-12-31T23:29:50.555Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-428",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117880058349418",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "王者官方商城又有充值拿绑定点券的活动了，这次还能抽奖，需要先绑定达人才可以，31号只能绑定达人，1月1号零点开始充值才算",
+      "author": "探灵寻秦",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 68,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        },
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "cash",
+          "label": "现金/红包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": true,
+          "restricted": false,
+          "label": "券，未看到使用限制"
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "王者官方商城又有充值拿绑定点券的活动了，这次还能抽奖，需要先绑定达人才可以，31号只能绑定达人，1月1号零点开始充值才算\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T23:29:50.620Z",
+      "updatedAt": "2026-12-31T23:29:50.635Z",
+      "events": [
+        {
+          "at": "2026-12-31T23:29:50.620Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-429",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117882188989308",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "豆藤超装抽奖实况——以防你不知道抽这玩意要不少的米",
+      "author": "万籁皆吹奏",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "豆藤超装抽奖实况——以防你不知道抽这玩意要不少的米\n豆藤超装抽奖实况——以防你不知道抽这玩意要不少的米",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T23:29:50.688Z",
+      "updatedAt": "2026-12-31T23:29:50.704Z",
+      "events": [
+        {
+          "at": "2026-12-31T23:29:50.688Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-430",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117881736069953",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "用一年军需券抽奖第三期（祝大家元旦快乐）",
+      "author": "神印骑士龍皓晨",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": true,
+          "restricted": false,
+          "label": "券，未看到使用限制"
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "用一年军需券抽奖第三期（祝大家元旦快乐）\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T23:29:50.756Z",
+      "updatedAt": "2026-12-31T23:29:50.772Z",
+      "events": [
+        {
+          "at": "2026-12-31T23:29:50.756Z",
           "type": "created",
           "detail": "录入"
         }
