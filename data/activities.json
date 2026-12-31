@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T22:28:03.087Z",
+  "updatedAt": "2026-12-31T02:58:35.170Z",
   "seq": {
     "xhs": 1,
-    "bili": 415
+    "bili": 419
   },
   "activities": [
     {
@@ -28699,6 +28699,281 @@
       "events": [
         {
           "at": "2026-12-30T22:28:03.087Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-416",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117877256487207",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "最新福袋抽奖实录",
+      "author": "明日之后小群群",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "最新福袋抽奖实录\n最新福袋抽奖实录",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T02:58:34.935Z",
+      "updatedAt": "2026-12-31T02:58:34.955Z",
+      "events": [
+        {
+          "at": "2026-12-31T02:58:34.935Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-417",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117869723588501",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【甜文】（完结文）大学时我有个白富美同学，经常请大家聚餐，还说自己中奖中了两台电脑，送了我一台。我靠着她的善意撑过了整个大学。后来她家破产了，我带着抽奖券敲",
+      "author": "小橘漫舍",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（电脑），具体价格待核"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": true,
+          "restricted": false,
+          "label": "券，未看到使用限制"
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "【甜文】（完结文）大学时我有个白富美同学，经常请大家聚餐，还说自己中奖中了两台电脑，送了我一台。我靠着她的善意撑过了整个大学。后来她家破产了，我带着抽奖券敲\n坚持更新精品视频，喜欢的宝子们多多关注，把你们神圣的三连交给up吧！~~~",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T02:58:35.013Z",
+      "updatedAt": "2026-12-31T02:58:35.032Z",
+      "events": [
+        {
+          "at": "2026-12-31T02:58:35.013Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-418",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117874672869180",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【roblox】300粉罗宝抽奖",
+      "author": "Oowen022",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【roblox】300粉罗宝抽奖",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T02:58:35.092Z",
+      "updatedAt": "2026-12-31T02:58:35.111Z",
+      "events": [
+        {
+          "at": "2026-12-31T02:58:35.092Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20261231-419",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av116922901531314",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "第五人格抽奖白嫖的来",
+      "author": "一衡_",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "第五人格抽奖白嫖的来\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2026-12-31T02:58:35.170Z",
+      "updatedAt": "2026-12-31T02:58:35.188Z",
+      "events": [
+        {
+          "at": "2026-12-31T02:58:35.170Z",
           "type": "created",
           "detail": "录入"
         }
