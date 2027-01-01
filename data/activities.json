@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T03:58:31.347Z",
+  "updatedAt": "2027-01-01T12:32:46.202Z",
   "seq": {
     "xhs": 1,
-    "bili": 434
+    "bili": 438
   },
   "activities": [
     {
@@ -30042,6 +30042,290 @@
       "events": [
         {
           "at": "2027-01-01T03:58:31.346Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270101-435",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117863499239187",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【开年抽奖】手慢无！华为鸿蒙平板免费送！",
+      "author": "ToDesk官方频道",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 60,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（平板），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【开年抽奖】手慢无！华为鸿蒙平板免费送！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-01T12:32:45.966Z",
+      "updatedAt": "2027-01-01T12:32:45.991Z",
+      "events": [
+        {
+          "at": "2027-01-01T12:32:45.966Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270101-436",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117875528501632",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "12月30日晚21点抽奖结果公布",
+      "author": "塬上数码",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 68,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "date",
+          "label": "写明了开奖日期",
+          "points": 8
+        },
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（平板），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "dm",
+          "label": "私信博主",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "12月30日晚21点抽奖结果公布\n开奖了。 本次抽奖通过 B 站抽奖小助手随机抽取，结果如下： 中奖粉丝：@来个活111 获得奖品：平板加键鼠套装一份。 恭喜这位幸运的朋友，也感谢所有参与的人。 请在三天内私信回复我领奖，逾期将重新抽取。 抽奖结果可以查看小助手页面，全程公开透明。 领奖不需要支付任何费用，也不要向其他人提供验证码。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-01T12:32:46.035Z",
+      "updatedAt": "2027-01-01T12:32:46.049Z",
+      "events": [
+        {
+          "at": "2027-01-01T12:32:46.035Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270101-437",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117885225736083",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "本来只想送福利，结果发不出来",
+      "author": "谢百万来咯",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "本来只想送福利，结果发不出来\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-01T12:32:46.094Z",
+      "updatedAt": "2027-01-01T12:32:46.109Z",
+      "events": [
+        {
+          "at": "2027-01-01T12:32:46.094Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270101-438",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117857090274487",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "点进来！10万粉抽大会员！【十万纪念】",
+      "author": "在下山白",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "点进来！10万粉抽大会员！【十万纪念】\n10万粉送福利！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-01T12:32:46.202Z",
+      "updatedAt": "2027-01-01T12:32:46.217Z",
+      "events": [
+        {
+          "at": "2027-01-01T12:32:46.202Z",
           "type": "created",
           "detail": "录入"
         }
