@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:32:46.202Z",
+  "updatedAt": "2027-01-01T20:26:32.362Z",
   "seq": {
     "xhs": 1,
-    "bili": 438
+    "bili": 442
   },
   "activities": [
     {
@@ -30326,6 +30326,296 @@
       "events": [
         {
           "at": "2027-01-01T12:32:46.202Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270101-439",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117884688859930",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "全部圣咒猎魔典藏皮肤活动抽奖概率测试！",
+      "author": "英雄联盟手游橘子",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "全部圣咒猎魔典藏皮肤活动抽奖概率测试！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-01T20:26:32.159Z",
+      "updatedAt": "2027-01-01T20:26:32.174Z",
+      "events": [
+        {
+          "at": "2027-01-01T20:26:32.159Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270101-440",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117884235881536",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "华彩秘宝半价10连抽奖，拉完了兄弟们 千万不要10连抽！我已经后悔了",
+      "author": "一瓜3",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "华彩秘宝半价10连抽奖，拉完了兄弟们 千万不要10连抽！我已经后悔了\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-01T20:26:32.226Z",
+      "updatedAt": "2027-01-01T20:26:32.243Z",
+      "events": [
+        {
+          "at": "2027-01-01T20:26:32.226Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270101-441",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117885628322235",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "抽奖！1W现金！20万粉回馈",
+      "author": "Moggy的三色杯",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "cash",
+          "label": "现金/红包",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "抽奖！1W现金！20万粉回馈\n20万粉啦，谢谢大家都喜欢和支持。不废话直接抽奖1万现金，抽奖链接在置顶评论！记得关注我一键三连哦~ 运气翻倍！！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-01T20:26:32.295Z",
+      "updatedAt": "2027-01-01T20:26:32.311Z",
+      "events": [
+        {
+          "at": "2027-01-01T20:26:32.295Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270101-442",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117884151928707",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "首抽6块钱![必得皮肤]!首次10连5折!抽皮肤啦兄弟们! 华彩秘宝抽奖开启",
+      "author": "LOL小绿毛资讯",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 15,
+      "level": "可疑",
+      "hits": [
+        {
+          "kind": "risk",
+          "id": "valueLow",
+          "label": "奖品太便宜",
+          "points": 25
+        },
+        {
+          "kind": "risk",
+          "id": "drop",
+          "label": "按你的筛选规则建议筛掉",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "low",
+          "amount": 6,
+          "label": "约 6 元，太便宜"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "drop",
+          "label": "筛掉",
+          "reasons": [
+            "太便宜，凑热闹不值得"
+          ]
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "首抽6块钱![必得皮肤]!首次10连5折!抽皮肤啦兄弟们! 华彩秘宝抽奖开启\n首抽6块钱![必得皮肤]!首次10连5折!抽皮肤啦兄弟们! 华彩秘宝抽奖开启",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-01T20:26:32.362Z",
+      "updatedAt": "2027-01-01T20:26:32.378Z",
+      "events": [
+        {
+          "at": "2027-01-01T20:26:32.362Z",
           "type": "created",
           "detail": "录入"
         }
