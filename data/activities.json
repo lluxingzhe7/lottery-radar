@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T23:29:50.756Z",
+  "updatedAt": "2027-01-01T03:58:31.347Z",
   "seq": {
     "xhs": 1,
-    "bili": 430
+    "bili": 434
   },
   "activities": [
     {
@@ -29774,6 +29774,274 @@
       "events": [
         {
           "at": "2026-12-31T23:29:50.756Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270101-431",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117880964258358",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【英雄联盟】秘宝抽奖381抽的经验与体悟，六元和折扣十连之后就停手吧",
+      "author": "联盟叙白",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【英雄联盟】秘宝抽奖381抽的经验与体悟，六元和折扣十连之后就停手吧\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-01T03:58:31.132Z",
+      "updatedAt": "2027-01-01T03:58:31.149Z",
+      "events": [
+        {
+          "at": "2027-01-01T03:58:31.132Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270101-432",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117883564725836",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "和平精英元旦抽奖新红装➕新军需羚羊公主➕返场军需幻彩电影（额滴保底木有了！哭）",
+      "author": "真心实意的好",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "和平精英元旦抽奖新红装➕新军需羚羊公主➕返场军需幻彩电影（额滴保底木有了！哭）\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-01T03:58:31.203Z",
+      "updatedAt": "2027-01-01T03:58:31.222Z",
+      "events": [
+        {
+          "at": "2027-01-01T03:58:31.203Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270101-433",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av113558079738985",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "白嫖一个年会抽奖程序，打开网页就能用 ，#触达云屏 制作了一个#年会抽奖 程序，分享给大家，打开网址就能用，支持自定义背景图、自己填写抽奖人列表、设置奖项",
+      "author": "DataV数据可视化云组态",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "share",
+          "label": "转发/分享",
+          "done": false,
+          "source": "text"
+        },
+        {
+          "key": "topic",
+          "label": "带话题标签",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "白嫖一个年会抽奖程序，打开网页就能用 ，#触达云屏 制作了一个#年会抽奖 程序，分享给大家，打开网址就能用，支持自定义背景图、自己填写抽奖人列表、设置奖项\n白嫖一个年会抽奖程序，打开网页就能用 ，使用 #触达云屏 制作了一个#年会抽奖 程序，分享给大家，打开网址就能用，支持自定义背景图、自己填写抽奖人列表、设置奖项、设置中奖潜规则。",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-01T03:58:31.276Z",
+      "updatedAt": "2027-01-01T03:58:31.293Z",
+      "events": [
+        {
+          "at": "2027-01-01T03:58:31.276Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270101-434",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117534951020744",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【抽奖】送iPhone 18 Pro、Mate 90 Pro Max，26个幸运儿！",
+      "author": "小冯整挺好",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【抽奖】送iPhone 18 Pro、Mate 90 Pro Max，26个幸运儿！\n抽iPhone 18 Pro、Mate 90 Pro Max，26个幸运儿！ 中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-01T03:58:31.346Z",
+      "updatedAt": "2027-01-01T03:58:31.364Z",
+      "events": [
+        {
+          "at": "2027-01-01T03:58:31.346Z",
           "type": "created",
           "detail": "录入"
         }
