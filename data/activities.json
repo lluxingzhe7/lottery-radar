@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:29:08.481Z",
+  "updatedAt": "2027-01-02T08:22:58.644Z",
   "seq": {
     "xhs": 1,
-    "bili": 446
+    "bili": 450
   },
   "activities": [
     {
@@ -30884,6 +30884,282 @@
       "events": [
         {
           "at": "2027-01-02T01:29:08.481Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270102-447",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117880393827140",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "开奖啦！继续开抽！提前祝大家元旦快乐！月底大更新一下!",
+      "author": "爱捡漏的王阿Q",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "开奖啦！继续开抽！提前祝大家元旦快乐！月底大更新一下!\n提前祝大家元旦快乐！新的一年越来越好！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-02T08:22:58.487Z",
+      "updatedAt": "2027-01-02T08:22:58.500Z",
+      "events": [
+        {
+          "at": "2027-01-02T08:22:58.487Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270102-448",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117879420755957",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "苹果18Promax 免费送 一键三连直接带走",
+      "author": "品优数码专店",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "like",
+          "label": "点赞",
+          "done": false,
+          "source": "text"
+        }
+      ],
+      "text": "苹果18Promax 免费送 一键三连直接带走\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-02T08:22:58.540Z",
+      "updatedAt": "2027-01-02T08:22:58.553Z",
+      "events": [
+        {
+          "at": "2027-01-02T08:22:58.540Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270102-449",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av900389654",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "vivo的抽奖活动真的能中奖吗？小编是这么做的...",
+      "author": "黎沂犯大困",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "vivo的抽奖活动真的能中奖吗？小编是这么做的...\n抽不抽是一回事，中不中又是另一回事 玄不救非，氪不改命 和打游戏一模一样（除了没有保底） “努力开奖中，马上给你惊喜” 翻译翻译什么叫tmd惊喜？！ 我好不容易行动一次，你却让我输的这么彻底，哈哈哈哈哈哈哈哈，焯！",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-02T08:22:58.594Z",
+      "updatedAt": "2027-01-02T08:22:58.606Z",
+      "events": [
+        {
+          "at": "2027-01-02T08:22:58.594Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270102-450",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117880863594484",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "B站我错了！差点玩大了！鬼叔看B站跨年晚会抽奖！放下豪言要比官方抽的奖更多！结果官方抽一堆显卡和手机，瞬间道歉滑跪！",
+      "author": "蜗牛kc小号",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 70,
+      "level": "存疑",
+      "hits": [
+        {
+          "kind": "bonus",
+          "id": "official",
+          "label": "提到官方/旗舰店/品牌方",
+          "points": 10
+        },
+        {
+          "kind": "bonus",
+          "id": "valueHigh",
+          "label": "奖品算贵的",
+          "points": 10
+        }
+      ],
+      "prizeEval": {
+        "value": {
+          "level": "high",
+          "amount": null,
+          "label": "高价值品类（手机），具体价格待核"
+        },
+        "category": {
+          "key": "digital",
+          "label": "数码/家电",
+          "risk": false
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "keep",
+          "label": "推荐",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "B站我错了！差点玩大了！鬼叔看B站跨年晚会抽奖！放下豪言要比官方抽的奖更多！结果官方抽一堆显卡和手机，瞬间道歉滑跪！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-02T08:22:58.644Z",
+      "updatedAt": "2027-01-02T08:22:58.657Z",
+      "events": [
+        {
+          "at": "2027-01-02T08:22:58.644Z",
           "type": "created",
           "detail": "录入"
         }
