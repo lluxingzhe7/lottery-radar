@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T20:26:32.362Z",
+  "updatedAt": "2027-01-02T01:29:08.481Z",
   "seq": {
     "xhs": 1,
-    "bili": 442
+    "bili": 446
   },
   "activities": [
     {
@@ -30616,6 +30616,274 @@
       "events": [
         {
           "at": "2027-01-01T20:26:32.362Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270102-443",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117884806234965",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "1月各大活动更新，六个豆藤超装抽奖实录！",
+      "author": "小不点猫尾草",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "1月各大活动更新，六个豆藤超装抽奖实录！\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-02T01:29:08.263Z",
+      "updatedAt": "2027-01-02T01:29:08.280Z",
+      "events": [
+        {
+          "at": "2027-01-02T01:29:08.263Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270102-444",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117884537871843",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "南天门孤鹰保底要多少？抽奖实录",
+      "author": "随遇而安Lanan",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "南天门孤鹰保底要多少？抽奖实录\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-02T01:29:08.334Z",
+      "updatedAt": "2027-01-02T01:29:08.353Z",
+      "events": [
+        {
+          "at": "2027-01-02T01:29:08.334Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270102-445",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117885158562230",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "英雄联盟元旦抽奖试水",
+      "author": "俯瞰灰色的天空",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "英雄联盟元旦抽奖试水",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-02T01:29:08.409Z",
+      "updatedAt": "2027-01-02T01:29:08.428Z",
+      "events": [
+        {
+          "at": "2027-01-02T01:29:08.409Z",
+          "type": "created",
+          "detail": "录入"
+        }
+      ],
+      "source": "auto"
+    },
+    {
+      "id": "bili-20270102-446",
+      "sample": false,
+      "url": "http://www.bilibili.com/video/av117879034874382",
+      "platform": "bilibili",
+      "kind": "lottery",
+      "title": "【凉哈皮】What？4抽1金！？哈皮帮抽“深渊X池子”最欧水友，刷新哈皮水友最欧抽奖记录!",
+      "author": "第五丨轻柔",
+      "prize": "",
+      "deadline": null,
+      "status": "pending",
+      "score": 50,
+      "level": "存疑",
+      "hits": [],
+      "prizeEval": {
+        "value": {
+          "level": "unknown",
+          "amount": null,
+          "label": "价值不明"
+        },
+        "category": {
+          "key": "other",
+          "label": "其他"
+        },
+        "quality": {
+          "risk": false,
+          "label": ""
+        },
+        "coupon": {
+          "isCoupon": false,
+          "restricted": false,
+          "label": ""
+        },
+        "verdict": {
+          "key": "judge",
+          "label": "待判断",
+          "reasons": []
+        }
+      },
+      "requirements": [
+        {
+          "key": "follow",
+          "label": "关注博主",
+          "done": false,
+          "source": "default"
+        },
+        {
+          "key": "comment",
+          "label": "评论留言",
+          "done": false,
+          "source": "default"
+        }
+      ],
+      "text": "【凉哈皮】What？4抽1金！？哈皮帮抽“深渊X池子”最欧水友，刷新哈皮水友最欧抽奖记录!\n-",
+      "notes": "",
+      "fetch": null,
+      "createdAt": "2027-01-02T01:29:08.481Z",
+      "updatedAt": "2027-01-02T01:29:08.499Z",
+      "events": [
+        {
+          "at": "2027-01-02T01:29:08.481Z",
           "type": "created",
           "detail": "录入"
         }
